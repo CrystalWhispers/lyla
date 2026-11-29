@@ -1,0 +1,458 @@
+{
+ "id": "2026-11-29-btr8x",
+ "date": "2026-11-29",
+ "title": "Législatives en Espagne: Sanchez dos au mur, la droite et l'extrême droite aux portes du pouvoir",
+ "source": {
+  "name": "RFI",
+  "url": "https://www.rfi.fr/fr/europe/20261129-l%C3%A9gislatives-en-espagne-sanchez-dos-au-mur-la-droite-et-l-extr%C3%AAme-droite-aux-portes-du-pouvoir",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 478,
+ "model": "gemini-3.6-flash",
+ "analysis": {
+  "title": "Législatives en Espagne : Pedro Sanchez face au risque d'alternance politique",
+  "summary": "Pedro Sanchez remet son mandat en jeu lors d'élections législatives anticipées cruciales pour l'avenir politique espagnol et européen. Bien que l'économie affiche des résultats solides, le Premier ministre socialiste aborde ce scrutin affaibli par des scandales et la crise du logement.",
+  "theme": "Politique intérieure",
+  "vocabulaire": [
+   {
+    "id": "18fhir9",
+    "kind": "vocab",
+    "term": "une alternance (f.)",
+    "surface": "alternance",
+    "usage": "actif",
+    "definition_fr": "Succession de partis opposés au pouvoir.",
+    "translation_cn": "政党轮替 / 执权交替",
+    "exemple": "L'alternance au pouvoir a permis une révision complète de la politique fiscale.",
+    "note": "Substantif féminin très fréquent dans les analyses politiques.",
+    "context": "Une alternance politique en Espagne renforcerait la progression des forces conservatrices et d'extrême droite en Europe, où le Premier ministre socialiste espagnol s'est imposé comme …",
+    "synonymes": [
+     "changement",
+     "mutation"
+    ],
+    "famille": [
+     "alterner",
+     "alternatif"
+    ],
+    "collocations": [
+     "alternance politique",
+     "démocratique",
+     "favoriser l'alternance"
+    ]
+   },
+   {
+    "id": "7iy1x2",
+    "kind": "vocab",
+    "term": "scruter",
+    "surface": "scruté",
+    "usage": "actif",
+    "definition_fr": "Examiner très attentivement et avec précision.",
+    "translation_cn": "仔细审视 / 严密监视",
+    "exemple": "Le discours du président de la banque centrale sera scruté par tous les investisseurs.",
+    "note": "Souvent utilisé au participe passé ou au passif dans la presse économique et politique.",
+    "context": "Son résultat sera d'autant plus scruté que le scrutin espagnol qui démarre ce dimanhce à 8h TU est le premier d'une série d'échéances électorales cruciales …",
+    "synonymes": [
+     "examiner",
+     "analyser",
+     "décortiquer"
+    ],
+    "famille": [
+     "un scrutin (m.)",
+     "un scrutateur (m.)"
+    ],
+    "collocations": [
+     "scruter un résultat",
+     "les marchés scrutent",
+     "scruter les données"
+    ]
+   },
+   {
+    "id": "ak3xx8",
+    "kind": "vocab",
+    "term": "une échéance (f.)",
+    "surface": "échéances",
+    "usage": "actif",
+    "definition_fr": "Date fixée pour la réalisation d'un événement ou l'exécution d'une obligation.",
+    "translation_cn": "期限 / 大选等重要节点",
+    "exemple": "À l'approche de cette échéance électorale majeure, les tensions au sein de la coalition s'accentuent.",
+    "note": "Très employé pour parler d'élections ou de remboursements de dette.",
+    "context": "… ce dimanhce à 8h TU est le premier d'une série d'échéances électorales cruciales sur le Vieux Continent au cours des prochains mois, dont la présidentielle …",
+    "synonymes": [
+     "terme",
+     "date butoir"
+    ],
+    "famille": [
+     "échoir"
+    ],
+    "collocations": [
+     "échéance électorale",
+     "respecter une échéance",
+     "à court terme"
+    ]
+   },
+   {
+    "id": "1wm2ph8",
+    "kind": "vocab",
+    "term": "affaiblir",
+    "surface": "affaibli",
+    "usage": "actif",
+    "definition_fr": "Rendre moins fort, diminuer la puissance ou l'influence.",
+    "translation_cn": "削弱 / 使吃紧",
+    "exemple": "Le Premier ministre sort affaibli du dernier débat parlementaire.",
+    "note": "Construction transitive directe.",
+    "context": "Sanchez affaibli",
+    "synonymes": [
+     "fragiliser",
+     "ébranler"
+    ],
+    "famille": [
+     "un affaiblissement (m.)",
+     "faible"
+    ],
+    "collocations": [
+     "affaiblir la position",
+     "sortir affaibli",
+     "considérablement"
+    ]
+   },
+   {
+    "id": "t3p45r",
+    "kind": "vocab",
+    "term": "vraisemblablement",
+    "surface": "vraisemblablement",
+    "usage": "actif",
+    "definition_fr": "Selon toute apparence, avec de fortes chances de réalité.",
+    "translation_cn": "大概 / 极有可能",
+    "exemple": "Les réformes devront vraisemblablement être reportées au trimestre prochain.",
+    "note": "Adverbe de registre soutenu, parfait pour nuanced'incertitude probable.",
+    "context": "… une victoire du Parti populaire (PP) d'Alberto Nuñez Feijoo, même si celui-ci aurait très vraisemblablement besoin du soutien du parti d'extrême droite Vox pour gouverner.",
+    "synonymes": [
+     "probablement",
+     "selon toute vraisemblance"
+    ],
+    "famille": [
+     "la vraisemblance (f.)",
+     "vraisemblable"
+    ],
+    "collocations": [
+     "il faudra vraisemblablement",
+     "vraisemblablement prêt"
+    ]
+   },
+   {
+    "id": "1ysy4vf",
+    "kind": "vocab",
+    "term": "consommé",
+    "surface": "consommé",
+    "usage": "passif",
+    "definition_fr": "Qui est parvenu au plus haut degré de maîtrise dans sa spécialité.",
+    "translation_cn": "老练的 / 精明的",
+    "exemple": "En négociateur consommé, il est parvenu à arracher un compromis à la dernière minute.",
+    "note": "Adjectif placé après le nom (ex: un politique consommé). Ne pas confondre avec la consommation courante.",
+    "context": "Survivant politique consommé, Sanchez, 54 ans, a convoqué ces élections anticipées alors qu'il rencontrait de plus en plus de difficultés à faire adopter ses réformes …",
+    "synonymes": [
+     "assuré",
+     "chevronné",
+     "émeré"
+    ],
+    "famille": [
+     "consommer",
+     "la consommation (f.)"
+    ],
+    "collocations": [
+     "un tacticien consommé",
+     "un art consommé",
+     "un diplomate consommé"
+    ]
+   },
+   {
+    "id": "1bg7byf",
+    "kind": "vocab",
+    "term": "fragmenter",
+    "surface": "fragmenté",
+    "usage": "actif",
+    "definition_fr": "Diviser un ensemble en plusieurs morceaux ou factions.",
+    "translation_cn": "使碎片化 / 分裂",
+    "exemple": "La gestion d'un parlement très fragmenté exige de fréquentes concessions.",
+    "note": "Très fréquent pour décrire un parlement sans majorité claire.",
+    "context": "… 54 ans, a convoqué ces élections anticipées alors qu'il rencontrait de plus en plus de difficultés à faire adopter ses réformes par un Parlement fragmenté.",
+    "synonymes": [
+     "diviser",
+     "fractionner",
+     "éparpiller"
+    ],
+    "famille": [
+     "un fragment (m.)",
+     "la fragmentation (f.)"
+    ],
+    "collocations": [
+     "parlement fragmenté",
+     "paysage politique fragmenté",
+     "marché fragmenté"
+    ]
+   },
+   {
+    "id": "11so0u2",
+    "kind": "vocab",
+    "term": "axer",
+    "surface": "axé",
+    "usage": "actif",
+    "definition_fr": "Orienter une politique, un discours sur un point principal.",
+    "translation_cn": "围绕……展开 / 以……为重点",
+    "exemple": "Le candidat a axé son programme de réformes sur la baisse des impôts et la souveraineté.",
+    "note": "Se construit avec la préposition « sur ».",
+    "context": "Le dirigeant socialiste a axé sa campagne sur la croissance économique et les avancées sociales de son gouvernement, tout en mettant en garde contre un …",
+    "synonymes": [
+     "centrer",
+     "orienter",
+     "focaliser"
+    ],
+    "famille": [
+     "un axe (m.)"
+    ],
+    "collocations": [
+     "axer sa stratégie",
+     "axer le discours sur",
+     "axer la campagne"
+    ]
+   },
+   {
+    "id": "5qfphc",
+    "kind": "vocab",
+    "term": "ternir",
+    "surface": "terni",
+    "usage": "actif",
+    "definition_fr": "Enlever de son éclat, abîmer la réputation ou le bilan.",
+    "translation_cn": "损害 / 蒙上阴影",
+    "exemple": "Ces accusations de conflit d'intérêts risquent de ternir durablement son mandat.",
+    "note": "Verbe du 2e groupe (nous ternissons).",
+    "context": "Mais la crise du logement a terni les bons résultats d'une économie dont la croissance dépasse la moyenne européenne.",
+    "synonymes": [
+     "entacher",
+     "altérer",
+     "nui"
+    ],
+    "famille": [
+     "un ternissement (m.)"
+    ],
+    "collocations": [
+     "ternir la réputation",
+     "ternir l'image",
+     "ternir les résultats"
+    ]
+   },
+   {
+    "id": "143odmc",
+    "kind": "vocab",
+    "term": "expulser",
+    "surface": "expulsés",
+    "usage": "actif",
+    "definition_fr": "Renvoyer légalement une personne étrangère hors du territoire.",
+    "translation_cn": "驱逐出境",
+    "exemple": "Les individus en situation irrégulière ont été expulsés en application du jugement.",
+    "note": "Vocabulaire juridique et migratoire courant.",
+    "context": "… de migrants depuis le Maroc à Ceuta en juillet - depuis expulsés ou repartis dans leur grande majorité - et la récente forte reprise des …",
+    "synonymes": [
+     "reconduire",
+     "éloigner"
+    ],
+    "famille": [
+     "une expulsion (f.)"
+    ],
+    "collocations": [
+     "expulser un ressortissant",
+     "être expulsé du territoire"
+    ]
+   },
+   {
+    "id": "u4bszr",
+    "kind": "vocab",
+    "term": "accéder",
+    "surface": "accéder",
+    "usage": "actif",
+    "definition_fr": "Parvenir à un poste, un lieu ou un rang élevé.",
+    "translation_cn": "登上 / 晋升至",
+    "exemple": "Le chef de l'opposition espère accéder aux affaires à l'issue du scrutin.",
+    "note": "Construit toujours avec la préposition « à » (accéder à).",
+    "context": "… rival du chef du gouvernement, Alberto Nuñez Feijóo, 65 ans, espère accéder enfin au palais de la Moncloa après avoir déjà remporté les élections de …",
+    "synonymes": [
+     "parvenir",
+     "arriver"
+    ],
+    "famille": [
+     "un accès (m.)",
+     "accessible"
+    ],
+    "collocations": [
+     "accéder au pouvoir",
+     "accéder à la présidence",
+     "accéder aux responsabilités"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "id": "js01js",
+    "kind": "expression",
+    "term": "se maintenir au pouvoir",
+    "surface": "se maintenir au pouvoir",
+    "usage": "actif",
+    "definition_fr": "Conserver sa position de dirigeant politique malgré les difficultés.",
+    "translation_cn": "维持执权 / 保住权力",
+    "exemple": "Malgré les tensions internes au parti, la Première ministre a réussi à se maintenir au pouvoir.",
+    "note": "Expression consacrée pour les dirigeants sortants en campagne.",
+    "context": "Pedro Sanchez vise dimanche une nouvelle remontada électorale pour se maintenir au pouvoir en Espagne, lors des législatives à l'issue desquelles la droite, donnée favorite, …",
+    "collocations": [
+     "parvenir à se maintenir au pouvoir",
+     "lutter pour se maintenir au pouvoir"
+    ]
+   },
+   {
+    "id": "n7d58b",
+    "kind": "expression",
+    "term": "aux portes de",
+    "surface": "aux portes de",
+    "usage": "actif",
+    "definition_fr": "Sur le point d'atteindre un lieu, un niveau ou une fonction.",
+    "translation_cn": "叩响……的大门 / 临近",
+    "exemple": "Cette coalition inédite place le parti souverainiste aux portes du pouvoir exécutif.",
+    "note": "Tournure métaphorique très élégante à l'oral comme à l'écrit.",
+    "context": "… l'issue desquelles la droite, donnée favorite, pourrait s'allier à l'extrême droite, aux portes de l'exécutif pour la première fois depuis la mort de Franco en …",
+    "collocations": [
+     "aux portes du pouvoir",
+     "aux portes de l'Europe"
+    ]
+   },
+   {
+    "id": "ps4pl1",
+    "kind": "expression",
+    "term": "s'opposer frontalement à",
+    "surface": "s'opposant frontalement au",
+    "usage": "actif",
+    "definition_fr": "Affronter directement et sans détours une personne ou une politique.",
+    "translation_cn": "正面交锋 / 严正反对",
+    "exemple": "Le gouvernement a choisi de s'opposer frontalement aux directives environnementales de Bruxelles.",
+    "note": "L'adverbe « frontalement » renforce l'intensité du désaccord.",
+    "context": "… voix les plus audibles de la gauche en affichant régulièrement son soutien à la cause palestinienne ou en s'opposant frontalement au président américain Donald Trump.",
+    "collocations": [
+     "s'opposer frontalement à la mesure",
+     "s'opposer frontalement à un allié"
+    ]
+   },
+   {
+    "id": "bz0db8",
+    "kind": "expression",
+    "term": "convoquer des élections anticipées",
+    "surface": "convoqué ces élections anticipées",
+    "usage": "actif",
+    "definition_fr": "Décider la tenue de législatives avant le terme normal de la législature.",
+    "translation_cn": "宣布提前举行大选",
+    "exemple": "Le Président a pris le risque de convoquer des élections anticipées pour sortir du blocage.",
+    "note": "Collocation institutionnelle stricte.",
+    "context": "Survivant politique consommé, Sanchez, 54 ans, a convoqué ces élections anticipées alors qu'il rencontrait de plus en plus de difficultés à faire adopter ses réformes …",
+    "collocations": [
+     "décider de convoquer des élections anticipées",
+     "convoquer un scrutin anticipé"
+    ]
+   },
+   {
+    "id": "1yuz6d1",
+    "kind": "expression",
+    "term": "mettre en garde contre",
+    "surface": "mettant en garde contre",
+    "usage": "actif",
+    "definition_fr": "Avertir d'un danger, d'un risque ou d'une conséquence négative.",
+    "translation_cn": "警告……的危险 / 提防",
+    "exemple": "Le ministre des Finances a mis en garde contre une hausse excessive de la dette.",
+    "note": "La préposition requise est toujours « contre ».",
+    "context": "… croissance économique et les avancées sociales de son gouvernement, tout en mettant en garde contre un « recul » en cas d'arrivée de la droite …",
+    "collocations": [
+     "mettre en garde contre un risque",
+     "mettre en garde l'opinion publique"
+    ]
+   },
+   {
+    "id": "1eb7um8",
+    "kind": "expression",
+    "term": "placer sous les projecteurs",
+    "surface": "placé la gestion du gouvernement sous les projecteurs",
+    "usage": "actif",
+    "definition_fr": "Attirer l'attention du public et des médias sur une situation.",
+    "translation_cn": "将……置于聚光灯下 / 使成为关注焦点",
+    "exemple": "Ce scandale financier a immédiatement placé la régulation bancaire sous les projecteurs.",
+    "note": "Style journalistique courant.",
+    "context": "… s'ajoutent les enquêtes judiciaires visant des proches du président, ainsi que deux graves accidents ferroviaires qui ont placé la gestion du gouvernement sous les projecteurs.",
+    "collocations": [
+     "être sous les projecteurs",
+     "placer une crise sous les projecteurs"
+    ]
+   },
+   {
+    "id": "oe05ku",
+    "kind": "expression",
+    "term": "réunir les soutiens",
+    "surface": "réunir les soutiens",
+    "usage": "actif",
+    "definition_fr": "Rassembler un nombre suffisant d'alliés politiques ou de voix.",
+    "translation_cn": "集结支持 / 争取到足够的同盟",
+    "exemple": "Sans majorité absolue, le chef du parti doit réunir les soutiens de plusieurs petits groupes.",
+    "note": "Très fréquent dans le contexte parlementaire.",
+    "context": "… palais de la Moncloa après avoir déjà remporté les élections de juillet 2023, mais sans parvenir ensuite à réunir les soutiens parlementaires nécessaires pour gouverner.",
+    "collocations": [
+     "réunir les soutiens nécessaires",
+     "réunir des soutiens parlementaires"
+    ]
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "jcqsxv",
+    "kind": "connecteur",
+    "term": "toutefois",
+    "surface": "toutefois",
+    "usage": "actif",
+    "definition_fr": "Marque une restriction ou une nuance par rapport à ce qui précède.",
+    "translation_cn": "然而 / 不过",
+    "exemple": "La reprise économique est là ; toutefois, l'inflation reste préoccupante.",
+    "note": "Plus soutenu que « cependant » ou « mais ».",
+    "context": "… des rares grandes économies européennes gouvernées par la gauche, Sanchez arrive toutefois à ces législatives affaibli par des scandales de corruption touchant son entourage et …",
+    "fonction": "opposition"
+   },
+   {
+    "id": "1urh8ir",
+    "kind": "connecteur",
+    "term": "même si",
+    "surface": "même si",
+    "usage": "actif",
+    "definition_fr": "Introduit une concession ou une hypothèse contrariée.",
+    "translation_cn": "即使 / 尽管",
+    "exemple": "Le gouvernement maintient sa ligne, même si la protestation syndicale s'amplifie.",
+    "note": "Toujours suivi de l'indicatif (jamais du subjonctif).",
+    "context": "… sondages prédisent une victoire du Parti populaire (PP) d'Alberto Nuñez Feijoo, même si celui-ci aurait très vraisemblablement besoin du soutien du parti d'extrême droite Vox …",
+    "fonction": "concession"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "Son résultat sera d'autant plus scruté que le scrutin espagnol qui démarre ce dimanhce à 8h TU est le premier d'une série d'échéances électorales cruciales",
+    "structure": "Structure comparative d'intensité : « être d'autant plus + adjectif/participe + que + proposition »",
+    "explication": "Permet de lier l'intensité d'une conséquence à une cause précise introduite par « que ».",
+    "modele": "La décision de la Banque centrale sera d'autant plus attendue que l'inflation vient d'atteindre un nouveau sommet."
+   },
+   {
+    "surface": "a convoqué ces élections anticipées alors qu'il rencontrait de plus en plus de difficultés à faire adopter ses réformes par un Parlement fragmenté.",
+    "structure": "Proposition subordonnée temporelle/oppositive : « alors que + indicatif »",
+    "explication": "Sert à souligner le contexte difficile ou le contraste dans lequel une action politique est décidée.",
+    "modele": "Le gouvernement a choisi de promulguer la loi alors qu'il faisait face à une opposition massive dans la rue."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "qu'il rencontrait de plus en plus de difficultés à faire adopter ses réformes par un Parlement fragmenté.",
+    "figure": "Metonymie",
+    "effet": "Désigne l'ensemble des députés et des partis d'opposition par l'institution « un Parlement », soulignant la paralysie institutionnelle subie par le dirigeant."
+   }
+  ],
+  "dropped": 1
+ }
+}
