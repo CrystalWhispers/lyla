@@ -1,0 +1,200 @@
+{
+ "id": "2026-11-30-9hghl",
+ "date": "2026-11-30",
+ "title": "Ligue Europa : violences au Vélodrome",
+ "source": {
+  "name": "France 24",
+  "url": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261130-ligue-europa-violences-au-v%C3%A9lodrome",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 182,
+ "model": "gemini-3.6-flash",
+ "analysis": {
+  "title": "Analyses sportives et sanctions disciplinaires après les matches",
+  "summary": "Ce texte récapitule les grands sujets d'une émission sportive, allant des risques de sanctions disciplinaires pour l'OM à l'annulation d'un forfait par le TAS. Il aborde également les affiches majeures de la Premier League et l'intervention des consultants.",
+  "theme": "Europe & institutions",
+  "vocabulaire": [
+   {
+    "id": "1qxfi1n",
+    "kind": "vocab",
+    "term": "une enquête disciplinaire (f.)",
+    "surface": "enquête disciplinaire",
+    "usage": "actif",
+    "definition_fr": "Procédure d'investigation visant à établir des manquements aux règles et à prononcer des sanctions.",
+    "translation_cn": "纪律调查",
+    "exemple": "",
+    "note": "",
+    "context": "À lire aussiMatch OM-Levski Sofia : l’UEFA ouvre une enquête disciplinaire",
+    "synonymes": [
+     "une instruction",
+     "une procédure disciplinaire",
+     "une investigation (f.)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "lv1mkj",
+    "kind": "vocab",
+    "term": "un forfait (m.)",
+    "surface": "forfait",
+    "usage": "actif",
+    "definition_fr": "Renoncement ou exclusion d'un compétiteur ou d'une équipe avant ou pendant une épreuve.",
+    "translation_cn": "弃权，弃权被判负",
+    "exemple": "",
+    "note": "",
+    "context": "… mois après la finale, le Tribunal arbitral du sport (TAS) annule le forfait des Lions de la Teranga et confirme leur victoire face au Maroc.",
+    "synonymes": [
+     "une renonciation",
+     "un abandon (m.)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "16uhnrx",
+    "kind": "vocab",
+    "term": "un enjeu (m.)",
+    "surface": "enjeux",
+    "usage": "actif",
+    "definition_fr": "Ce que l'on risque de gagner ou de perdre dans une situation donnée.",
+    "translation_cn": "焦点，核心利益，利害关系",
+    "exemple": "",
+    "note": "",
+    "context": "Everton–Liverpool ou encore Arsenal–Manchester City, du derby de la Mersey au choc de l'Emirates, on décrypte les enjeux des deux affiches.",
+    "synonymes": [
+     "un objectif",
+     "un défi (m.)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "uyoaki",
+    "kind": "vocab",
+    "term": "relayer",
+    "surface": "relaie",
+    "usage": "actif",
+    "definition_fr": "Transmettre une information, des questions ou des revendications pour leur donner plus d'écho.",
+    "translation_cn": "转达，转发",
+    "exemple": "",
+    "note": "",
+    "context": "Frédéric Suteau relaie vos questions.",
+    "synonymes": [
+     "transmettre",
+     "repartager",
+     "diffuser"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "x3yep6",
+    "kind": "vocab",
+    "term": "décrypter",
+    "surface": "décrypte",
+    "usage": "actif",
+    "definition_fr": "Analyser en détail une situation complexe pour la rendre compréhensible.",
+    "translation_cn": "解读，剖析",
+    "exemple": "",
+    "note": "",
+    "context": "Everton–Liverpool ou encore Arsenal–Manchester City, du derby de la Mersey au choc de l'Emirates, on décrypte les enjeux des deux affiches.",
+    "synonymes": [
+     "analyser",
+     "élucider",
+     "décortiquer"
+    ],
+    "famille": [],
+    "collocations": []
+   }
+  ],
+  "expressions": [
+   {
+    "id": "4fyqjj",
+    "kind": "expression",
+    "term": "risquer gros",
+    "surface": "risque-t-il gros",
+    "usage": "actif",
+    "definition_fr": "S'exposer à des sanctions lourdes ou à des conséquences graves.",
+    "translation_cn": "面临严重后果，冒极大风险",
+    "exemple": "",
+    "note": "",
+    "context": "L'OM risque-t-il gros ?",
+    "collocations": [
+     "risquer gros politiquement",
+     "risquer gros sur le plan financier"
+    ]
+   },
+   {
+    "id": "miq7ay",
+    "kind": "expression",
+    "term": "un coup de gueule (m.)",
+    "surface": "coups de gueule",
+    "usage": "actif",
+    "definition_fr": "Manifestation vive et publique d'insatisfaction ou de colère.",
+    "translation_cn": "痛批，公开·怒斥 (口语但常见)",
+    "exemple": "",
+    "note": "",
+    "context": "Vos coups de cœur et vos coups de gueule en vidéo, puis au tour de nos consultants de sortir leurs cartons !",
+    "collocations": [
+     "pousser un coup de gueule",
+     "un coup de gueule médiatique"
+    ]
+   },
+   {
+    "id": "1wv2rre",
+    "kind": "expression",
+    "term": "un coup de cœur (m.)",
+    "surface": "coups de cœur",
+    "usage": "actif",
+    "definition_fr": "Engouement soudain et spontané pour quelque chose ou quelqu'un.",
+    "translation_cn": "倾心支持，最喜爱的事物",
+    "exemple": "",
+    "note": "",
+    "context": "Vos coups de cœur et vos coups de gueule en vidéo, puis au tour de nos consultants de sortir leurs cartons !",
+    "collocations": [
+     "avoir un coup de cœur",
+     "un vrai coup de cœur"
+    ]
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "1s7tcaj",
+    "kind": "connecteur",
+    "term": "ou encore",
+    "surface": "ou encore",
+    "usage": "actif",
+    "definition_fr": "Permet de prolonger une énumération en ajoutant un élément du même ordre.",
+    "translation_cn": "甚至是，又或是",
+    "exemple": "",
+    "note": "",
+    "context": "Everton–Liverpool ou encore Arsenal–Manchester City, du derby de la Mersey au choc de l'Emirates, on décrypte les enjeux des deux affiches.",
+    "fonction": "addition"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "L'OM risque-t-il gros ?",
+    "structure": "Interrogation directe soutenue avec tiret euphonique",
+    "explication": "L'inversion du sujet avec reprise pronominale ('-t-il') s'emploie dans un registre formel ou journalistique pour poser une question centrale.",
+    "modele": "Le gouvernement risque-t-il la censure lors du vote du budget ?"
+   },
+   {
+    "surface": "Dix mois après la finale, le Tribunal arbitral du sport (TAS) annule le forfait",
+    "structure": "Complément circonstanciel de temps placé en tête de phrase",
+    "explication": "Placer l'indicateur temporel en accroche permet de dramatiser le décalage chronologique avant l'action principale.",
+    "modele": "Trois ans après la signature de l'accord, la Commission européenne dresse un bilan mitigé."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "Vos coups de cœur et vos coups de gueule",
+    "figure": "Antithèse et parallélisme sonoriel",
+    "effet": "Crée un contraste saisissant et rythmé entre les avis positifs et négatifs pour inciter à la participation."
+   }
+  ],
+  "dropped": 0
+ }
+}
