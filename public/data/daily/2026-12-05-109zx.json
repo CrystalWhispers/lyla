@@ -1,0 +1,449 @@
+{
+ "id": "2026-12-05-109zx",
+ "date": "2026-12-05",
+ "title": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
+ "source": {
+  "name": "RFI",
+  "url": "https://www.rfi.fr/fr/monde/20261205-un-pilote-am%C3%A9ricain-de-f-16-secouru-apr%C3%A8s-un-crash-pr%C3%A8s-de-l-iran",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 494,
+ "model": "gemini-3.6-flash",
+ "analysis": {
+  "title": "Crash d'un F-16 américain près du détroit d'Ormuz",
+  "summary": "Un pilote de F-16 américain a été secouru après le crash de son appareil près du détroit d'Ormuz. Alors que Washington recherche les causes exactes de l'incident, Téhéran évoque un tir ami américain.",
+  "theme": "Géopolitique & diplomatie",
+  "vocabulaire": [
+   {
+    "id": "ehl02s",
+    "kind": "vocab",
+    "term": "un blocus (m.)",
+    "surface": "blocus",
+    "usage": "actif",
+    "definition_fr": "Opération visant à couper l'accès ou les communications d'une zone.",
+    "translation_cn": "封锁",
+    "exemple": "Le Conseil de sécurité a voté un blocus commercial contre ce pays.",
+    "note": "S'emploie souvent dans un contexte militaire ou maritime.",
+    "context": "En retour, les États-Unis imposent un blocus des ports iraniens et escortent des pétroliers le long des côtes omanaises.",
+    "synonymes": [
+     "embargo (m.)",
+     "isolement (m.)"
+    ],
+    "famille": [
+     "bloquer"
+    ],
+    "collocations": [
+     "imposer un blocus",
+     "lever le blocus",
+     "blocus maritime"
+    ]
+   },
+   {
+    "id": "q2blx3",
+    "kind": "vocab",
+    "term": "escorter",
+    "surface": "escortent",
+    "usage": "actif",
+    "definition_fr": "Accompagner pour protéger ou surveiller.",
+    "translation_cn": "护航，护送",
+    "exemple": "La marine française a été déployée pour escorter les navires marchands.",
+    "note": "Très fréquent dans le vocabulaire militaire et de sécurité internationale.",
+    "context": "En retour, les États-Unis imposent un blocus des ports iraniens et escortent des pétroliers le long des côtes omanaises.",
+    "synonymes": [
+     "accompagner",
+     "protéger"
+    ],
+    "famille": [
+     "une escorte (f.)"
+    ],
+    "collocations": [
+     "escorter un convoi",
+     "escorter un pétrolier"
+    ]
+   },
+   {
+    "id": "jx1j24",
+    "kind": "vocab",
+    "term": "un avion-ravitailleur (m.)",
+    "surface": "avion-ravitailleur",
+    "usage": "passif",
+    "definition_fr": "Avion conçu pour fournir du carburant en vol à d'autres appareils.",
+    "translation_cn": "空中加油机",
+    "exemple": "L'armée de l'Air a déployé deux avions-ravitailleurs en zone de crise.",
+    "note": "Au pluriel : des avions-ravitailleurs.",
+    "context": "… dont l'un a été abattu par les forces iraniennes et trois autres par des tirs koweïtiens - ainsi qu'un avion-ravitailleur qui s'est écrasé en Irak.",
+    "synonymes": [],
+    "famille": [
+     "ravitaillement (m.)",
+     "ravitailleur",
+     "ravitailler"
+    ],
+    "collocations": [
+     "un avion-ravitailleur militaire"
+    ]
+   },
+   {
+    "id": "1fj6rbc",
+    "kind": "vocab",
+    "term": "un missile (m.)",
+    "surface": "missile",
+    "usage": "actif",
+    "definition_fr": "Projectile autopropulsé et guidé à distance.",
+    "translation_cn": "导弹",
+    "exemple": "La frégate a intercepté un missile de croisière en mer Rouge.",
+    "note": "S'associe souvent à son type de portée ou de cible (sol-air, mer-sol).",
+    "context": "… dans la région du détroit d'Ormuz a été touché par un missile tiré par un autre avion de chasse américain F-16 », a déclaré l'état-major …",
+    "synonymes": [
+     "fusée (f.)",
+     "projectile (m.)"
+    ],
+    "famille": [
+     "balistique"
+    ],
+    "collocations": [
+     "missile sol-air",
+     "tir de missile",
+     "tirer un missile"
+    ]
+   },
+   {
+    "id": "1gsvady",
+    "kind": "vocab",
+    "term": "secourir",
+    "surface": "secouru",
+    "usage": "actif",
+    "definition_fr": "Porter assistance à quelqu'un en danger.",
+    "translation_cn": "救援，救助",
+    "exemple": "Les garde-côtes sont intervenus pour secourir l'équipage.",
+    "note": "Participe passé : secouru.",
+    "context": "… annoncé, vendredi 4 décembre, qu'un pilote américain de F-16 avait été secouru, après que des médias américains ont rapporté qu'un de ces avions de combat …",
+    "synonymes": [
+     "sauver",
+     "assister"
+    ],
+    "famille": [
+     "un secours (m.)",
+     "secouriste"
+    ],
+    "collocations": [
+     "secourir les victimes",
+     "secourir un pilote"
+    ]
+   },
+   {
+    "id": "awnt7s",
+    "kind": "vocab",
+    "term": "un état-major (m.)",
+    "surface": "état-major",
+    "usage": "actif",
+    "definition_fr": "Ensemble des officiers chargés d'assister un commandant militaire.",
+    "translation_cn": "参谋部，司令部",
+    "exemple": "L'état-major des armées a publié un bilan de l'opération.",
+    "note": "S'utilise aussi dans le monde des affaires pour parler de la direction d'une entreprise.",
+    "context": "… missile tiré par un autre avion de chasse américain F-16 », a déclaré l'état-major central Khatam-al Anbiya, dans un communiqué diffusé par la télévision d'État.",
+    "synonymes": [
+     "commandement (m.)",
+     "quartier général (m.)"
+    ],
+    "famille": [
+     "major (m.)"
+    ],
+    "collocations": [
+     "chef d'état-major",
+     "communiqué de l'état-major"
+    ]
+   },
+   {
+    "id": "1ihom0n",
+    "kind": "vocab",
+    "term": "un projectile (m.)",
+    "surface": "projectiles",
+    "usage": "actif",
+    "definition_fr": "Corps lancé par une arme ou une force quelconque.",
+    "translation_cn": "投射物，炮弹",
+    "exemple": "Le navire a été frappé par plusieurs projectiles non identifiés.",
+    "note": "Terme générique très utilisé quand le type exact d'arme n'est pas encore identifié.",
+    "context": "À lire aussiDétroit d'Ormuz: deux pétroliers touchés par des «projectiles d'origine inconnue»",
+    "synonymes": [
+     "munition (f.)",
+     "obus (m.)"
+    ],
+    "famille": [
+     "projeter",
+     "projection (f.)"
+    ],
+    "collocations": [
+     "lancer des projectiles",
+     "projectile d'origine inconnue"
+    ]
+   },
+   {
+    "id": "yv4cwr",
+    "kind": "vocab",
+    "term": "un détroit (m.)",
+    "surface": "détroit",
+    "usage": "actif",
+    "definition_fr": "Passage maritime étroit entre deux terres.",
+    "translation_cn": "海峡",
+    "exemple": "La libre circulation dans ce détroit est primordiale pour le commerce mondial.",
+    "note": "Prend une majuscule dans les noms propres (le détroit de Gibraltar, le détroit d'Ormuz).",
+    "context": "… été secouru, après que des médias américains ont rapporté qu'un de ces avions de combat s'était écrasé aux abords du détroit d'Ormuz, près de l'Iran.",
+    "synonymes": [
+     "bras de mer (m.)",
+     "chenal (m.)"
+    ],
+    "famille": [
+     "étroit"
+    ],
+    "collocations": [
+     "détroit stratégique",
+     "traverser un détroit"
+    ]
+   },
+   {
+    "id": "u99bea",
+    "kind": "vocab",
+    "term": "un drone (m.)",
+    "surface": "drone",
+    "usage": "actif",
+    "definition_fr": "Aéronef ou engin sans pilote télécommandé ou autonome.",
+    "translation_cn": "无人机，无人艇",
+    "exemple": "L'armée a eu recours à un drone pour examiner la zone du crash.",
+    "note": "Un drone naval désigne un engin sans pilote marin (de surface ou sous-marin).",
+    "context": "… du dossier, que le pilote avait été récupéré à l'aide d'un drone naval, et que le gouvernement américain cherchait encore à déterminer la cause du …",
+    "synonymes": [],
+    "famille": [],
+    "collocations": [
+     "drone naval",
+     "drone de reconnaissance",
+     "attaque de drone"
+    ]
+   },
+   {
+    "id": "1mjhvty",
+    "kind": "vocab",
+    "term": "emprunter",
+    "surface": "emprunter",
+    "usage": "actif",
+    "definition_fr": "Prendre et suivre une voie de passage.",
+    "translation_cn": "使用（航线、道路），经过",
+    "exemple": "Les supercargos refusent désormais d'emprunter ce canal dangereux.",
+    "note": "Dans ce contexte, le sens est géographique/itinéraire, pas financier.",
+    "context": "… 28 février, Téhéran s'en prend régulièrement aux navires qui tentent d'emprunter sans autorisation le détroit d'Ormuz, passage maritime stratégique où transite un cinquième du pétrole …",
+    "synonymes": [
+     "utiliser",
+     "suivre"
+    ],
+    "famille": [
+     "emprunteur (m.)",
+     "emprunt (m.)"
+    ],
+    "collocations": [
+     "emprunter une route",
+     "emprunter un passage maritime"
+    ]
+   },
+   {
+    "id": "f3fh2j",
+    "kind": "vocab",
+    "term": "abattre",
+    "surface": "abattu",
+    "usage": "actif",
+    "definition_fr": "Faire tomber un appareil volant en le frappant.",
+    "translation_cn": "击落",
+    "exemple": "La défense antiaérienne a abattu un drone ennemi.",
+    "note": "Au sens militaire, désigne la destruction ou le renversement d'une cible.",
+    "context": "Le haut commandement militaire iranien a déclaré, samedi 5 décembre, que l'avion de chasse américain avait été abattu par un tir ami.",
+    "synonymes": [
+     "détruire",
+     "couler"
+    ],
+    "famille": [
+     "abattage (m.)",
+     "abattement (m.)"
+    ],
+    "collocations": [
+     "abattre un avion",
+     "être abattu en vol"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "id": "1oer6qx",
+    "kind": "expression",
+    "term": "faire état de",
+    "surface": "fait état de",
+    "usage": "actif",
+    "definition_fr": "Rapporter, déclarer ou mentionner officiellement une information.",
+    "translation_cn": "报告，提到，通报",
+    "exemple": "Le ministère des Affaires étrangères a fait état de négociations prometteuses.",
+    "note": "Formulation très courante dans le style journalistique et diplomatique.",
+    "context": "Washington a fait état de la perte de plusieurs avions au cours de ce conflit, notamment quatre F-15 - dont l'un a été abattu par …",
+    "collocations": [
+     "faire état de pertes",
+     "faire état de progrès"
+    ]
+   },
+   {
+    "id": "e13b8j",
+    "kind": "expression",
+    "term": "sous couvert d'anonymat",
+    "surface": "sous couvert d'anonymat",
+    "usage": "actif",
+    "definition_fr": "En conservant l'identité secrète de la source d'information.",
+    "translation_cn": "在要求 匿名/保密 的情况下",
+    "exemple": "Un diplomate a confirmé la nouvelle sous couvert d'anonymat.",
+    "note": "Invariable. Indispensable dans la presse d'information politique.",
+    "context": "Plus tôt, le Washington Post avait rapporté le crash d'un appareil de l'armée américaine près du détroit d'Ormuz, citant un responsable sous couvert d'anonymat.",
+    "collocations": [
+     "s'exprimer sous couvert d'anonymat",
+     "déclarer sous couvert d'anonymat"
+    ]
+   },
+   {
+    "id": "os7zzp",
+    "kind": "expression",
+    "term": "un tir ami (m.)",
+    "surface": "tir ami",
+    "usage": "passif",
+    "definition_fr": "Tir accidentel provenant de ses propres forces armées ou de ses alliés.",
+    "translation_cn": "误伤，友军误击",
+    "exemple": "L'enquête conclut que l'hélicoptère a été détruit par un tir ami.",
+    "note": "Expression militaire désignant un cas de fratricide involontaire.",
+    "context": "Le haut commandement militaire iranien a déclaré, samedi 5 décembre, que l'avion de chasse américain avait été abattu par un tir ami.",
+    "collocations": [
+     "victime d'un tir ami",
+     "être touché par un tir ami"
+    ]
+   },
+   {
+    "id": "1mx7b8",
+    "kind": "expression",
+    "term": "une éjection d'urgence (f.)",
+    "surface": "éjection d'urgence",
+    "usage": "passif",
+    "definition_fr": "Sortie précipitée du pilote d'un avion militaire grâce à un siège éjectable.",
+    "translation_cn": "紧急跳伞，紧急弹射",
+    "exemple": "Le pilote a réussi son éjection d'urgence juste avant l'impact.",
+    "note": "Utilisé principalement en aéronautique militaire.",
+    "context": "… (Centcom), en précisant que le sauvetage du pilote avait eu lieu vendredi 4 décembre, « après une éjection d'urgence au large des côtes d'Oman ».",
+    "collocations": [
+     "procéder à une éjection d'urgence"
+    ]
+   },
+   {
+    "id": "1j5crvv",
+    "kind": "expression",
+    "term": "au large de",
+    "surface": "au large des",
+    "usage": "actif",
+    "definition_fr": "À une certaine distance en mer par rapport à une côte.",
+    "translation_cn": "在……近海，在……外海",
+    "exemple": "Le pétrolier a été arraisonné au large des côtes libyennes.",
+    "note": "Toujours suivi d'un nom de lieu géographique ou de côte.",
+    "context": "… (Centcom), en précisant que le sauvetage du pilote avait eu lieu vendredi 4 décembre, « après une éjection d'urgence au large des côtes d'Oman ».",
+    "collocations": [
+     "au large des côtes",
+     "naviguer au large"
+    ]
+   },
+   {
+    "id": "8izx8u",
+    "kind": "expression",
+    "term": "être proche du dossier",
+    "surface": "proches du dossier",
+    "usage": "actif",
+    "definition_fr": "Avoir une connaissance directe et confidentielle d'une affaire en cours.",
+    "translation_cn": "知情人士，接近该案/该案卷的人士",
+    "exemple": "Selon des sources proches du dossier, le rachat sera annoncé demain.",
+    "note": "Très fréquent en presse économique, juridique ou politique.",
+    "context": "… Wall Street Journal avait pour sa part indiqué, citant des sources proches du dossier, que le pilote avait été récupéré à l'aide d'un drone naval, …",
+    "collocations": [
+     "une source proche du dossier",
+     "selon des personnes proches du dossier"
+    ]
+   },
+   {
+    "id": "bzvoat",
+    "kind": "expression",
+    "term": "s'en prendre à",
+    "surface": "s'en prend",
+    "usage": "actif",
+    "definition_fr": "Attaquer, agresser ou critiquer violemment quelqu'un ou quelque chose.",
+    "translation_cn": "攻击，袭击，指责",
+    "exemple": "Le gouvernement s'en prend ouvertement aux spéculateurs financiers.",
+    "note": "Verbe pronominal invariable dans la structure « s'en prendre à ».",
+    "context": "… déclenché par des frappes israélo-américaines sur l'Iran le 28 février, Téhéran s'en prend régulièrement aux navires qui tentent d'emprunter sans autorisation le détroit d'Ormuz, passage …",
+    "collocations": [
+     "s'en prendre aux civils",
+     "s'en prendre aux navires"
+    ]
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "1pkeajb",
+    "kind": "connecteur",
+    "term": "après que",
+    "surface": "après que",
+    "usage": "actif",
+    "definition_fr": "Marque l'antériorité d'un fait par rapport à un autre.",
+    "translation_cn": "在……之后",
+    "exemple": "",
+    "note": "En français soutenu, « après que » est suivi de l'indicatif (ici « ont rapporté ») et non du subjonctif.",
+    "context": "… vendredi 4 décembre, qu'un pilote américain de F-16 avait été secouru, après que des médias américains ont rapporté qu'un de ces avions de combat s'était …",
+    "fonction": "temps"
+   },
+   {
+    "id": "lnm50e",
+    "kind": "connecteur",
+    "term": "pour sa part",
+    "surface": "pour sa part",
+    "usage": "actif",
+    "definition_fr": "En ce qui le/la concerne, pour ce qui est de lui/elle.",
+    "translation_cn": "至于，就其而言",
+    "exemple": "",
+    "note": "Sert à introduire un changement d'angle ou le point de vue d'un autre acteur.",
+    "context": "Le Wall Street Journal avait pour sa part indiqué, citant des sources proches du dossier, que le pilote avait été récupéré à l'aide d'un drone …",
+    "fonction": "opposition"
+   },
+   {
+    "id": "92pj3k",
+    "kind": "connecteur",
+    "term": "notamment",
+    "surface": "notamment",
+    "usage": "actif",
+    "definition_fr": "En particulier, entre autres.",
+    "translation_cn": "尤其是，特别是",
+    "exemple": "",
+    "note": "Permet de donner un exemple précis au sein d'un ensemble.",
+    "context": "… de la perte de plusieurs avions au cours de ce conflit, notamment quatre F-15 - dont l'un a été abattu par les forces iraniennes et …",
+    "fonction": "addition"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "Donald Trump a annoncé, vendredi 4 décembre, qu'un pilote américain de F-16 avait été secouru, après que des médias américains ont rapporté qu'un de ces …",
+    "structure": "Concordance des temps et antériorité au passé",
+    "explication": "L'utilisation du plus-que-parfait (« avait été secouru ») associée à l'indicatif passé composé après « après que » (« ont rapporté ») permet de structurer précisément la chronologie des événements rapportés.",
+    "modele": "Le ministre a précisé que les délégations avaient trouvé un accord, après que les négociateurs ont achevé leur dernier tour de table."
+   },
+   {
+    "surface": "Selon cette source, le Pentagone considère que l'incident, impliquant un F-16, aurait probablement été provoqué par un missile sol-air tiré par les forces iraniennes.",
+    "structure": "Conditionnel de réserve journalistique",
+    "explication": "L'emploi du conditionnel passé (« aurait été provoqué ») permet de rapporter une hypothèse sans la prendre à son compte, principe clé de la presse d'information.",
+    "modele": "D'après plusieurs diplomates, la signature du traité aurait été retardée par un désaccord de dernière minute."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "Vous savez, quand on tire suffisamment, on finit par toucher quelque chose de temps en temps",
+    "figure": "Litote / Trivialisation discursive",
+    "effet": "Minimise la gravité de l'attaque ou de l'accident en présentant la perte d'un appareil militaire stratégique comme une simple certitude statistique inévitable."
+   }
+  ],
+  "dropped": 0
+ }
+}
