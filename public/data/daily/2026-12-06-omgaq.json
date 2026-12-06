@@ -1,0 +1,482 @@
+{
+ "id": "2026-12-06-omgaq",
+ "date": "2026-12-06",
+ "title": "À Rome, Marine Le Pen cherche de nouvelles alliances européennes",
+ "source": {
+  "name": "France 24",
+  "url": "https://www.france24.com/fr/france/20261206-%C3%A0-rome-marine-le-pen-cherche-de-nouvelles-alliances-europ%C3%A9ennes",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 650,
+ "model": "gemini-3.6-flash",
+ "analysis": {
+  "title": "Rencontre stratégique entre Marine Le Pen et Giorgia Meloni à Rome",
+  "summary": "En visite à Rome, Marine Le Pen cherche à sceller une alliance avec la Première ministre italienne Giorgia Meloni en vue des prochaines échéances électorales. Malgré des divergences géopolitiques, les deux leaders souverainistes envisagent la création d'une minorité de blocage au sein de l'Union européenne.",
+  "theme": "Europe & institutions",
+  "vocabulaire": [
+   {
+    "id": "12623op",
+    "kind": "vocab",
+    "term": "une convergence (f.)",
+    "surface": "convergences",
+    "usage": "actif",
+    "definition_fr": "Fait d'avoir des opinions ou des intérêts communs.",
+    "translation_cn": "观点或利益的趋同、一致",
+    "exemple": "",
+    "note": "",
+    "context": "Mettant en avant ses convergences avec la cheffe du gouvernement italien, elle a pris ses distances avec le tandem franco-allemand qui est au cœur du …",
+    "synonymes": [
+     "un accord",
+     "une similitude",
+     "une affinité Classical/Soutenu MP non requis ici mais possible accord/accordance"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1h7nur3",
+    "kind": "vocab",
+    "term": "un tandem (m.)",
+    "surface": "tandem",
+    "usage": "actif",
+    "definition_fr": "Association de deux partenaires travaillant ensemble.",
+    "translation_cn": "双头组合，两者之间的合作关系（常指法德轴心）",
+    "exemple": "Le tandem franco-allemand tente de relancer la croissance européenne.",
+    "note": "Très fréquent dans la presse pour qualifier l'axe Paris-Berlin.",
+    "context": "… cheffe du gouvernement italien, elle a pris ses distances avec le tandem franco-allemand qui est au cœur du développement de l'Union européenne depuis des décennies.",
+    "synonymes": [
+     "un duo (m.)",
+     "une association (f.)"
+    ],
+    "famille": [],
+    "collocations": [
+     "le tandem franco-allemand",
+     "former un tandem"
+    ]
+   },
+   {
+    "id": "19y8z39",
+    "kind": "vocab",
+    "term": "souverainiste (adj./n.)",
+    "surface": "souverainistes",
+    "usage": "actif",
+    "definition_fr": "Partisan de la défense de la souveraineté nationale face aux institutions supranationales.",
+    "translation_cn": "主权主义的；主权主义者",
+    "exemple": "Les mouvements souverainistes s'opposent à l'élargissement des compétences bruxelloises.",
+    "note": "",
+    "context": "Deux courants souverainistes",
+    "synonymes": [
+     "nationaliste",
+     "eurosceptique"
+    ],
+    "famille": [
+     "la souveraineté (f.)",
+     "souverain (adj.)"
+    ],
+    "collocations": [
+     "un courant souverainiste",
+     "un parti souverainiste"
+    ]
+   },
+   {
+    "id": "18mar30",
+    "kind": "vocab",
+    "term": "une coalition (f.)",
+    "surface": "coalition",
+    "usage": "actif",
+    "definition_fr": "Alliance temporaire de plusieurs parties ou partis politiques.",
+    "translation_cn": "（政党或国家的）执政联盟，联合体",
+    "exemple": "La coalition au pouvoir a voté le budget de la défense.",
+    "note": "",
+    "context": "… au pouvoir en 2022, Giorgia Meloni est à la tête d'une coalition gouvernementale comprenant également la souverainiste Ligue et le parti de centre-droit Forza Italia.",
+    "synonymes": [
+     "une alliance (f.)",
+     "une union (f.)"
+    ],
+    "famille": [
+     "se coaliser (v.)"
+    ],
+    "collocations": [
+     "une coalition gouvernementale",
+     "former une coalition"
+    ]
+   },
+   {
+    "id": "dr9v7z",
+    "kind": "vocab",
+    "term": "la longévité (f.)",
+    "surface": "longévité",
+    "usage": "actif",
+    "definition_fr": "Durée particulièrement longue d'une fonction, d'un gouvernement ou de la vie.",
+    "translation_cn": "长久，任期长",
+    "exemple": "Ce ministre a battu un record de longévité au sein du gouvernement.",
+    "note": "",
+    "context": "… doit elle aussi affronter des élections l'année prochaine, a battu le record de longévité pour un gouvernement d'après-guerre en Italie, malgré un malaise économique croissant.",
+    "synonymes": [
+     "la durée (f.)",
+     "la pérennité (f.)"
+    ],
+    "famille": [
+     "longevo (archaïque)"
+    ],
+    "collocations": [
+     "un record de longévité",
+     "la longévité politique"
+    ]
+   },
+   {
+    "id": "127xylj",
+    "kind": "vocab",
+    "term": "eurosceptique (adj.)",
+    "surface": "eurosceptique",
+    "usage": "actif",
+    "definition_fr": "Douteux ou hostile vis-à-vis de l'intégration et des politiques européennes.",
+    "translation_cn": "疑欧派的，对欧洲一体化持怀疑态度的",
+    "exemple": "La poussée des partis eurosceptiques inquiète les dirigeants communautaires.",
+    "note": "",
+    "context": "… siège au sein du groupe Patriotes pour l'Europe, avec la Ligue italienne et l'Alternative pour l'Allemagne (AfD), est plus eurosceptique et davantage dans la confrontation.",
+    "synonymes": [
+     "souverainiste"
+    ],
+    "famille": [
+     "l'euroscepticisme (m.)"
+    ],
+    "collocations": [
+     "un parti eurosceptique",
+     "un discours eurosceptique"
+    ]
+   },
+   {
+    "id": "1hbdn2g",
+    "kind": "vocab",
+    "term": "la confrontation (f.)",
+    "surface": "confrontation",
+    "usage": "actif",
+    "definition_fr": "Situation d'opposition directe ou de conflit entre des idées ou des forces.",
+    "translation_cn": "对抗，面面相对的冲突",
+    "exemple": "L'opposition a choisi la voie de la confrontation directe lors du débat budgétaire.",
+    "note": "",
+    "context": "… siège au sein du groupe Patriotes pour l'Europe, avec la Ligue italienne et l'Alternative pour l'Allemagne (AfD), est plus eurosceptique et davantage dans la confrontation.",
+    "synonymes": [
+     "un affrontement (m.)",
+     "un conflit (m.)"
+    ],
+    "famille": [
+     "confronter (v.)"
+    ],
+    "collocations": [
+     "une logique de confrontation",
+     "entrer en confrontation"
+    ]
+   },
+   {
+    "id": "1nqp4ut",
+    "kind": "vocab",
+    "term": "un mandat (m.)",
+    "surface": "mandat",
+    "usage": "actif",
+    "definition_fr": "Charge confiée par les citoyens à un élu pour une durée déterminée.",
+    "translation_cn": "任期；授权",
+    "exemple": "Le chef de l'État a rappelé ses engagements du début de mandat.",
+    "note": "",
+    "context": "Au cours de son mandat, Giorgia Meloni a cherché à maximiser l'influence de Rome en collaborant avec Bruxelles et a apporté un soutien sans faille …",
+    "synonymes": [
+     "une charge (f.)",
+     "une fonction (f.)"
+    ],
+    "famille": [
+     "un mandataire (m.)",
+     "mandater (v.)"
+    ],
+    "collocations": [
+     "au cours de son mandat",
+     "un mandat présidentiel"
+    ]
+   },
+   {
+    "id": "1msr3ax",
+    "kind": "vocab",
+    "term": "sans faille (loc. adj.)",
+    "surface": "sans faille",
+    "usage": "actif",
+    "definition_fr": "Qui ne présente aucune faiblesse, totalement solide et constant.",
+    "translation_cn": "坚定不移的，毫无破绽的",
+    "exemple": "Le gouvernement a réaffirmé son soutien sans faille à cette réforme.",
+    "note": "",
+    "context": "… de son mandat, Giorgia Meloni a cherché à maximiser l'influence de Rome en collaborant avec Bruxelles et a apporté un soutien sans faille à l'Ukraine.",
+    "synonymes": [
+     "indéfectible",
+     "inébranlable"
+    ],
+    "famille": [
+     "une faille (f.)"
+    ],
+    "collocations": [
+     "un soutien sans faille",
+     "une fidélité sans faille"
+    ]
+   },
+   {
+    "id": "14gag3o",
+    "kind": "vocab",
+    "term": "un rapprochement (m.)",
+    "surface": "Rapprochement",
+    "usage": "actif",
+    "definition_fr": "Action d'établir des liens diplomatiques ou politiques plus étroits.",
+    "translation_cn": "靠拢，关系收紧，走近",
+    "exemple": "Le rapprochement des deux mouvements d'opposition a surpris les observateurs.",
+    "note": "",
+    "context": "Rapprochement stratégique",
+    "synonymes": [
+     "une réconciliation (f.)",
+     "un alignement (m.)"
+    ],
+    "famille": [
+     "rapprocher (v.)"
+    ],
+    "collocations": [
+     "un rapprochement stratégique",
+     "amorcer un rapprochement"
+    ]
+   },
+   {
+    "id": "107t6p0",
+    "kind": "vocab",
+    "term": "diverger (v.)",
+    "surface": "divergent",
+    "usage": "actif",
+    "definition_fr": "S'écarter les uns des autres ; ne pas être d'accord.",
+    "translation_cn": "分歧，观点不一致",
+    "exemple": "Leurs avis divergent sur la méthode à employer face à la crise.",
+    "note": "",
+    "context": "… si Marine Le Pen et Giorgia Meloni s'accordent globalement sur des questions comme l'immigration et la sécurité, leurs positions en matière de politique étrangère divergent.",
+    "synonymes": [
+     "s'opposer",
+     "différer"
+    ],
+    "famille": [
+     "une divergence (f.)",
+     "divergent (adj.)"
+    ],
+    "collocations": [
+     "diverger sur un sujet",
+     "des vues qui divergent"
+    ]
+   },
+   {
+    "id": "4kc8zd",
+    "kind": "vocab",
+    "term": "la dédiabolisation (f.)",
+    "surface": "dédiabolisation",
+    "usage": "passif",
+    "definition_fr": "Action d'adoucir l'image d'un parti ou d'une personnalité réputé extrême pour le rendre acceptable.",
+    "translation_cn": "去情魔化，重塑公众形象（使其更为主流）",
+    "exemple": "La dédiabolisation du parti a permis de séduire un électorat plus modéré.",
+    "note": "",
+    "context": "la dédiabolisation du RN à l’épreuve des affaires d’antisémitisme",
+    "synonymes": [
+     "la normalisation (f.)",
+     "la banalisation (f.)"
+    ],
+    "famille": [
+     "dédiaboliser (v.)",
+     "diaboliser (v.)"
+    ],
+    "collocations": [
+     "la stratégie de dédiabolisation",
+     "poursuivre la dédiabolisation"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "id": "dy9mby",
+    "kind": "expression",
+    "term": "une minorité de blocage (f.)",
+    "surface": "minorité de blocage",
+    "usage": "actif",
+    "definition_fr": "Nombre suffisant de voix permettant d'empêcher l'adoption d'une décision au sein d'une institution.",
+    "translation_cn": "少数否决权（足以阻止决议通过的少数票）",
+    "exemple": "Ces trois pays espèrent former une minorité de blocage au Conseil européen.",
+    "note": "",
+    "context": "… pourrait constituer, avec Rome, Madrid et Varsovie à droite, une \"minorité de blocage\" capable de modifier l'orientation de l'Union européenne si elle est elle-même élue …",
+    "collocations": [
+     "constituer une minorité de blocage",
+     "former une minorité de blocage"
+    ]
+   },
+   {
+    "id": "16h9caj",
+    "kind": "expression",
+    "term": "prendre ses distances avec (loc. v.)",
+    "surface": "pris ses distances avec",
+    "usage": "actif",
+    "definition_fr": "S'éloigner progressivement ou manifester son désaccord par rapport à une alliance ou une idée.",
+    "translation_cn": "与……保持距离，疏远",
+    "exemple": "Le député a pris ses distances avec la ligne officielle de son parti.",
+    "note": "",
+    "context": "… avant ses convergences avec la cheffe du gouvernement italien, elle a pris ses distances avec le tandem franco-allemand qui est au cœur du développement de …",
+    "collocations": [
+     "prendre ses distances avec un allié",
+     "prendre publiquement ses distances"
+    ]
+   },
+   {
+    "id": "17blght",
+    "kind": "expression",
+    "term": "mettre en avant (loc. v.)",
+    "surface": "Mettant en avant",
+    "usage": "actif",
+    "definition_fr": "Souligner, insister sur un point pour capter l'attention.",
+    "translation_cn": "强调，凸显，着重提出",
+    "exemple": "Le candidat a mis en avant son bilan économique pendant la campagne.",
+    "note": "",
+    "context": "Mettant en avant ses convergences avec la cheffe du gouvernement italien, elle a pris ses distances avec le tandem franco-allemand qui est au cœur du …",
+    "collocations": [
+     "mettre en avant des arguments",
+     "mettre en avant les compétences"
+    ]
+   },
+   {
+    "id": "vv3dmp",
+    "kind": "expression",
+    "term": "porter au pouvoir (loc. v.)",
+    "surface": "porter au pouvoir",
+    "usage": "actif",
+    "definition_fr": "Faire accéder une personne ou un parti à la direction de l'État par les urnes.",
+    "translation_cn": "推举上台，拥立执政",
+    "exemple": "Les électeurs ont porté la coalition de droite au pouvoir.",
+    "note": "",
+    "context": "\"Si les Français décident de me porter au pouvoir, la Première ministre sait qu'elle pourra compter sur la France et sur toutes les forces européennes …",
+    "collocations": [
+     "être porté au pouvoir",
+     "porter un candidat au pouvoir"
+    ]
+   },
+   {
+    "id": "kct0iu",
+    "kind": "expression",
+    "term": "bouleverser le rapport de force (loc. v.)",
+    "surface": "bouleverser les rapports de force",
+    "usage": "actif",
+    "definition_fr": "Modifier profondément l'équilibre du pouvoir entre différentes entités politiques.",
+    "translation_cn": "改变力量对比，打乱权力格局",
+    "exemple": "L'entrée de ce nouveau parti au Parlement risque de bouleverser le rapport de force.",
+    "note": "",
+    "context": "En cas d'issue favorable aux élections pour l'une et l'autre, leur entente pourrait bouleverser les rapports de force politiques à l'échelle du continent.",
+    "collocations": [
+     "bouleverser le rapport de force",
+     "inverser le rapport de force"
+    ]
+   },
+   {
+    "id": "cjnvb2",
+    "kind": "expression",
+    "term": "siéger au sein de (loc. v.)",
+    "surface": "siège au sein du",
+    "usage": "actif",
+    "definition_fr": "Faire partie d'un groupe, d'une assemblée ou d'une institution politique.",
+    "translation_cn": "在……中占有席位，在……履职",
+    "exemple": "Plusieurs députés ont refusé de siéger au sein de ce comité.",
+    "note": "",
+    "context": "Le Rassemblement national, qui siège au sein du groupe Patriotes pour l'Europe, avec la Ligue italienne et l'Alternative pour l'Allemagne (AfD), est plus eurosceptique et …",
+    "collocations": [
+     "siéger au sein d'une commission",
+     "siéger au Parlement"
+    ]
+   },
+   {
+    "id": "p2cpdq",
+    "kind": "expression",
+    "term": "mettre de côté (loc. v.)",
+    "surface": "mises de côté",
+    "usage": "actif",
+    "definition_fr": "Mettre provisoirement entre parenthèses un désaccord ou un projet.",
+    "translation_cn": "搁置，暂不考虑",
+    "exemple": "Les dirigeants ont accepté de mettre de côté leurs divergences idéologiques.",
+    "note": "",
+    "context": "… à l'élection présidentielle pour la quatrième fois, n'a jamais été aussi proche de l'Élysée, ses divergences stratégiques avec Giorgia Meloni pourraient être mises de côté.",
+    "collocations": [
+     "mettre de côté les querelles",
+     "mettre de côté les différends"
+    ]
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "yj8u7j",
+    "kind": "connecteur",
+    "term": "alors que",
+    "surface": "Alors que",
+    "usage": "actif",
+    "definition_fr": "Sert à introduire une opposition ou une simultanéité entre deux faits.",
+    "translation_cn": "虽然，尽管；而",
+    "exemple": "",
+    "note": "Suivi de l'indicatif. Marque le contraste dans une situation donnée.",
+    "context": "Alors que la dirigeante d'extrême droite française, candidate à l'élection présidentielle pour la quatrième fois, n'a jamais été aussi proche de l'Élysée, ses divergences stratégiques …",
+    "fonction": "opposition"
+   },
+   {
+    "id": "n8phlj",
+    "kind": "connecteur",
+    "term": "mais",
+    "surface": "Mais",
+    "usage": "actif",
+    "definition_fr": "Marque une opposition ou une nuance restrictive entre deux idées.",
+    "translation_cn": "但是，然而",
+    "exemple": "",
+    "note": "Classique mais fondamental dans la structuration des arguments.",
+    "context": "Mais si Marine Le Pen et Giorgia Meloni s'accordent globalement sur des questions comme l'immigration et la sécurité, leurs positions en matière de politique étrangère …",
+    "fonction": "opposition"
+   },
+   {
+    "id": "1t5r5qm",
+    "kind": "connecteur",
+    "term": "en cas de",
+    "surface": "en cas de",
+    "usage": "actif",
+    "definition_fr": "Introduit une éventualité ou une hypothèse.",
+    "translation_cn": "万一，在……情况下",
+    "exemple": "",
+    "note": "Toujours suivi d'un nom sans article.",
+    "context": "La candidate du parti d'extrême droite Rassemblement national (RN) espère consolider ses alliances au sein de la droite européenne en cas de victoire.",
+    "fonction": "condition"
+   },
+   {
+    "id": "1qnsyw3",
+    "kind": "connecteur",
+    "term": "malgré",
+    "surface": "malgré",
+    "usage": "actif",
+    "definition_fr": "Introduit un fait qui n'empêche pas la réalisation du fait principal.",
+    "translation_cn": "尽管，不管",
+    "exemple": "",
+    "note": "Régulièrement suivi d'un nom.",
+    "context": "… doit elle aussi affronter des élections l'année prochaine, a battu le record de longévité pour un gouvernement d'après-guerre en Italie, malgré un malaise économique croissant.",
+    "fonction": "concession"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "Si les Français décident de me porter au pouvoir, la Première ministre sait qu'elle pourra compter sur la France",
+    "structure": "Conditionnelle au présent de l'indicatif + futur simple",
+    "explication": "Exprime une hypothèse réaliste ou probable projetée dans l'avenir politique.",
+    "modele": "Si le gouvernement adopte cette loi budgétaire, les marchés réagiront immédiatement favorablement."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "une \"minorité de blocage\" capable de modifier l'orientation de l'Union européenne",
+    "figure": "Formulation euphémistique / Métaphore institutionnelle",
+    "effet": "Présente une démarche d'entrave comme un moyen d'action constructif pour influer sur les décisions."
+   },
+   {
+    "surface": "ses divergences stratégiques avec Giorgia Meloni pourraient être mises de côté",
+    "figure": "Emploi du passif au conditionnel",
+    "effet": "Atténue l'idée d'un renoncement idéologique en présentant l'alliance pragmatique comme inéluctable."
+   }
+  ],
+  "dropped": 2
+ }
+}
