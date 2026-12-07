@@ -1,0 +1,448 @@
+{
+ "id": "2026-12-07-18roh",
+ "date": "2026-12-07",
+ "title": "Israël: le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour évincer Benyamin Netanyahu",
+ "source": {
+  "name": "RFI",
+  "url": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-le-centriste-gadi-eisenkot-annonce-%C3%AAtre-en-mesure-de-former-un-gouvernement",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 721,
+ "model": "gemini-3.5-flash",
+ "analysis": {
+  "title": "Annonce de formation d'un gouvernement d'urgence en Israël",
+  "summary": "Après un mois de tractations, le centriste Gadi Eisenkot annonce former un gouvernement d'urgence minoritaire en Israël. Malgré l'absence d'accord avec les partis ultra-orthodoxes, cette étape prépare le vote de confiance à la Knesset pour remplacer Benyamin Netanyahu.",
+  "theme": "Politique intérieure",
+  "vocabulaire": [
+   {
+    "id": "r5swbr",
+    "kind": "vocab",
+    "term": "une tractation (f.)",
+    "surface": "tractations",
+    "usage": "actif",
+    "definition_fr": "Négociation politique ou financière menée de façon prudente ou discrète.",
+    "translation_cn": "谈判；勾心斗角",
+    "exemple": "",
+    "note": "",
+    "context": "Au terme de quatre semaines de tractations, le centriste Gadi Eisenkot a annoncé dimanche 6 décembre être en mesure de former un gouvernement d'urgence pour …",
+    "synonymes": [
+     "négociations",
+     "pourparlers",
+     "manœuvres"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1tri8se",
+    "kind": "vocab",
+    "term": "inflammable",
+    "surface": "inflammable",
+    "usage": "actif",
+    "definition_fr": "Sujet à s'enflammer rapidement ou à devenir incontrôlable.",
+    "translation_cn": "易燃的；易化且发一触即发的",
+    "exemple": "",
+    "note": "",
+    "context": "… fallait plus attendre et ne pas demander au président Isaac Herzog une prolongation du délai pour former un gouvernement, jugeant la situation politique trop inflammable.",
+    "synonymes": [],
+    "famille": [],
+    "collocations": [
+     "situation inflammable",
+     "climat inflammable"
+    ]
+   },
+   {
+    "id": "1h4sila",
+    "kind": "vocab",
+    "term": "imparti",
+    "surface": "imparti",
+    "usage": "actif",
+    "definition_fr": "Accordé ou attribué pour accomplir une tâche dans un délai précis.",
+    "translation_cn": "给定的，指定的（时间等）",
+    "exemple": "",
+    "note": "",
+    "context": "… indiqué son parti centriste, Yashar, dans un communiqué publié sur le fil, alors que ce dimanche était le dernier jour imparti pour composer un gouvernement.",
+    "synonymes": [],
+    "famille": [],
+    "collocations": [
+     "délai imparti",
+     "temps imparti"
+    ]
+   },
+   {
+    "id": "16p9sbe",
+    "kind": "vocab",
+    "term": "une allocution (f.)",
+    "surface": "allocution",
+    "usage": "actif",
+    "definition_fr": "Discours court prononcé par une personnalité dans une circonstance particulière.",
+    "translation_cn": "简短致辞，演说",
+    "exemple": "",
+    "note": "",
+    "context": "Dans une allocution vidéo diffusée dimanche soir, Gadi Eisenkot a accusé Benyamin Netanyahu d'avoir mené Israël à son « point le plus bas », et …",
+    "synonymes": [],
+    "famille": [],
+    "collocations": [
+     "allocution télévisée",
+     "prononcer une allocution"
+    ]
+   },
+   {
+    "id": "17wm7cb",
+    "kind": "vocab",
+    "term": "déterminant",
+    "surface": "déterminant",
+    "usage": "actif",
+    "definition_fr": "Qui produit une décision décisive ou produit un effet capital.",
+    "translation_cn": "起决定性作用的",
+    "exemple": "",
+    "note": "",
+    "context": "Le vote ou l'abstention des députés des partis arabes et ultra-orthodoxes sera donc déterminant.",
+    "synonymes": [],
+    "famille": [],
+    "collocations": [
+     "rôle déterminant",
+     "facteur déterminant"
+    ]
+   },
+   {
+    "id": "fi4nls",
+    "kind": "vocab",
+    "term": "une concession (f.)",
+    "surface": "concessions",
+    "usage": "actif",
+    "definition_fr": "Abandon d'un droit ou d'une prétention pour parvenir à un accord.",
+    "translation_cn": "让步，妥协",
+    "exemple": "",
+    "note": "",
+    "context": "« La coalition n'est pas parfaite, il faut savoir faire des concessions.",
+    "synonymes": [],
+    "famille": [],
+    "collocations": [
+     "faire des concessions",
+     "obtenir des concessions"
+    ]
+   },
+   {
+    "id": "1e21jh2",
+    "kind": "vocab",
+    "term": "une destitution (f.)",
+    "surface": "destitution",
+    "usage": "actif",
+    "definition_fr": "Action d'enlever formellement ses fonctions à un haut responsable.",
+    "translation_cn": "罢免，撤职",
+    "exemple": "",
+    "note": "",
+    "context": "Ce vote de confiance ouvre surtout la voie à la destitution de Benyamin Netanyahu.",
+    "synonymes": [],
+    "famille": [],
+    "collocations": [
+     "destitution d'un président",
+     "procédure de destitution"
+    ]
+   },
+   {
+    "id": "wp4ivz",
+    "kind": "vocab",
+    "term": "une infamie (f.)",
+    "surface": "infamie",
+    "usage": "passif",
+    "definition_fr": "Caractère de ce qui est déshonorant ou odieux.",
+    "translation_cn": "耻辱，极恶之行",
+    "exemple": "",
+    "note": "",
+    "context": "… Ben-Gvir ironise sur cette dépendance, tandis que Bezalel Smotrich promet l'infamie historique aux députés du bloc rival qui ne feraient pas défection, rapporte notre correspondant …",
+    "synonymes": [],
+    "famille": [],
+    "collocations": [
+     "couvrir d'infamie",
+     "promettre l'infamie"
+    ]
+   },
+   {
+    "id": "1we13wx",
+    "kind": "vocab",
+    "term": "une défection (f.)",
+    "surface": "défection",
+    "usage": "actif",
+    "definition_fr": "Abandon d'un parti, d'une cause ou d'un engagement politique.",
+    "translation_cn": "变节，脱离，叛离",
+    "exemple": "",
+    "note": "",
+    "context": "… dépendance, tandis que Bezalel Smotrich promet l'infamie historique aux députés du bloc rival qui ne feraient pas défection, rapporte notre correspondant à Jérusalem, Michel Paul.",
+    "synonymes": [],
+    "famille": [],
+    "collocations": [
+     "faire défection",
+     "risquer la défection"
+    ]
+   },
+   {
+    "id": "1eysaey",
+    "kind": "vocab",
+    "term": "un soulagement (m.)",
+    "surface": "soulagement",
+    "usage": "actif",
+    "definition_fr": "Sentiment de délivrance après une inquiétude ou une épreuve.",
+    "translation_cn": "宽慰，轻松",
+    "exemple": "",
+    "note": "",
+    "context": "C'est vraiment un grand soulagement d'entendre Eisenkot dire, selon la formule consacrée : «Je peux le faire».",
+    "synonymes": [],
+    "famille": [],
+    "collocations": [
+     "grand soulagement",
+     "exprimer son soulagement"
+    ]
+   },
+   {
+    "id": "19kjlj8",
+    "kind": "vocab",
+    "term": "délibérément",
+    "surface": "délibérément",
+    "usage": "actif",
+    "definition_fr": "De manière intentionnelle et réfléchie.",
+    "translation_cn": "故意地，蓄意地",
+    "exemple": "",
+    "note": "",
+    "context": "… sur des « ennemis » d'Israël : « Gadi Eisenkot choisit délibérément un gouvernement minoritaire dominé par ses partenaires qui soutiennent le terrorisme et sont …",
+    "synonymes": [],
+    "famille": [],
+    "collocations": [
+     "choisir délibérément",
+     "agir délibérément"
+    ]
+   },
+   {
+    "id": "17s9arh",
+    "kind": "vocab",
+    "term": "sortant",
+    "surface": "sortant",
+    "usage": "actif",
+    "definition_fr": "Se dit d'un élu ou dirigeant arrivé au terme de son mandat.",
+    "translation_cn": "即将卸任的",
+    "exemple": "",
+    "note": "",
+    "context": "… Le camp du Premier ministre sortant a aussitôt accusé son rival centriste de s'appuyer sur des « ennemis » d'Israël : « Gadi Eisenkot …",
+    "synonymes": [],
+    "famille": [],
+    "collocations": [
+     "Premier ministre sortant",
+     "président sortant"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "id": "uiwf4e",
+    "kind": "expression",
+    "term": "être en mesure de",
+    "surface": "être en mesure de",
+    "usage": "actif",
+    "definition_fr": "Avoir les capacités, les moyens ou le pouvoir de faire quelque chose.",
+    "translation_cn": "能够，有能力做...",
+    "exemple": "",
+    "note": "",
+    "context": "… de tractations, le centriste Gadi Eisenkot a annoncé dimanche 6 décembre être en mesure de former un gouvernement d'urgence pour remplacer celui de Benyamin Netanyahu.",
+    "collocations": [
+     "être en mesure de décider",
+     "être en mesure d'agir"
+    ]
+   },
+   {
+    "id": "j7j2l6",
+    "kind": "expression",
+    "term": "un vote de confiance (m.)",
+    "surface": "vote de confiance",
+    "usage": "actif",
+    "definition_fr": "Procédure par laquelle le parlement valide la légitimité du gouvernement.",
+    "translation_cn": "信任投票",
+    "exemple": "",
+    "note": "",
+    "context": "Mais faute d'accord avec les partis ultra-orthodoxes, il s'apprête à soumettre au vote de confiance de la Knesset une coalition minoritaire, à l'équilibre particulièrement fragile.",
+    "collocations": [
+     "soumettre au vote de confiance",
+     "obtenir le vote de confiance"
+    ]
+   },
+   {
+    "id": "1o3vwff",
+    "kind": "expression",
+    "term": "sur le fil",
+    "surface": "sur le fil",
+    "usage": "actif",
+    "definition_fr": "Au tout dernier moment possible, juste avant l'échéance.",
+    "translation_cn": "压线，在最后一刻",
+    "exemple": "",
+    "note": "",
+    "context": "… », a indiqué son parti centriste, Yashar, dans un communiqué publié sur le fil, alors que ce dimanche était le dernier jour imparti pour composer …",
+    "collocations": [
+     "réussir sur le fil",
+     "publier sur le fil"
+    ]
+   },
+   {
+    "id": "1070lxm",
+    "kind": "expression",
+    "term": "activer le frein d'urgence",
+    "surface": "activer le frein d'urgence",
+    "usage": "actif",
+    "definition_fr": "Prendre une mesure radicale immédiate pour stopper un désastre.",
+    "translation_cn": "拉响紧急刹车",
+    "exemple": "",
+    "note": "",
+    "context": "… son « point le plus bas », et estimé qu'il était « temps d'activer le frein d'urgence » et de « changer de cap ».",
+    "collocations": [
+     "devoir activer le frein d'urgence",
+     "décider d'activer le frein d'urgence"
+    ]
+   },
+   {
+    "id": "gddlfw",
+    "kind": "expression",
+    "term": "changer de cap",
+    "surface": "changer de cap",
+    "usage": "actif",
+    "definition_fr": "Modifier radicalement d'orientation politique ou d'orientation stratégique.",
+    "translation_cn": "改变航向，改变方针",
+    "exemple": "",
+    "note": "",
+    "context": "… son « point le plus bas », et estimé qu'il était « temps d'activer le frein d'urgence » et de « changer de cap ».",
+    "collocations": [
+     "changer de cap politique",
+     "obliger à changer de cap"
+    ]
+   },
+   {
+    "id": "zj2bd0",
+    "kind": "expression",
+    "term": "selon la formule consacrée",
+    "surface": "selon la formule consacrée",
+    "usage": "actif",
+    "definition_fr": "D'après l'expression rituelle ou habituelle dans ce contexte.",
+    "translation_cn": "按照惯用套话",
+    "exemple": "",
+    "note": "",
+    "context": "C'est vraiment un grand soulagement d'entendre Eisenkot dire, selon la formule consacrée : «Je peux le faire».",
+    "collocations": [
+     "déclarer selon la formule consacrée",
+     "s'exprimer selon la formule consacrée"
+    ]
+   },
+   {
+    "id": "ljocw9",
+    "kind": "expression",
+    "term": "ouvrir la voie à",
+    "surface": "ouvre surtout la voie à",
+    "usage": "actif",
+    "definition_fr": "Rendre possible une évolution, faciliter la réalisation de quelque chose.",
+    "translation_cn": "为...铺平道路",
+    "exemple": "",
+    "note": "",
+    "context": "Ce vote de confiance ouvre surtout la voie à la destitution de Benyamin Netanyahu.",
+    "collocations": [
+     "ouvrir la voie à des réformes",
+     "ouvrir la voie à des négociations"
+    ]
+   },
+   {
+    "id": "3sowlj",
+    "kind": "expression",
+    "term": "dans un second temps",
+    "surface": "dans un second temps",
+    "usage": "actif",
+    "definition_fr": "Dans une étape ultérieure, après une première phase.",
+    "translation_cn": "下一步，在第二阶段",
+    "exemple": "",
+    "note": "",
+    "context": "Gadi Eisenkot souhaite élargir dans un second temps son cabinet d'urgence très restreint, ou bien il convoquera de nouvelles élections.",
+    "collocations": [
+     "envisager dans un second temps",
+     "traiter dans un second temps"
+    ]
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "am812u",
+    "kind": "connecteur",
+    "term": "pour autant",
+    "surface": "pour autant",
+    "usage": "actif",
+    "definition_fr": "Malgré cela ; s'emploie principalement avec une négation.",
+    "translation_cn": "即便如此（也不...）",
+    "exemple": "",
+    "note": "Généralement combiné avec 'sans' ou 'ne pas'.",
+    "context": "… du délai qui lui avait été accordé, être en mesure de former un gouvernement, sans avoir pour autant bouclé ses négociations avec les partis ultra-orthodoxes.",
+    "fonction": "concession"
+   },
+   {
+    "id": "1dvnp4k",
+    "kind": "connecteur",
+    "term": "désormais",
+    "surface": "désormais",
+    "usage": "actif",
+    "definition_fr": "À partir du moment présent ou du moment indiqué.",
+    "translation_cn": "从此，今后",
+    "exemple": "",
+    "note": "Indique un changement de situation durable.",
+    "context": "Le président de la Knesset dispose désormais de sept jours pour organiser le vote de confiance, qui pourrait avoir lieu dès mercredi, selon plusieurs médias …",
+    "fonction": "temps"
+   },
+   {
+    "id": "gxnoen",
+    "kind": "connecteur",
+    "term": "donc",
+    "surface": "donc",
+    "usage": "actif",
+    "definition_fr": "Marque la conséquence logique d'une affirmation précédente.",
+    "translation_cn": "因此，所以",
+    "exemple": "",
+    "note": "Très fréquent pour structurer une démonstration rapide à l'oral.",
+    "context": "Lors d'un entretien téléphonique avec Isaac Herzog, Gadi Eisenkot a donc « décidé de soumettre le 38e gouvernement de l'État d'Israël à l'approbation de la …",
+    "fonction": "conséquence"
+   },
+   {
+    "id": "1105t7v",
+    "kind": "connecteur",
+    "term": "de son côté",
+    "surface": "de son côté",
+    "usage": "actif",
+    "definition_fr": "En ce qui concerne cette personne ou cet acteur précis.",
+    "translation_cn": "在方面，则",
+    "exemple": "",
+    "note": "Utile pour mettre en parallèle deux attitudes dans une actualité.",
+    "context": "« Eisenkot a décidé : un gouvernement », affiche de son côté le quotidien Yedioth Ahronoth, qui prévient pourtant : « La bataille ne fait …",
+    "fonction": "opposition"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "à trois heures de l'expiration du délai qui lui avait été accordé, être en mesure de former un gouvernement",
+    "structure": "Complément circonstanciel de temps complexe + Infinitif de déclaration",
+    "explication": "Utilisation d'un complément circonstanciel très précis placé en tête pour accentuer le caractère dramatique et serré du calendrier politique.",
+    "modele": "À deux jours de l'ouverture du sommet, les diplomates affirment être en mesure de signer le traité."
+   },
+   {
+    "surface": "qui refusent toujours le service militaire pour tous, rapportait notre correspondante",
+    "structure": "Inversion du sujet dans la proposition incise",
+    "explication": "Dans le style journalistique, le sujet suit le verbe déclaratif pour fluidifier le texte et insérer l'attribution de la source.",
+    "modele": "Les tensions restent vives à la frontière, expliquait notre envoyé spécial."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "activer le frein d'urgence",
+    "figure": "Métaphore",
+    "effet": "Assimile la conduite du pays à un véhicule hors de contrôle pour justifier une intervention politique brusque mais nécessaire."
+   },
+   {
+    "surface": "C'est la personne qui peut rassembler le plus, donc j'ai un grand espoir",
+    "figure": "Argument d'autorité par le consensus",
+    "effet": "Valorise la figure politique non par son programme idéologique, mais par sa capacité pragmatique d'unification."
+   }
+  ],
+  "dropped": 1
+ }
+}
