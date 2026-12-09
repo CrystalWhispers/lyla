@@ -1,0 +1,432 @@
+{
+ "id": "2026-12-09-gysnz",
+ "date": "2026-12-09",
+ "title": "Restaurants français : les raisons d'une crise",
+ "source": {
+  "name": "France 24",
+  "url": "https://www.france24.com/fr/%C3%A9missions/c-est-en-france/20261209-restaurants-fran%C3%A7ais-les-raisons-d-une-cris",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 773,
+ "model": "gemini-3.6-flash",
+ "analysis": {
+  "title": "La crise de la restauration traditionnelle et l'essor du chaîné",
+  "summary": "Face à la baisse du pouvoir d'achat, aux mutations du travail et à l'inflation des coûts, les restaurants indépendants subissent une vague de liquidations. En revanche, les chaînes de restauration rapide tirent leur épingle du jeu grâce aux économies d'échelle.",
+  "theme": "Économie & finances publiques",
+  "vocabulaire": [
+   {
+    "id": "1wycp76",
+    "kind": "vocab",
+    "term": "une liquidation judiciaire (f.)",
+    "surface": "liquidation judiciaire",
+    "usage": "actif",
+    "definition_fr": "Procédure mettant fin à l'activité d'une entreprise incapable de payer ses dettes.",
+    "translation_cn": "司法清算",
+    "exemple": "",
+    "note": "",
+    "context": "Treize ans plus tard, le restaurant est placé en liquidation judiciaire, criblé de dettes.",
+    "synonymes": [
+     "une faillite",
+     "un dépôt de bilan",
+     "une fermeture définitive"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "140hokb",
+    "kind": "vocab",
+    "term": "plomber (v.)",
+    "surface": "plombé",
+    "usage": "actif",
+    "definition_fr": "Peser lourdement sur quelque chose et lui nuire.",
+    "translation_cn": "拖累，使重挫",
+    "exemple": "",
+    "note": "",
+    "context": "\"Les deux premières années, on a très bien travaillé\", explique Stéphane Antoine, avant d'énumérer les événements qui ont plombé son activité.",
+    "synonymes": [
+     "grever",
+     "handicaper",
+     "compromettre"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "8fxsmu",
+    "kind": "vocab",
+    "term": "un pouvoir d'achat (m.)",
+    "surface": "pouvoir d'achat",
+    "usage": "actif",
+    "definition_fr": "Capacité d'achat de biens et services avec un revenu donné.",
+    "translation_cn": "购买力",
+    "exemple": "",
+    "note": "",
+    "context": "Baisse du pouvoir d'achat",
+    "synonymes": [
+     "la capacité financière"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1o0u7h8",
+    "kind": "vocab",
+    "term": "une charge (f.)",
+    "surface": "charges",
+    "usage": "actif",
+    "definition_fr": "Dépenses obligatoires engagées par une entreprise pour fonctionner.",
+    "translation_cn": "（企业）开支，费用",
+    "exemple": "",
+    "note": "",
+    "context": "Hausse des charges",
+    "synonymes": [
+     "des frais",
+     "des coûts",
+     "des dépenses"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "154m43s",
+    "kind": "vocab",
+    "term": "une matière première (f.)",
+    "surface": "matières premières",
+    "usage": "actif",
+    "definition_fr": "Produit brut utilisé dans la production de biens.",
+    "translation_cn": "原材料",
+    "exemple": "",
+    "note": "",
+    "context": "Parallèlement à la baisse du chiffre d'affaires, les restaurateurs font face à l'augmentation du prix des matières premières, qui aggravent d'autant plus leurs difficultés financières.",
+    "synonymes": [
+     "une ressource de base"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1hwtouu",
+    "kind": "vocab",
+    "term": "une denrée alimentaire (f.)",
+    "surface": "denrées alimentaires",
+    "usage": "passif",
+    "definition_fr": "Produit qui sert à l'alimentation.",
+    "translation_cn": "食品，农副产品",
+    "exemple": "",
+    "note": "",
+    "context": "Les tensions géopolitiques et le changement climatique ont aussi fait grimper le prix des denrées alimentaires, avec lesquelles les restaurateurs préparent leurs plats.",
+    "synonymes": [
+     "des vivres",
+     "des aliments"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "cpihoh",
+    "kind": "vocab",
+    "term": "répercuter (v.)",
+    "surface": "répercuter",
+    "usage": "actif",
+    "definition_fr": "Transmettre le coût d'une hausse sur le prix final payé par le client.",
+    "translation_cn": "转嫁（成本、价格）",
+    "exemple": "",
+    "note": "",
+    "context": "Delphine Gourmelen-Marc ne peut pas répercuter cette inflation sur le prix des menus.",
+    "synonymes": [
+     "transférer",
+     "impacter",
+     "repasser"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "fkv4ke",
+    "kind": "vocab",
+    "term": "une économie d'échelle (f.)",
+    "surface": "économies d'échelle",
+    "usage": "actif",
+    "definition_fr": "Baisse du coût unitaire de production grâce à l'augmentation du volume.",
+    "translation_cn": "规模经济",
+    "exemple": "",
+    "note": "",
+    "context": "En achetant en grande quantité, elles réalisent des économies d'échelle.",
+    "synonymes": [
+     "des gains de volume"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "abzp1m",
+    "kind": "vocab",
+    "term": "une défaillance (f.)",
+    "surface": "défaillance",
+    "usage": "passif",
+    "definition_fr": "Situation d'une entreprise qui ne peut plus faire face à ses engagements financiers.",
+    "translation_cn": "（企业）破产，无力偿债",
+    "exemple": "",
+    "note": "",
+    "context": "… que la restauration rapide, dans son ensemble, compte davantage d'entreprises en défaillance depuis le début de l’année (+10 %, selon le cabinet Altares), les chaînes …",
+    "synonymes": [
+     "un dépôt de bilan",
+     "une faillite"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1ijn58y",
+    "kind": "vocab",
+    "term": "une enseigne (f.)",
+    "surface": "enseignes",
+    "usage": "actif",
+    "definition_fr": "Marque commerciale sous laquelle exerce une entreprise.",
+    "translation_cn": "品牌，字号",
+    "exemple": "",
+    "note": "",
+    "context": "On compte aujourd'hui 406 enseignes chaînées de restauration rapide, selon le cabinet Strateg'eat, soit une augmentation de 90 % depuis 2019.",
+    "synonymes": [
+     "une marque",
+     "une chaîne"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1oz166v",
+    "kind": "vocab",
+    "term": "une mutation (f.)",
+    "surface": "mutation",
+    "usage": "actif",
+    "definition_fr": "Changement profond et durable dans la structure d'un secteur.",
+    "translation_cn": "结构性变革",
+    "exemple": "",
+    "note": "",
+    "context": "Un secteur en constante mutation",
+    "synonymes": [
+     "une transformation",
+     "une réorganisation"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "x4g9ei",
+    "kind": "vocab",
+    "term": "criblé de dettes (adj.)",
+    "surface": "criblé de dettes",
+    "usage": "passif",
+    "definition_fr": "Qui accumule de très nombreuses dettes.",
+    "translation_cn": "债台高筑的",
+    "exemple": "",
+    "note": "",
+    "context": "Treize ans plus tard, le restaurant est placé en liquidation judiciaire, criblé de dettes.",
+    "synonymes": [
+     "endetté",
+     "sur-endetté"
+    ],
+    "famille": [],
+    "collocations": []
+   }
+  ],
+  "expressions": [
+   {
+    "id": "1jaea37",
+    "kind": "expression",
+    "term": "être dans la tourmente",
+    "surface": "est dans la tourmente",
+    "usage": "actif",
+    "definition_fr": "Traverser une période très difficile ou agitée.",
+    "translation_cn": "陷入困境 / 风雨飘摇",
+    "exemple": "Le secteur de la construction est dans la tourmente depuis la hausse des taux.",
+    "note": "",
+    "context": "La restauration, fleuron de l'économie française, est dans la tourmente.",
+    "collocations": []
+   },
+   {
+    "id": "132l7lt",
+    "kind": "expression",
+    "term": "un coup dur (m.)",
+    "surface": "coups durs",
+    "usage": "actif",
+    "definition_fr": "Événement imprévu qui cause des difficultés majeures.",
+    "translation_cn": "沉重打击 / 挫折",
+    "exemple": "La fermeture de l'usine est un coup dur pour l'emploi local.",
+    "note": "",
+    "context": "Une succession de coups durs",
+    "collocations": []
+   },
+   {
+    "id": "i1jf3v",
+    "kind": "expression",
+    "term": "rentrer dans ses frais",
+    "surface": "rentrer dans nos frais",
+    "usage": "actif",
+    "definition_fr": "Couvrir ses coûts sans réaliser nécessairement de bénéfice.",
+    "translation_cn": "保本 / 收支相抵",
+    "exemple": "Avec l'augmentation de l'électricité, la petite PME a du mal à rentrer dans ses frais.",
+    "note": "",
+    "context": ") \"Les clients sont moins nombreux\", observe Audrey Antoine, \"il faudrait faire 50 couverts le midi et 50 le soir pour rentrer dans nos frais.",
+    "collocations": []
+   },
+   {
+    "id": "r5afdw",
+    "kind": "expression",
+    "term": "le chiffre d'affaires (m.)",
+    "surface": "chiffre d'affaires",
+    "usage": "actif",
+    "definition_fr": "Total des ventes réalisées par une entreprise sur une période.",
+    "translation_cn": "营业额",
+    "exemple": "Le groupe affiche un chiffre d'affaires en hausse au troisième trimestre.",
+    "note": "",
+    "context": "Le chiffre d'affaires des restaurants a baissé de presque 10 % en un an selon l'Umih.",
+    "collocations": []
+   },
+   {
+    "id": "7h9k6c",
+    "kind": "expression",
+    "term": "faire face à",
+    "surface": "font face à",
+    "usage": "actif",
+    "definition_fr": "Affronter une difficulté avec détermination.",
+    "translation_cn": "应对 / 面对",
+    "exemple": "Les entreprises doivent faire face à des contraintes réglementaires accrues.",
+    "note": "",
+    "context": "Parallèlement à la baisse du chiffre d'affaires, les restaurateurs font face à l'augmentation du prix des matières premières, qui aggravent d'autant plus leurs difficultés financières.",
+    "collocations": []
+   },
+   {
+    "id": "9m34u6",
+    "kind": "expression",
+    "term": "tirer son épingle du jeu",
+    "surface": "tirent leur épingle du jeu",
+    "usage": "actif",
+    "definition_fr": "S'en sortir adroitement ou tirer avantage d'une situation complexe.",
+    "translation_cn": "巧妙化解 / 脱颖而出",
+    "exemple": "Malgré le ralentissement mondial, ce groupe technologique tire son épingle du jeu.",
+    "note": "",
+    "context": "… compte davantage d'entreprises en défaillance depuis le début de l’année (+10 %, selon le cabinet Altares), les chaînes et franchises tirent leur épingle du jeu.",
+    "collocations": []
+   },
+   {
+    "id": "gwuus8",
+    "kind": "expression",
+    "term": "faire la différence",
+    "surface": "fait la différence",
+    "usage": "actif",
+    "definition_fr": "Avoir un impact décisif sur le résultat final.",
+    "translation_cn": "起决定作用 / 产生关键影响",
+    "exemple": "La qualité du service client fait la différence face aux concurrents.",
+    "note": "",
+    "context": "pour nous, ça fait la différence\".",
+    "collocations": []
+   },
+   {
+    "id": "fojl6u",
+    "kind": "expression",
+    "term": "peser sur",
+    "surface": "pèse sur",
+    "usage": "actif",
+    "definition_fr": "Exercer une pression défavorable sur un élément.",
+    "translation_cn": "拖累 / 压迫",
+    "exemple": "La dette publique pèse lourdement sur les choix budgétaires.",
+    "note": "",
+    "context": "L'augmentation du prix du carburant pèse sur le budget de nos clients et le restaurant, c'est une des premières choses dont on se prive si …",
+    "collocations": []
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "1m54pjy",
+    "kind": "connecteur",
+    "term": "selon",
+    "surface": "selon",
+    "usage": "actif",
+    "definition_fr": "Indique la source d'une information.",
+    "translation_cn": "根据 / 据",
+    "exemple": "",
+    "note": "",
+    "context": "Quelque 25 restaurants ferment chaque jour, selon la principale organisation patronale du secteur, l'Umih (Union des métiers et des industries de l'hôtellerie.",
+    "fonction": "attribution"
+   },
+   {
+    "id": "j6mcin",
+    "kind": "connecteur",
+    "term": "par conséquent",
+    "surface": "Par conséquent",
+    "usage": "actif",
+    "definition_fr": "Introduit une conséquence logique.",
+    "translation_cn": "因此 / 结果是",
+    "exemple": "",
+    "note": "",
+    "context": "Par conséquent, ils sont 61 % à limiter leurs sorties au restaurant et au café selon un sondage publié fin septembre par l'Institut CSA pour …",
+    "fonction": "conséquence"
+   },
+   {
+    "id": "1qmi70q",
+    "kind": "connecteur",
+    "term": "parallèlement à",
+    "surface": "Parallèlement à",
+    "usage": "actif",
+    "definition_fr": "Indique que deux faits se déroulent ou évoluent en même temps.",
+    "translation_cn": "在……的同时 / 与此并行",
+    "exemple": "",
+    "note": "",
+    "context": "Parallèlement à la baisse du chiffre d'affaires, les restaurateurs font face à l'augmentation du prix des matières premières, qui aggravent d'autant plus leurs difficultés financières.",
+    "fonction": "simultanéité"
+   },
+   {
+    "id": "yj8u7j",
+    "kind": "connecteur",
+    "term": "alors que",
+    "surface": "Alors que",
+    "usage": "actif",
+    "definition_fr": "Introduit une opposition vive entre deux situations.",
+    "translation_cn": "然而 / 虽然",
+    "exemple": "",
+    "note": "",
+    "context": "Alors que la restauration rapide, dans son ensemble, compte davantage d'entreprises en défaillance depuis le début de l’année (+10 %, selon le cabinet Altares), les …",
+    "fonction": "opposition"
+   },
+   {
+    "id": "gxnoen",
+    "kind": "connecteur",
+    "term": "donc",
+    "surface": "donc",
+    "usage": "actif",
+    "definition_fr": "Introduit une conséquence découlant directement d'un fait.",
+    "translation_cn": "所以 / 因此",
+    "exemple": "",
+    "note": "",
+    "context": "Aujourd'hui, on en fait 20 le midi et 30 le soir, donc c'est la moitié.",
+    "fonction": "conséquence"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "S'en est suivie la longue grève des transports en commun, puis les 'gilets jaunes'.",
+    "structure": "Inversion du sujet après un verbe pronominal impersonnel",
+    "explication": "La forme pronominale impersonnelle 's'en suivre' permet de placer le sujet réel ('la longue grève') après le verbe pour en faire l'élément nouveau du récit.",
+    "modele": "S'en est suivi un débat houleux à l'Assemblée nationale sur les retraites."
+   },
+   {
+    "surface": "Cuisiner soi-même revient moins cher, quand plus de la moitié des Français observent une baisse de leur pouvoir d'achat.",
+    "structure": "Infinitif sujet + opposition avec 'quand'",
+    "explication": "Le verbe à l'infinitif 'cuisiner' occupe la fonction de sujet de la proposition principale, suivi de 'quand' qui prend une valeur oppositive/concessive.",
+    "modele": "Investir dans l'innovation s'avère payant, quand la plupart des concurrents réduisent leurs coûts."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "La restauration, fleuron de l'économie française, est dans la tourmente.",
+    "figure": "Métaphore maritime",
+    "effet": "Crée une image dramatique du secteur assimilé à un navire pris dans une tempête majeure."
+   }
+  ],
+  "dropped": 1
+ }
+}
