@@ -1,0 +1,395 @@
+{
+ "id": "2026-12-10-1j28i",
+ "date": "2026-12-10",
+ "title": "États-Unis: la Chambre des représentants vote l'interdiction des achats d'actions boursières pour les élus",
+ "source": {
+  "name": "RFI",
+  "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261210-%C3%A9tats-unis-la-chambre-des-repr%C3%A9sentants-vote-l-interdiction-des-transactions-boursi%C3%A8res-pour-les-%C3%A9lus",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 588,
+ "model": "gemini-3.5-flash",
+ "analysis": {
+  "title": "Adoption par la Chambre d'un texte restreignant les transactions boursières des élus",
+  "summary": "La Chambre des représentants a voté un texte limitant les achats d'actions par les membres du Congrès et d'autres hauts responsables. Bien que divisant le camp démocrate, cette initiative reflète la pression croissante pour encadrer l'éthique parlementaire et lutter contre le délit d'initié.",
+  "theme": "Politique intérieure",
+  "vocabulaire": [
+   {
+    "id": "k9z563",
+    "kind": "vocab",
+    "term": "un actif (m.)",
+    "surface": "actifs",
+    "usage": "actif",
+    "definition_fr": "Ensemble des biens et droits possédés par une personne ou une entreprise.",
+    "translation_cn": "资产",
+    "exemple": "",
+    "note": "",
+    "context": "… texte n'empêche pas en effet les personnes concernées de vendre leurs actifs existants, à condition d'en donner notice au préalable, et prévoit une exception pour …",
+    "synonymes": [
+     "un bien",
+     "un patrimoine",
+     "un capital Bernard!"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1ar2ipd",
+    "kind": "vocab",
+    "term": "l'hémicycle (m.)",
+    "surface": "l'hémicycle",
+    "usage": "actif",
+    "definition_fr": "Salle des séances d'un parlement en forme de demi-cercle.",
+    "translation_cn": "（议会）半圆形会议厅",
+    "exemple": "",
+    "note": "",
+    "context": "… républicain Bryan Steil, auteur du texte adopté mercredi, a affirmé dans l'hémicycle que « cette proposition de loi vise à empêcher les membres du Congrès …",
+    "synonymes": [
+     "le parlement",
+     "l'assemblée"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "11bga55",
+    "kind": "vocab",
+    "term": "une infraction (f.)",
+    "surface": "infraction",
+    "usage": "actif",
+    "definition_fr": "Violation d'une loi, d'un règlement ou d'un contrat.",
+    "translation_cn": "违法行为；违规",
+    "exemple": "",
+    "note": "",
+    "context": "En cas d'infraction, elle prévoit une amende minimum de 2 000 dollars ou de 10 % de la valeur de l'échange, selon le montant le …",
+    "synonymes": [
+     "une transgression",
+     "une violation",
+     "un manquement"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1uk2lna",
+    "kind": "vocab",
+    "term": "le perchoir (m.)",
+    "surface": "perchoir",
+    "usage": "actif",
+    "definition_fr": "Nom familier et politique donné au siège du président d'une assemblée.",
+    "translation_cn": "议长席",
+    "exemple": "",
+    "note": "",
+    "context": "… la Chambre des représentants, le démocrate Hakeem Jeffries, s'est engagé à placer une vaste interdiction des transactions boursières parmi ses priorités lorsqu'il accèdera au perchoir.",
+    "synonymes": [
+     "la présidence"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1nqp4ut",
+    "kind": "vocab",
+    "term": "un mandat (m.)",
+    "surface": "mandat",
+    "usage": "actif",
+    "definition_fr": "Charge politique confiée par les citoyens à un élu pour une durée déterminée.",
+    "translation_cn": "任期；授权",
+    "exemple": "",
+    "note": "",
+    "context": "… a été un thème majeur de la campagne des élections de mi-mandat, beaucoup d'électeurs interrogés dans les sondages dénonçant l'enrichissement personnel des élus à Washington.",
+    "synonymes": [
+     "une charge",
+     "une fonction"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "90nh15",
+    "kind": "vocab",
+    "term": "divulguer",
+    "surface": "divulguer",
+    "usage": "actif",
+    "definition_fr": "Rendre publique une information qui était confidentielle.",
+    "translation_cn": "泄露；透露；披露",
+    "exemple": "",
+    "note": "",
+    "context": "… parlementaires d'utiliser des informations confidentielles pour en tirer un profit financier et exige de divulguer publiquement toute transaction en Bourse, sans pour autant les interdire.",
+    "synonymes": [
+     "révéler",
+     "dévoiler",
+     "rendre public"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "fx3o42",
+    "kind": "vocab",
+    "term": "enfler",
+    "surface": "enfle",
+    "usage": "actif",
+    "definition_fr": "Prendre de l'importance, s'amplifier progressivement.",
+    "translation_cn": "加剧；接连高涨",
+    "exemple": "",
+    "note": "",
+    "context": "Voilà des années que la polémique enfle autour de ces échanges fructueux pour beaucoup d'élus américains.",
+    "synonymes": [
+     "s'amplifier",
+     "s'accroître",
+     "grognasser"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "unjdhz",
+    "kind": "vocab",
+    "term": "céder",
+    "surface": "céder",
+    "usage": "actif",
+    "definition_fr": "Abandonner ou transmettre un droit, une position ou un contrôle.",
+    "translation_cn": "让出；让步",
+    "exemple": "",
+    "note": "",
+    "context": "Au Sénat, certains républicains poussent pour adopter cette interdiction avant de céder le contrôle aux démocrates en janvier.",
+    "synonymes": [
+     "abandonner",
+     "transmettre",
+     "laisser"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1y8o9kq",
+    "kind": "vocab",
+    "term": "investir",
+    "surface": "investis",
+    "usage": "passif",
+    "definition_fr": "Installer solennellement quelqu'un dans une charge ou une fonction.",
+    "translation_cn": "正式就职；任命",
+    "exemple": "",
+    "note": "",
+    "context": "… de mi-mandat en novembre, les démocrates reprendront en effet la majorité dans les deux chambres du Congrès lorsque les nouveaux élus seront investis, début janvier.",
+    "synonymes": [
+     "installer",
+     "introniser"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "i6lb4m",
+    "kind": "vocab",
+    "term": "une amende (f.)",
+    "surface": "amende",
+    "usage": "actif",
+    "definition_fr": "Sanction financière obligatoire imposée par la loi.",
+    "translation_cn": "罚款",
+    "exemple": "",
+    "note": "",
+    "context": "Une amende d'au moins 2 000 dollars",
+    "synonymes": [
+     "une pénalité",
+     "une contravention"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "mzov23",
+    "kind": "vocab",
+    "term": "une proposition de loi (f.)",
+    "surface": "proposition de loi",
+    "usage": "actif",
+    "definition_fr": "Texte législatif déposé à l'initiative d'un ou plusieurs parlementaires.",
+    "translation_cn": "议员法案（由议员提出的法案）",
+    "exemple": "",
+    "note": "",
+    "context": "Pour la députée démocrate Pramila Jayapal, la proposition de loi ne va pas assez loin.",
+    "synonymes": [
+     "un projet d'initiative parlementaire"
+    ],
+    "famille": [],
+    "collocations": []
+   }
+  ],
+  "expressions": [
+   {
+    "id": "5ktbi8",
+    "kind": "expression",
+    "term": "élections de mi-mandat (f.pl.)",
+    "surface": "élections de mi-mandat",
+    "usage": "actif",
+    "definition_fr": "Élections législatives se déroulant au milieu du mandat présidentiel aux États-Unis.",
+    "translation_cn": "中期选举",
+    "exemple": "Les élections de mi-mandat redéfinissent souvent l'équilibre des forces au Congrès.",
+    "note": "",
+    "context": "… la corruption a été un thème majeur de la campagne des élections de mi-mandat, beaucoup d'électeurs interrogés dans les sondages dénonçant l'enrichissement personnel des élus …",
+    "collocations": []
+   },
+   {
+    "id": "1yclcqo",
+    "kind": "expression",
+    "term": "délit d'initié (m.)",
+    "surface": "délit d'initié",
+    "usage": "actif",
+    "definition_fr": "Utilisation illégale d'informations privilégiées pour réaliser des opérations en Bourse.",
+    "translation_cn": "内幕交易罪",
+    "exemple": "Le régulateur financier enquête sur des soupçons de délit d'initié avant l'annonce de la fusion.",
+    "note": "",
+    "context": "À lire aussiDroits de douane: l'élue trumpiste Marjorie Taylor Greene soupçonnée de délit d'initié",
+    "collocations": []
+   },
+   {
+    "id": "nd9xry",
+    "kind": "expression",
+    "term": "informations privilégiées (f.pl.)",
+    "surface": "informations privilégiées",
+    "usage": "actif",
+    "definition_fr": "Renseignements confidentiels non encore connus du public et susceptibles d'influencer les marchés.",
+    "translation_cn": "内幕信息；特许信息",
+    "exemple": "Accéder à des informations privilégiées exige une stricte réserve éthique.",
+    "note": "",
+    "context": "… adopté mercredi, a affirmé dans l'hémicycle que « cette proposition de loi vise à empêcher les membres du Congrès de tirer profit d'informations privilégiées ».",
+    "collocations": []
+   },
+   {
+    "id": "1njkfav",
+    "kind": "expression",
+    "term": "être à la hauteur",
+    "surface": "à la hauteur",
+    "usage": "actif",
+    "definition_fr": "Répondre parfaitement aux exigences, aux besoins ou aux attentes d'une situation.",
+    "translation_cn": "符合标准；够格；达到要求",
+    "exemple": "Les nouvelles réglementations doivent être à la hauteur des enjeux écologiques actuels.",
+    "note": "",
+    "context": "… de continuer de détenir et de vendre des actions n'est pas à la hauteur », a-t-elle déclaré dans un communiqué publié sur les réseaux sociaux.",
+    "collocations": []
+   },
+   {
+    "id": "ed96c2",
+    "kind": "expression",
+    "term": "faire passer (une loi)",
+    "surface": "ferons passer",
+    "usage": "actif",
+    "definition_fr": "Faire adopter un texte réglementaire ou législatif.",
+    "translation_cn": "通过（法案）",
+    "exemple": "Le gouvernement espère faire passer cette réforme avant la pause parlementaire.",
+    "note": "",
+    "context": "… lorsque nous aurons un président démocrate de la Chambre des représentants, nous ferons passer une véritable interdiction des transactions boursières », a ajouté Pramila Jayapal.",
+    "collocations": []
+   },
+   {
+    "id": "1821nfg",
+    "kind": "expression",
+    "term": "accéder au perchoir",
+    "surface": "accèdera au perchoir",
+    "usage": "passif",
+    "definition_fr": "Devenir le président de l'Assemblée nationale ou de la Chambre des représentants.",
+    "translation_cn": "登上议长席；当选议长",
+    "exemple": "Après plusieurs tours de scrutin, la députée a accédé au perchoir.",
+    "note": "",
+    "context": "… la Chambre des représentants, le démocrate Hakeem Jeffries, s'est engagé à placer une vaste interdiction des transactions boursières parmi ses priorités lorsqu'il accèdera au perchoir.",
+    "collocations": []
+   },
+   {
+    "id": "k0h3tn",
+    "kind": "expression",
+    "term": "au préalable",
+    "surface": "au préalable",
+    "usage": "actif",
+    "definition_fr": "Avant toute autre démarche ou action.",
+    "translation_cn": "事先；预先",
+    "exemple": "Les transactions d'envergure doivent faire l'objet d'une déclaration au préalable.",
+    "note": "",
+    "context": "… concernées de vendre leurs actifs existants, à condition d'en donner notice au préalable, et prévoit une exception pour les actifs placés dans des fonds d'investissement …",
+    "collocations": []
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "tjs0ft",
+    "kind": "connecteur",
+    "term": "tandis que",
+    "surface": "tandis que",
+    "usage": "actif",
+    "definition_fr": "Marque une opposition ou un contraste simultané entre deux faits.",
+    "translation_cn": "然而；而",
+    "exemple": "",
+    "note": "Suivi de l'indicatif.",
+    "context": "Les démocrates se sont divisés sur ce vote : 83 d'entre eux se sont joints aux républicains pour l'adopter, tandis que 125 ont voté contre.",
+    "fonction": "opposition"
+   },
+   {
+    "id": "2ildd4",
+    "kind": "connecteur",
+    "term": "en effet",
+    "surface": "en effet",
+    "usage": "actif",
+    "definition_fr": "Confirme ou explique une affirmation faite précédemment.",
+    "translation_cn": "确实；因为",
+    "exemple": "",
+    "note": "Placé au début ou au milieu de la phrase.",
+    "context": "Le texte n'empêche pas en effet les personnes concernées de vendre leurs actifs existants, à condition d'en donner notice au préalable, et prévoit une exception …",
+    "fonction": "cause"
+   },
+   {
+    "id": "13tpdr3",
+    "kind": "connecteur",
+    "term": "sans pour autant",
+    "surface": "sans pour autant",
+    "usage": "actif",
+    "definition_fr": "Introduit une restriction ou une nuance sans annuler le premier fait.",
+    "translation_cn": "但并不意味；却也并未",
+    "exemple": "",
+    "note": "Généralement suivi d'un infinitif.",
+    "context": "… parlementaires d'utiliser des informations confidentielles pour en tirer un profit financier et exige de divulguer publiquement toute transaction en Bourse, sans pour autant les interdire.",
+    "fonction": "restriction"
+   },
+   {
+    "id": "1x2s1is",
+    "kind": "connecteur",
+    "term": "lorsque",
+    "surface": "lorsque",
+    "usage": "actif",
+    "definition_fr": "Indique le moment où une action se produit.",
+    "translation_cn": "当……时",
+    "exemple": "",
+    "note": "Synonyme soutenu de « quand ».",
+    "context": "Et dans trois semaines, lorsque nous aurons un président démocrate de la Chambre des représentants, nous ferons passer une véritable interdiction des transactions boursières », …",
+    "fonction": "temps"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "Voilà des années que la polémique enfle autour de ces échanges fructueux",
+    "structure": "Voilà + [durée] + que + [proposition]",
+    "explication": "Structure mise en relief soulignant la durée continue d'une situation jusqu'au présent.",
+    "modele": "Voilà plusieurs mois que les négociations commerciales s'enlisent sans accord apparent."
+   },
+   {
+    "surface": "Toute interdiction de transaction boursière qui permet aux parlementaires de continuer de détenir et de vendre des actions n'est pas à la hauteur",
+    "structure": "Sujet complexe (Toute + nom + relative) + ne + être pas à la hauteur",
+    "explication": "Sujet étendu par une subordonnée relative pour qualifier précisément l'insuffisance d'une mesure.",
+    "modele": "Toute politique climatique qui néglige l'impact des transports de marchandises n'est pas à la hauteur des objectifs annoncés."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "Les Américains veulent savoir que nous travaillons pour eux, pas pour nos propres portefeuilles.",
+    "figure": "Antithèse et métonymie",
+    "effet": "Met en contraste l'intérêt général et l'intérêt financier personnel (représenté par le portefeuille) pour souligner la responsabilité éthique des élus."
+   },
+   {
+    "surface": "un privilège, pas une source de profit",
+    "figure": "Formule antithétique (parallélisme de contraste)",
+    "effet": "Crée une formule choc et mémorable visant à réaffirmer la grandeur de la fonction publique face au gain personnel."
+   }
+  ],
+  "dropped": 2
+ }
+}
