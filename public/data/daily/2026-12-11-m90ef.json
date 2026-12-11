@@ -1,0 +1,453 @@
+{
+ "id": "2026-12-11-m90ef",
+ "date": "2026-12-11",
+ "title": "France: Sébastien Lecornu survit à deux motions de censure de la gauche sur le budget de la Sécu",
+ "source": {
+  "name": "RFI",
+  "url": "https://www.rfi.fr/fr/france/20261211-france-s%C3%A9bastien-lecornu-survit-%C3%A0-deux-motions-de-censure-de-la-gauche-sur-le-budget-de-la-s%C3%A9cu",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 651,
+ "model": "gemini-3.5-flash",
+ "analysis": {
+  "title": "Sébastien Lecornu échappe aux motions de censure mais reste sous pression",
+  "summary": "Le gouvernement a rejeté deux motions de censure déposées par la gauche après l'utilisation de l'article 49.3 sur le budget de la Sécurité sociale. Toutefois, l'exécutif reste sous la menace constante du Rassemblement national concernant le budget de l'État et la fiscalité des retraites.",
+  "theme": "Politique intérieure",
+  "vocabulaire": [
+   {
+    "id": "iqujm5",
+    "kind": "vocab",
+    "term": "réchapper à",
+    "surface": "réchappé",
+    "usage": "actif",
+    "definition_fr": "Échapper de justesse à un danger ou un risque.",
+    "translation_cn": "逃过，从……中化险为夷",
+    "exemple": "Le ministre a réchappé à une crise politique majeure grâce au soutien surprise de l'opposition.",
+    "note": "S'emploie souvent au sens figuré dans la presse politique.",
+    "context": "En France, Sébastien Lecornu a réchappé ce vendredi 11 décembre à deux premières motions de censure de la gauche, en réponse au recours à l'article …",
+    "synonymes": [
+     "échapper",
+     "survivre"
+    ],
+    "famille": [
+     "échapper"
+    ],
+    "collocations": [
+     "réchapper à un vote",
+     "réchapper à un piège"
+    ]
+   },
+   {
+    "id": "17htblx",
+    "kind": "vocab",
+    "term": "fustiger",
+    "surface": "fustigé",
+    "usage": "actif",
+    "definition_fr": "Critiquer très vivement et publiquement.",
+    "translation_cn": "严厉谴责，痛斥",
+    "exemple": "Le chef de l'État a fustigé l'irresponsabilité des partis d'opposition lors de son discours.",
+    "note": "Registre soutenu mais d'usage courant dans le débat public.",
+    "context": "Avant les votes, Sébastien Lecornu a fustigé la position des oppositions vivant dans « l'ombre » de l'élection présidentielle, dénonçant la « fuite en avant …",
+    "synonymes": [
+     "blâmer",
+     "stigmatiser",
+     "fustigation"
+    ],
+    "famille": [],
+    "collocations": [
+     "fustiger une décision",
+     "fustiger l'attitude"
+    ]
+   },
+   {
+    "id": "1u1q40y",
+    "kind": "vocab",
+    "term": "une fuite en avant (f.)",
+    "surface": "fuite en avant",
+    "usage": "actif",
+    "definition_fr": "Attitude consistant à poursuivre une stratégie risquée faute d'alternative.",
+    "translation_cn": "盲目冲动，打长线赌博",
+    "exemple": "Multiplier les promesses budgétaires non financées ressemble à une fuite en avant.",
+    "note": "Très fréquent pour qualifier l'action politique jugée irresponsable.",
+    "context": "… vivant dans « l'ombre » de l'élection présidentielle, dénonçant la « fuite en avant » des candidats « qui parient que la crise du pays …",
+    "synonymes": [
+     "surenchère"
+    ],
+    "famille": [],
+    "collocations": [
+     "dénoncer une fuite en avant",
+     "engager une fuite en avant"
+    ]
+   },
+   {
+    "id": "p2ol4p",
+    "kind": "vocab",
+    "term": "une indexation (f.)",
+    "surface": "indexation",
+    "usage": "actif",
+    "definition_fr": "Liaison automatique d'une valeur financière à un indice (ex. l'inflation).",
+    "translation_cn": "指数化，与通胀挂钩",
+    "exemple": "L'indexation des retraites sur les prix protège le pouvoir d'achat des séniors.",
+    "note": "Terme technique d'économie très courant dans le débat budgétaire.",
+    "context": "Le groupe de Marine Le Pen a obtenu satisfaction sur l'indexation de l'ensemble des pensions de retraite sur l'inflation.",
+    "synonymes": [
+     "alignement"
+    ],
+    "famille": [
+     "indexer",
+     "index"
+    ],
+    "collocations": [
+     "indexation sur l'inflation",
+     "indexation des salaires"
+    ]
+   },
+   {
+    "id": "1nk5pkd",
+    "kind": "vocab",
+    "term": "un abattement fiscal (m.)",
+    "surface": "abattement fiscal",
+    "usage": "actif",
+    "definition_fr": "Réduction forfaitaire appliquée à la base calcul de l'impôt.",
+    "translation_cn": "税前扣除，减税额度",
+    "exemple": "La réforme prévoit de plafonner cet abattement fiscal pour les revenus les plus élevés.",
+    "note": "Vocabulaire fiscal de base.",
+    "context": "… mesure votée au Sénat : abaisser à 1000 euros le plafond de l'abattement fiscal de 10 % dont bénéficient les retraités, contre 4439 euros actuellement.",
+    "synonymes": [
+     "déduction",
+     "exonération"
+    ],
+    "famille": [
+     "abattre"
+    ],
+    "collocations": [
+     "bénéficier d'un abattement",
+     "supprimer un abattement"
+    ]
+   },
+   {
+    "id": "t6fatb",
+    "kind": "vocab",
+    "term": "être redevable de",
+    "surface": "redevables de",
+    "usage": "actif",
+    "definition_fr": "Être tenu d'intervenir ou de payer une somme due légalement.",
+    "translation_cn": "有义务缴纳，应付（税款等）",
+    "exemple": "Les foyers les plus modestes ne seront pas redevables de la nouvelle taxe foncière.",
+    "note": "S'utilise principalement pour les impôts et cotisations.",
+    "context": "… il a fait savoir qu'il souhaitait aménager le dispositif pour éviter que des retraités jusqu'ici non imposables ne deviennent redevables de l'impôt sur le revenu.",
+    "synonymes": [
+     "assujetti",
+     "redevabilité"
+    ],
+    "famille": [
+     "dette",
+     "devance"
+    ],
+    "collocations": [
+     "être redevable de l'impôt",
+     "rendre redevable"
+    ]
+   },
+   {
+    "id": "1gqq5kn",
+    "kind": "vocab",
+    "term": "un sursis (m.)",
+    "surface": "sursis",
+    "usage": "actif",
+    "definition_fr": "Délai temporaire accordé avant l'exécution d'une décision adverse.",
+    "translation_cn": "缓刑，暂缓执行",
+    "exemple": "L'opposition a accordé un bref sursis au gouvernement avant le vote définitif.",
+    "note": "Issu du droit pénal, très utilisé en politique pour désigner un répit.",
+    "context": "À lire aussiFrance: le parti de Marine Le Pen accorde un sursis au gouvernement de Sébastien Lecornu",
+    "synonymes": [
+     "délai",
+     "répit"
+    ],
+    "famille": [
+     "surseoir"
+    ],
+    "collocations": [
+     "accorder un sursis",
+     "être en sursis"
+    ]
+   },
+   {
+    "id": "1ez04ub",
+    "kind": "vocab",
+    "term": "dégaîner",
+    "surface": "dégaine",
+    "usage": "passif",
+    "definition_fr": "Sortir une arme ou une mesure de manière rapide et offensive.",
+    "translation_cn": "拔出（武器），使用（强硬手段）",
+    "exemple": "Face au blocage parlementaire, le gouvernement a nouveau dégainé l'article 49.3.",
+    "note": "Métaphore journalistique très fréquente pour l'usage du 49.3.",
+    "context": "À lire aussiBudget de la Sécu : Sébastien Lecornu dégaine le 49.",
+    "synonymes": [
+     "activer",
+     "utiliser"
+    ],
+    "famille": [],
+    "collocations": [
+     "dégainer le 49.3",
+     "dégainer une sanction"
+    ]
+   },
+   {
+    "id": "zh6a2n",
+    "kind": "vocab",
+    "term": "être non imposable",
+    "surface": "non imposables",
+    "usage": "actif",
+    "definition_fr": "Qui n'est pas soumis à l'impôt en raison de revenus insuffisants.",
+    "translation_cn": "免税的，不达交税标准的",
+    "exemple": "L'exécutif promet de préserver les ménages non imposables de toute augmentation.",
+    "note": "Termine incontournable du vocabulaire de la fiscalité française.",
+    "context": "… il a fait savoir qu'il souhaitait aménager le dispositif pour éviter que des retraités jusqu'ici non imposables ne deviennent redevables de l'impôt sur le revenu.",
+    "synonymes": [
+     "exonéré"
+    ],
+    "famille": [
+     "impôt",
+     "imposer"
+    ],
+    "collocations": [
+     "foyer non imposable",
+     "devenir imposable"
+    ]
+   },
+   {
+    "id": "lz5ivs",
+    "kind": "vocab",
+    "term": "un volet (m.)",
+    "surface": "volet",
+    "usage": "actif",
+    "definition_fr": "Partie ou section d'un projet, d'un programme ou d'une loi.",
+    "translation_cn": "部分，环节",
+    "exemple": "Le volet recettes du budget fera l'objet de vifs débats à l'Assemblée.",
+    "note": "Constamment employé pour décrire les différentes parties d'une loi.",
+    "context": "Prévue dans le volet recettes du budget de l'État, cette mesure augmenterait mécaniquement l'impôt sur le revenu de millions de retraités.",
+    "synonymes": [
+     "chapitre",
+     "partie"
+    ],
+    "famille": [],
+    "collocations": [
+     "volet recettes",
+     "volet social"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "id": "1dmpjok",
+    "kind": "expression",
+    "term": "dégager / engager sa responsabilité",
+    "surface": "engager à nouveau la responsabilité de son gouvernement",
+    "usage": "actif",
+    "definition_fr": "Lier l'adoption d'un texte à la survie du gouvernement devant l'Assemblée.",
+    "translation_cn": "将政府存亡与法案绑定（押上政府责任）",
+    "exemple": "Le Premier ministre s'apprête à engager la responsabilité du gouvernement sur la réforme.",
+    "note": "Formulation constitutionnelle juridique exacte (art. 49.3).",
+    "context": "… décembre à deux motions de censure de la gauche, avant d'engager à nouveau la responsabilité de son gouvernement sur le budget de la Sécurité sociale.",
+    "collocations": [
+     "engager sa responsabilité sur un texte"
+    ]
+   },
+   {
+    "id": "b6jeh5",
+    "kind": "expression",
+    "term": "un bras de fer (m.)",
+    "surface": "bras de fer",
+    "usage": "actif",
+    "definition_fr": "Épreuve de force engagée entre deux acteurs politiques ou sociaux.",
+    "translation_cn": "角力，力量较量",
+    "exemple": "Le bras de fer entre les syndicats et le gouvernement sur la réforme se durcit.",
+    "note": "Locution figurative très usitée dans la presse politique.",
+    "context": "3 est attendu sur le budget de l'État, objet d'un bras de fer avec le RN, qui menace de censurer.",
+    "collocations": [
+     "s'engager dans un bras de fer",
+     "remporter le bras de fer"
+    ]
+   },
+   {
+    "id": "186rfbs",
+    "kind": "expression",
+    "term": "dans la foulée",
+    "surface": "dans la foulée",
+    "usage": "actif",
+    "definition_fr": "Immédiatement après un événement, sans interruption.",
+    "translation_cn": "紧接着，随即",
+    "exemple": "Après le rejet du texte, les oppositions ont déposé une motion dans la foulée.",
+    "note": "Registre courant et fluide à l'oral comme à l'écrit.",
+    "context": "… avaient déposé leur propre motion de censure, qui a également été rejetée dans la foulée vendredi matin, même si elle a reçu davantage de voix.",
+    "collocations": [
+     "enchaîner dans la foulée",
+     "annoncer dans la foulée"
+    ]
+   },
+   {
+    "id": "1bshog2",
+    "kind": "expression",
+    "term": "maintenir la pression",
+    "surface": "maintenant la pression",
+    "usage": "actif",
+    "definition_fr": "Continuer à exercer des exigences ou des menaces sans relâcher son effort.",
+    "translation_cn": "保持施压",
+    "exemple": "L'opposition maintient la pression sur la majorité pour obtenir des concessions.",
+    "note": "Locution usuelle du discours d'actualité politique.",
+    "context": "… autres groupes politiques, notamment le Rassemblement national, qui a assumé de laisser passer ce texte, tout en maintenant la pression sur le budget de l'État.",
+    "collocations": [
+     "maintenir la pression politique",
+     "maintenir la pression budgétaire"
+    ]
+   },
+   {
+    "id": "1luqkco",
+    "kind": "expression",
+    "term": "obtenir satisfaction",
+    "surface": "obtenu satisfaction",
+    "usage": "actif",
+    "definition_fr": "Obtenir ce que l'on demandait ou revendiquait.",
+    "translation_cn": "如愿以偿，获得满意的结果",
+    "exemple": "Les députés ont obtenu satisfaction sur le maintien des aides aux petites entreprises.",
+    "note": "Très réutilisable en négociation politique et sociale.",
+    "context": "Le groupe de Marine Le Pen a obtenu satisfaction sur l'indexation de l'ensemble des pensions de retraite sur l'inflation.",
+    "collocations": [
+     "obtenir satisfaction sur un point",
+     "donner satisfaction"
+    ]
+   },
+   {
+    "id": "s8c01x",
+    "kind": "expression",
+    "term": "un rapport de force (m.)",
+    "surface": "rapport de force",
+    "usage": "actif",
+    "definition_fr": "Relation entre la puissance respective de deux groupes en compétition.",
+    "translation_cn": "力量对比，实力对比",
+    "exemple": "Le rapport de force au Parlement est actuellement défavorable au camp présidentiel.",
+    "note": "Concept central de l'analyse politique francophone.",
+    "context": "Le RN tente de maintenir le rapport de force sur ce texte, réclamant la suppression d'une autre mesure sur la fiscalité des retraités.",
+    "collocations": [
+     "inverser le rapport de force",
+     "évaluer le rapport de force"
+    ]
+   },
+   {
+    "id": "ljocw9",
+    "kind": "expression",
+    "term": "ouvrir la voie à",
+    "surface": "ouvrirait la voie au",
+    "usage": "actif",
+    "definition_fr": "Rendre possible un événement futur, préparer le terrain.",
+    "translation_cn": "为……铺平道路，引发",
+    "exemple": "Le retrait de cet amendement pourrait ouvrir la voie à un accord global.",
+    "note": "Très utile à l'oral comme à l'écrit.",
+    "context": "Il ouvrirait la voie au dépôt d'une motion de censure qui pourrait être fatale au gouvernement dès lundi, si le RN mettait ses menaces à …",
+    "collocations": [
+     "ouvrir la voie à des négociations",
+     "ouvrir la voie à un compromis"
+    ]
+   },
+   {
+    "id": "1nokeim",
+    "kind": "expression",
+    "term": "mettre ses menaces à exécution",
+    "surface": "mettait ses menaces à exécution",
+    "usage": "actif",
+    "definition_fr": "Réaliser ce que l'on avait menacé de faire.",
+    "translation_cn": "付诸行动（执行威胁）",
+    "exemple": "Si l'opposition met ses menaces à exécution, la loi ne sera pas votée.",
+    "note": "L'expression exacte est « mettre à exécution ».",
+    "context": "… ouvrirait la voie au dépôt d'une motion de censure qui pourrait être fatale au gouvernement dès lundi, si le RN mettait ses menaces à exécution.",
+    "collocations": [
+     "mettre à exécution un plan",
+     "passer à l'acte"
+    ]
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "haaz5a",
+    "kind": "connecteur",
+    "term": "outre",
+    "surface": "Outre",
+    "usage": "actif",
+    "definition_fr": "En plus de quelque chose déjà mentionné.",
+    "translation_cn": "除了……之外（还）",
+    "exemple": "Outre la hausse de la TVA, le texte prévoit des économies sectorielles.",
+    "note": "Préposition suivie directement par un groupe nominal sans « de ».",
+    "context": "Outre les voix des députés de ces groupes, cinq socialistes l'ont votée.",
+    "fonction": "addition"
+   },
+   {
+    "id": "jcqsxv",
+    "kind": "connecteur",
+    "term": "toutefois",
+    "surface": "toutefois",
+    "usage": "actif",
+    "definition_fr": "Marque une nuance, une restriction ou une opposition modérée.",
+    "translation_cn": "然而，不过",
+    "exemple": "Le gouvernement a fait des concessions, toutefois les oppositions demeurent sceptiques.",
+    "note": "Plus soutenu que « cependant » ou « mais ».",
+    "context": "L'avenir de Sébastien Lecornu à la tête du gouvernement, et avec lui celui du budget de l'État, reste toutefois fragile.",
+    "fonction": "restriction"
+   },
+   {
+    "id": "fubcmf",
+    "kind": "connecteur",
+    "term": "pour la suite / pour l'heure",
+    "surface": "pour l'heure",
+    "usage": "actif",
+    "definition_fr": "Au moment présent, temporairement.",
+    "translation_cn": "目前，眼下",
+    "exemple": "L'exécutif reste ferme pour l'heure sur sa trajectoire budgétaire.",
+    "note": "Indique qu'un changement de situation reste possible.",
+    "context": "Le gouvernement reste ferme pour l'heure sur le montant de l'abattement, mais il a fait savoir qu'il souhaitait aménager le dispositif pour éviter que des …",
+    "fonction": "temporel"
+   },
+   {
+    "id": "14jcf3",
+    "kind": "connecteur",
+    "term": "faute de",
+    "surface": "faute de",
+    "usage": "actif",
+    "definition_fr": "En raison du manque de quelque chose.",
+    "translation_cn": "由于缺乏，由于没有",
+    "exemple": "Faute de majorité absolue, le Premier ministre doit recourir aux compromis.",
+    "note": "S'emploie avec un nom sans article ou un infinitif.",
+    "context": "Elle devrait être à nouveau rejetée, faute de soutien du RN, qui a revendiqué des « victoires » sur ce texte.",
+    "fonction": "cause"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "alors que 288 voix étaient nécessaires pour renverser le gouvernement.",
+    "structure": "Subordonnée d'opposition/concession introduite par « alors que »",
+    "explication": "Permet d'opposer deux faits chiffrés pour souligner un écart ou un contraste marquant.",
+    "modele": "Le parti a obtenu 15 % des suffrages, alors qu'il visait au moins 25 % pour s'imposer."
+   },
+   {
+    "surface": "pour éviter que des retraités jusqu'ici non imposables ne deviennent redevables",
+    "structure": "Subordonnée de but avec « pour éviter que » + ne explétif + subjonctif",
+    "explication": "Après « éviter que », le verbe s'accorde au subjonctif et accepte une particule « ne » explétive non négative.",
+    "modele": "La Banque centrale intervient pour éviter que l'inflation ne s'emballe davantage."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "déposé leur propre motion de censure, qui a également été rejetée dans la foulée vendredi matin, même si elle a reçu davantage de voix.",
+    "figure": "Antithèse",
+    "effet": "Met en valeur l'écart ironique ou paradoxal entre l'augmentation du nombre de voix et l'échec final de la démarche."
+   },
+   {
+    "surface": "Vous devrez votre survie à la complicité du Rassemblement national",
+    "figure": "Invective politique (accusation de dépendance)",
+    "effet": "Décrédibilise la légitimité politique du Premier ministre en l'associant directement à un parti adverse."
+   }
+  ],
+  "dropped": 2
+ }
+}
