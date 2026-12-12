@@ -1,0 +1,452 @@
+{
+ "id": "2026-12-12-1dxt7",
+ "date": "2026-12-12",
+ "title": "Espagne: après neuf ans d'exil, l'indépendantiste catalan Carles Puigdemont de retour à Barcelone",
+ "source": {
+  "name": "RFI",
+  "url": "https://www.rfi.fr/fr/europe/20261212-espagne-apr%C3%A8s-neuf-ans-d-exil-l-ind%C3%A9pendantiste-catalan-carles-puigdemont-de-retour-%C3%A0-barcelone",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 598,
+ "model": "gemini-3.5-flash",
+ "analysis": {
+  "title": "Retour de Carles Puigdemont en Espagne et reconfiguration politique",
+  "summary": "Après neuf ans d'exil, Carles Puigdemont revient à Barcelone pour relancer le mouvement indépendantiste catalan. Ce retour intervient dans un contexte politique tendu, marqué par la poussée de la droite et de récents changements d'opinion en Catalogne.",
+  "theme": "Géopolitique & diplomatie",
+  "vocabulaire": [
+   {
+    "id": "640yg8",
+    "kind": "vocab",
+    "term": "un exil (m.)",
+    "surface": "Exilé",
+    "usage": "actif",
+    "definition_fr": "Situation d'une personne éloignée de sa patrie pour des raisons politiques.",
+    "translation_cn": "流亡；被流放",
+    "exemple": "",
+    "note": "",
+    "context": "Exilé en Belgique depuis neuf ans, l’indépendantiste catalan Carles Puigdemont est de retour en Espagne ce 12 décembre 2026.",
+    "synonymes": [
+     "un bannissement",
+     "un patriement",
+     "un éloignement (m.)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1ianglj",
+    "kind": "vocab",
+    "term": "révoquer",
+    "surface": "révoque",
+    "usage": "actif",
+    "definition_fr": "Destituer quelqu'un de ses fonctions.",
+    "translation_cn": "撤职；解雇；罢免",
+    "exemple": "",
+    "note": "",
+    "context": "« Je reviendrai là où la démocratie catalane choisit ou révoque ses présidents, c'est-à-dire au Parlement de Catalogne », à Barcelone, avait préalablement déclaré le …",
+    "synonymes": [
+     "destituer",
+     "limoger"
+    ],
+    "famille": [
+     "une révocation (f.)"
+    ],
+    "collocations": [
+     "révoquer un ministre",
+     "révoquer un mandat"
+    ]
+   },
+   {
+    "id": "1wp2s14",
+    "kind": "vocab",
+    "term": "préalablement",
+    "surface": "préalablement",
+    "usage": "actif",
+    "definition_fr": "Au préalable, avant toute chose.",
+    "translation_cn": "事先；预先",
+    "exemple": "",
+    "note": "",
+    "context": "… ses présidents, c'est-à-dire au Parlement de Catalogne », à Barcelone, avait préalablement déclaré le dirigeant indépendantiste lors d'une conférence de presse à Bruxelles, ce mercredi …",
+    "synonymes": [
+     "au préalable",
+     "antérieurement"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "jfx2zh",
+    "kind": "vocab",
+    "term": "unilatéral",
+    "surface": "unilatérale",
+    "usage": "actif",
+    "definition_fr": "Qui s'engage d'un seul côté, sans le consentement de l'autre.",
+    "translation_cn": "单方面的",
+    "exemple": "",
+    "note": "",
+    "context": "… Carles Puigdemont s'était exilé en Belgique quelques jours après la déclaration unilatérale d'indépendance votée par le Parlement catalan en octobre de cette année, échappant ainsi …",
+    "synonymes": [
+     "non concerté"
+    ],
+    "famille": [
+     "l'unilatéralisme (m.)"
+    ],
+    "collocations": [
+     "déclaration unilatérale",
+     "décision unilatérale"
+    ]
+   },
+   {
+    "id": "f9g9vm",
+    "kind": "vocab",
+    "term": "abroger",
+    "surface": "abroger",
+    "usage": "actif",
+    "definition_fr": "Annuler officiellement une loi ou un décret.",
+    "translation_cn": "废除（法律、法令等）",
+    "exemple": "",
+    "note": "",
+    "context": "Les deux hommes ont déjà annoncé leur intention d'abroger la loi d'amnistie, dont a bénéficié Carles Puigdemont, ainsi que d'autres dirigeants indépendantistes catalans, leur permettant …",
+    "synonymes": [
+     "annuler",
+     "abolir"
+    ],
+    "famille": [
+     "une abrogation (f.)"
+    ],
+    "collocations": [
+     "abroger une loi",
+     "abroger un décret"
+    ]
+   },
+   {
+    "id": "apug53",
+    "kind": "vocab",
+    "term": "pressenti",
+    "surface": "pressenti",
+    "usage": "actif",
+    "definition_fr": "Envisagé comme candidat probable pour une fonction.",
+    "translation_cn": "被预先考量的；被看好接任的",
+    "exemple": "",
+    "note": "",
+    "context": "Or, Alberto Nuñez Feijoo, le dirigeant conservateur du PP et pressenti comme prochain Premier ministre, ainsi que Santiago Abascal, le patron de Vox, sont tous …",
+    "synonymes": [],
+    "famille": [],
+    "collocations": [
+     "pressenti comme Premier ministre"
+    ]
+   },
+   {
+    "id": "1rkkcy6",
+    "kind": "vocab",
+    "term": "fervent",
+    "surface": "fervents",
+    "usage": "actif",
+    "definition_fr": "Qui manifeste un attachement passionné à une cause.",
+    "translation_cn": "热烈的；虔able的",
+    "exemple": "",
+    "note": "",
+    "context": "… que Santiago Abascal, le patron de Vox, sont tous deux de fervents défenseurs de « l'unité de l'Espagne » et de farouches opposants à l'indépendantisme …",
+    "synonymes": [
+     "ardent",
+     "passionné"
+    ],
+    "famille": [],
+    "collocations": [
+     "un fervent défenseur",
+     "un fervent partisan"
+    ]
+   },
+   {
+    "id": "1dwrft",
+    "kind": "vocab",
+    "term": "farouche",
+    "surface": "farouches",
+    "usage": "actif",
+    "definition_fr": "Très déterminé et intransigeant dans son opposition.",
+    "translation_cn": "强烈的；坚决的",
+    "exemple": "",
+    "note": "",
+    "context": "… Santiago Abascal, le patron de Vox, sont tous deux de fervents défenseurs de « l'unité de l'Espagne » et de farouches opposants à l'indépendantisme catalan.",
+    "synonymes": [
+     "intransigeant",
+     "réfractaire"
+    ],
+    "famille": [],
+    "collocations": [
+     "un opposant farouche",
+     "une résistance farouche"
+    ]
+   },
+   {
+    "id": "fwqzei",
+    "kind": "vocab",
+    "term": "une amnistie (f.)",
+    "surface": "amnistie",
+    "usage": "actif",
+    "definition_fr": "Acte du pouvoir législatif effaçant des infractions commises.",
+    "translation_cn": "大赦；特赦",
+    "exemple": "",
+    "note": "",
+    "context": "… deux hommes ont déjà annoncé leur intention d'abroger la loi d'amnistie, dont a bénéficié Carles Puigdemont, ainsi que d'autres dirigeants indépendantistes catalans, leur permettant d'échapper …",
+    "synonymes": [],
+    "famille": [
+     "amnistier"
+    ],
+    "collocations": [
+     "loi d'amnistie",
+     "accorder l'amnistie"
+    ]
+   },
+   {
+    "id": "1ez2i00",
+    "kind": "vocab",
+    "term": "empêtrer",
+    "surface": "empêtré",
+    "usage": "passif",
+    "definition_fr": "Mettre dans une situation embarrassante ou complexe dont il est difficile de sortir.",
+    "translation_cn": "陷于（困境、纠纷）",
+    "exemple": "",
+    "note": "",
+    "context": "… de force, la région est dirigée depuis deux ans par un socialiste, Salvador Illa, tandis que le mouvement indépendantiste est empêtré dans des divisions internes.",
+    "synonymes": [
+     "embourber",
+     "enchevêtrer"
+    ],
+    "famille": [],
+    "collocations": [
+     "être empêtré dans des divisions",
+     "s'empêtrer dans un scandale"
+    ]
+   },
+   {
+    "id": "hqtymn",
+    "kind": "vocab",
+    "term": "fragmenté",
+    "surface": "fragmenté",
+    "usage": "actif",
+    "definition_fr": "Division d'un ensemble en plusieurs parties distinctes.",
+    "translation_cn": "碎片化的；分裂的",
+    "exemple": "",
+    "note": "",
+    "context": "Ce paysage politique fragmenté est d'ailleurs marqué par l'émergence d'Aliança Catalana, un parti ultranationaliste catalan en plein essor, qui tient un discours populiste et résolument …",
+    "synonymes": [
+     "émietté",
+     "divisé"
+    ],
+    "famille": [
+     "une fragmentation (f.)",
+     "un fragment (m.)"
+    ],
+    "collocations": [
+     "un paysage fragmenté",
+     "un marché fragmenté"
+    ]
+   },
+   {
+    "id": "b124dg",
+    "kind": "vocab",
+    "term": "l'essor (m.)",
+    "surface": "essor",
+    "usage": "actif",
+    "definition_fr": "Développement rapide et mouvement d'extension.",
+    "translation_cn": "蓬勃发展；崛起",
+    "exemple": "",
+    "note": "",
+    "context": "… fragmenté est d'ailleurs marqué par l'émergence d'Aliança Catalana, un parti ultranationaliste catalan en plein essor, qui tient un discours populiste et résolument hostile à l'immigration.",
+    "synonymes": [
+     "développement",
+     "croissance"
+    ],
+    "famille": [],
+    "collocations": [
+     "en plein essor",
+     "prendre son essor"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "id": "1nxw331",
+    "kind": "expression",
+    "term": "remettre en œuvre",
+    "surface": "remettre en œuvre",
+    "usage": "actif",
+    "definition_fr": "Réappliquer ou exécuter à nouveau une mesure.",
+    "translation_cn": "重新实施；重新执行",
+    "exemple": "",
+    "note": "",
+    "context": "Ensemble, nous devons la remettre en œuvre », a déclaré Carles Puigdemont lors d'un discours prononcé dans une salle du Parlement régional catalan.",
+    "collocations": [
+     "remettre en œuvre une politique",
+     "remettre en œuvre des réformes"
+    ]
+   },
+   {
+    "id": "1x1qfqr",
+    "kind": "expression",
+    "term": "une communauté autonome (f.)",
+    "surface": "communauté autonome",
+    "usage": "passif",
+    "definition_fr": "Entité administrative et politique territoriale en Espagne.",
+    "translation_cn": "自治区（尤指西班牙）",
+    "exemple": "",
+    "note": "",
+    "context": "Président de la communauté autonome de Catalogne en 2017, Carles Puigdemont s'était exilé en Belgique quelques jours après la déclaration unilatérale d'indépendance votée par le …",
+    "collocations": []
+   },
+   {
+    "id": "6pzxx5",
+    "kind": "expression",
+    "term": "échapper à des poursuites",
+    "surface": "échapper aux poursuites",
+    "usage": "actif",
+    "definition_fr": "Éviter d'être attaqué en justice.",
+    "translation_cn": "逃避法律起诉",
+    "exemple": "",
+    "note": "",
+    "context": "… la loi d'amnistie, dont a bénéficié Carles Puigdemont, ainsi que d'autres dirigeants indépendantistes catalans, leur permettant d'échapper aux poursuites judiciaires liées aux événements de 2017.",
+    "collocations": []
+   },
+   {
+    "id": "16xmhmd",
+    "kind": "expression",
+    "term": "être au cœur de",
+    "surface": "au cœur de",
+    "usage": "actif",
+    "definition_fr": "Être l'élément central ou le sujet principal de quelque chose.",
+    "translation_cn": "处于……的核心",
+    "exemple": "",
+    "note": "",
+    "context": "Cette loi, au cœur de vifs débats dans la société en Espagne et dénoncée par l'opposition, avait été définitivement adoptée par le Parlement en mai …",
+    "collocations": []
+   },
+   {
+    "id": "s8c01x",
+    "kind": "expression",
+    "term": "un rapport de force (m.)",
+    "surface": "rapport de force",
+    "usage": "actif",
+    "definition_fr": "Relation entre deux groupes mesurant leur influence ou domination respective.",
+    "translation_cn": "力量对比；实力差距",
+    "exemple": "",
+    "note": "",
+    "context": "Signe de ce changement de rapport de force, la région est dirigée depuis deux ans par un socialiste, Salvador Illa, tandis que le mouvement indépendantiste …",
+    "collocations": [
+     "inverser le rapport de force",
+     "un changement de rapport de force"
+    ]
+   },
+   {
+    "id": "oucq2p",
+    "kind": "expression",
+    "term": "des divisions internes (f.pl.)",
+    "surface": "divisions internes",
+    "usage": "actif",
+    "definition_fr": "Désaccords au sein d'un même groupe ou parti politique.",
+    "translation_cn": "内部分歧；内耗",
+    "exemple": "",
+    "note": "",
+    "context": "… de force, la région est dirigée depuis deux ans par un socialiste, Salvador Illa, tandis que le mouvement indépendantiste est empêtré dans des divisions internes.",
+    "collocations": []
+   },
+   {
+    "id": "vbco3v",
+    "kind": "expression",
+    "term": "un paysage politique (m.)",
+    "surface": "paysage politique",
+    "usage": "actif",
+    "definition_fr": "L'ensemble des forces, partis et tendances politiques à un moment donné.",
+    "translation_cn": "政治格局",
+    "exemple": "",
+    "note": "",
+    "context": "Ce paysage politique fragmenté est d'ailleurs marqué par l'émergence d'Aliança Catalana, un parti ultranationaliste catalan en plein essor, qui tient un discours populiste et résolument …",
+    "collocations": []
+   },
+   {
+    "id": "sgi0h9",
+    "kind": "expression",
+    "term": "arriver en tête",
+    "surface": "arrivée en tête",
+    "usage": "actif",
+    "definition_fr": "Obtenir la première position lors d'un scrutin.",
+    "translation_cn": "得票领先；位居榜首",
+    "exemple": "",
+    "note": "",
+    "context": "… la Catalogne), intervient au moment où la droite (Parti populaire, PP), arrivée en tête des législatives anticipées du 29 novembre, est en discussion avec l'extrême …",
+    "collocations": []
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "km8o54",
+    "kind": "connecteur",
+    "term": "c'est-à-dire",
+    "surface": "c'est-à-dire",
+    "usage": "actif",
+    "definition_fr": "Sert à introduire une explication ou une précision.",
+    "translation_cn": "也就是说；即",
+    "exemple": "",
+    "note": "Souvent abrégé à l'écrit en i.e.",
+    "context": "… reviendrai là où la démocratie catalane choisit ou révoque ses présidents, c'est-à-dire au Parlement de Catalogne », à Barcelone, avait préalablement déclaré le dirigeant indépendantiste …",
+    "fonction": "reformulation"
+   },
+   {
+    "id": "afw6jt",
+    "kind": "connecteur",
+    "term": "contrairement à",
+    "surface": "contrairement à",
+    "usage": "actif",
+    "definition_fr": "À l'opposé de, par opposition à.",
+    "translation_cn": "与……相反",
+    "exemple": "",
+    "note": "",
+    "context": "… déclaration unilatérale d'indépendance votée par le Parlement catalan en octobre de cette année, échappant ainsi à une arrestation contrairement à plusieurs membres de son gouvernement.",
+    "fonction": "opposition"
+   },
+   {
+    "id": "lybar0",
+    "kind": "connecteur",
+    "term": "or",
+    "surface": "Or",
+    "usage": "actif",
+    "definition_fr": "Introduce une donnée nouvelle déterminante dans le raisonnement.",
+    "translation_cn": "然而；可是（用于推论中）",
+    "exemple": "",
+    "note": "",
+    "context": "Or, Alberto Nuñez Feijoo, le dirigeant conservateur du PP et pressenti comme prochain Premier ministre, ainsi que Santiago Abascal, le patron de Vox, sont tous …",
+    "fonction": "transition logique"
+   },
+   {
+    "id": "tjs0ft",
+    "kind": "connecteur",
+    "term": "tandis que",
+    "surface": "tandis que",
+    "usage": "actif",
+    "definition_fr": "Exprime une opposition entre deux faits simultanés.",
+    "translation_cn": "而；然而（对比）",
+    "exemple": "",
+    "note": "",
+    "context": "… de force, la région est dirigée depuis deux ans par un socialiste, Salvador Illa, tandis que le mouvement indépendantiste est empêtré dans des divisions internes.",
+    "fonction": "opposition"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "Exilé en Belgique depuis neuf ans, Carles Puigdemont est donc de retour en Espagne ce 12 décembre 2026.",
+    "structure": "Participe passé détaché en tête de phrase",
+    "explication": "Permet de donner un contexte biographique ou d'état au sujet avant d'énoncer l'action principale.",
+    "modele": "Nommé récemment à la tête du gouvernement, le nouveau Premier ministre doit faire face à une crise sociale majeure."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "fervents défenseurs de « l'unité de l'Espagne » et de farouches opposants à l'indépendantisme catalan",
+    "figure": "Antithèse / Parallélisme",
+    "effet": "Souligne l'opposition radicale et l'intransigeance des acteurs politiques vis-à-vis du mouvement séparatiste."
+   }
+  ],
+  "dropped": 1
+ }
+}
