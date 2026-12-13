@@ -1,0 +1,539 @@
+{
+ "id": "2026-12-13-1wwq6",
+ "date": "2026-12-13",
+ "title": "En Transnistrie, le paradoxe d'une élection présidentielle «à la fois importante et non reconnue»",
+ "source": {
+  "name": "RFI",
+  "url": "https://www.rfi.fr/fr/europe/20261213-transnistrie-le-paradoxe-d-une-%C3%A9lection-pr%C3%A9sidentielle-%C3%A0-la-fois-importante-et-non-reconnue",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 896,
+ "model": "gemini-3.5-flash",
+ "analysis": {
+  "title": "Élections en Transnistrie : entre isolement diplomatique et pressions régionales",
+  "summary": "Ce texte analyse les enjeux des élections en Transnistrie, région séparatiste prorusse non reconnue. Il examine le déclin de l'influence économique de Moscou au profit de l'Union européenne sur fond d'instabilité sécuritaire.",
+  "theme": "Géopolitique & diplomatie",
+  "vocabulaire": [
+   {
+    "id": "c8uvgg",
+    "kind": "vocab",
+    "term": "une sécession (f.)",
+    "surface": "sécession",
+    "usage": "actif",
+    "definition_fr": "Séparation politique d'une partie d'un État pour former un groupe indépendant.",
+    "translation_cn": "分离；独立",
+    "exemple": "La province a menacé de faire sécession après la rupture des négociations constitutionnelles.",
+    "note": "Souvent employé dans la collocation « faire sécession ».",
+    "context": "Cette région séparatiste prorusse, coincée entre la Moldavie et l'Ukraine, a fait sécession au début des années 1990 après l'effondrement de l'Union soviétique.",
+    "synonymes": [
+     "scission",
+     "séparation",
+     "rupture"
+    ],
+    "famille": [
+     "sécessionniste"
+    ],
+    "collocations": [
+     "faire sécession",
+     "une tentative de sécession",
+     "une menace de sécession"
+    ]
+   },
+   {
+    "id": "1lnp4ur",
+    "kind": "vocab",
+    "term": "un effondrement (m.)",
+    "surface": "effondrement",
+    "usage": "actif",
+    "definition_fr": "Chute soudaine et totale d'un système politique, économique ou d'une structure.",
+    "translation_cn": "崩溃；瓦解",
+    "exemple": "L'effondrement des marchés financiers a contraint le gouvernement à intervenir d'urgence.",
+    "note": "Traductions en contexte politique ou économique : s'applique aux régimes, bourses, cours.",
+    "context": "Cette région séparatiste prorusse, coincée entre la Moldavie et l'Ukraine, a fait sécession au début des années 1990 après l'effondrement de l'Union soviétique.",
+    "synonymes": [
+     "écroulement",
+     "chute",
+     "implosion"
+    ],
+    "famille": [
+     "s'effondrer",
+     "effondré"
+    ],
+    "collocations": [
+     "l'effondrement du régime",
+     "l'effondrement économique",
+     "un effondrement financier"
+    ]
+   },
+   {
+    "id": "6g5wce",
+    "kind": "vocab",
+    "term": "un scrutin (m.)",
+    "surface": "scrutin",
+    "usage": "actif",
+    "definition_fr": "Ensemble des opérations de vote lors d'une élection.",
+    "translation_cn": "投票；选举",
+    "exemple": "Les observateurs internationaux ont qualifié le scrutin de libre et transparent.",
+    "note": "Plus formel qu'« élection » ; désigne le mécanisme même du vote.",
+    "context": "Pour comprendre les enjeux de ce scrutin, RFI a joint Florent Parmentier, secrétaire général du Cevipof et expert en géopolitique de la région.",
+    "synonymes": [
+     "élection",
+     "vote",
+     "consultation"
+    ],
+    "famille": [
+     "scruter",
+     "scrutateur"
+    ],
+    "collocations": [
+     "un scrutin présidentiel",
+     "un mode de scrutin",
+     "le déroulement du scrutin"
+    ]
+   },
+   {
+    "id": "q2lqes",
+    "kind": "vocab",
+    "term": "un paradoxe (m.)",
+    "surface": "paradoxe",
+    "usage": "actif",
+    "definition_fr": "Situation ou proposition qui contient des éléments contradictoires.",
+    "translation_cn": "悖论；矛盾现象",
+    "exemple": "Le paradoxe de cette politique économique réside dans la baisse de la consommation malgré la hausse des salaires.",
+    "note": "Usage fréquent dans l'analyse politique pour introduire une contradiction.",
+    "context": "Florent Parmentier : Le paradoxe, c'est que ces élections sont à la fois importantes et non reconnues.",
+    "synonymes": [
+     "contradiction",
+     "incohérence",
+     "anomalie"
+    ],
+    "famille": [
+     "paradoxal",
+     "paradoxalement"
+    ],
+    "collocations": [
+     "un paradoxe apparente",
+     "résoudre un paradoxe",
+     "souligner un paradoxe"
+    ]
+   },
+   {
+    "id": "bmsvnz",
+    "kind": "vocab",
+    "term": "une entité (f.)",
+    "surface": "entité",
+    "usage": "actif",
+    "definition_fr": "Chose qui a une réalité distincte, administrative ou politique.",
+    "translation_cn": "实体",
+    "exemple": "Le statut juridique de cette nouvelle entité territoriale reste à définir.",
+    "note": "Terme abstrait très employé en droit international et en science politique.",
+    "context": "Elles ne sont pas reconnues puisque la Transnistrie n'est pas une entité politique reconnue par aucun acteur international.",
+    "synonymes": [
+     "organisme",
+     "structure",
+     "institution"
+    ],
+    "famille": [],
+    "collocations": [
+     "une entité politique",
+     "une entité souveraine",
+     "une entité juridique"
+    ]
+   },
+   {
+    "id": "g3r7ox",
+    "kind": "vocab",
+    "term": "un approvisionnement (m.)",
+    "surface": "approvisionnement",
+    "usage": "actif",
+    "definition_fr": "Action de fournir des marchandises ou de l'énergie nécessaires à une collectivité.",
+    "translation_cn": "供应；补给",
+    "exemple": "La guerre a fortement compromis l'approvisionnement en gaz de plusieurs pays d'Europe central.",
+    "note": "Très fréquent en économie de l'énergie et commerce international.",
+    "context": "… depuis le 1er janvier 2025, au moment où il y a eu une crise énergétique, c'est-à-dire la fin de l'approvisionnement de Gazprom de la région.",
+    "synonymes": [
+     "fourniture",
+     "alimentation",
+     "livraison"
+    ],
+    "famille": [
+     "approvisionner",
+     "s'approvisionner"
+    ],
+    "collocations": [
+     "un approvisionnement énergétique",
+     "sécuriser l'approvisionnement",
+     "une rupture d'approvisionnement"
+    ]
+   },
+   {
+    "id": "19263gp",
+    "kind": "vocab",
+    "term": "un conglomérat (m.)",
+    "surface": "conglomérat",
+    "usage": "passif",
+    "definition_fr": "Ensemble d'entreprises aux activités variées sous une même direction financière.",
+    "translation_cn": "企业集团；综合企业",
+    "exemple": "Ce conglomérat contrôle plusieurs chaînes de télévision et deux banques nationales.",
+    "note": "Terme économique désignant un groupe diversifié puissant.",
+    "context": "… européenne à un moment où, malgré tout, le facteur de continuité, c'est que le conglomérat Sheriff reste un acteur majeur de la vie politique transnistrienne.",
+    "synonymes": [
+     "groupe",
+     "consortium",
+     "trust"
+    ],
+    "famille": [
+     "congloméral"
+    ],
+    "collocations": [
+     "un puissant conglomérat",
+     "un conglomérat industriel",
+     "un conglomérat financier"
+    ]
+   },
+   {
+    "id": "1tnn3vf",
+    "kind": "vocab",
+    "term": "un pouvoir de nuisance (m.)",
+    "surface": "pouvoir de nuisance",
+    "usage": "actif",
+    "definition_fr": "Capacité d'un groupe ou d'un État à gène ou bloquer les actions des autres.",
+    "translation_cn": "破坏力；捣乱能力",
+    "exemple": "Malgré son faible poids diplomatique, cette faction conserve un fort pouvoir de nuisance.",
+    "note": "Idéal pour l'analyse politique, géopolitique ou sociale.",
+    "context": "… ne devrait pas intervenir, même de manière préemptive, pour limiter ce pouvoir de nuisance qui est celui de la présence d'une armée russe à la …",
+    "synonymes": [
+     "capacité de déstabilisation",
+     "force de blocage"
+    ],
+    "famille": [
+     "nuire",
+     "nuisible",
+     "nuisance"
+    ],
+    "collocations": [
+     "exercer un pouvoir de nuisance",
+     "limiter le pouvoir de nuisance",
+     "un fort pouvoir de nuisance"
+    ]
+   },
+   {
+    "id": "cejrqz",
+    "kind": "vocab",
+    "term": "primordial",
+    "surface": "primordiale",
+    "usage": "actif",
+    "definition_fr": "Qui est de la plus grande importance ; essentiel et prioritaire.",
+    "translation_cn": "至关重要的；首要的",
+    "exemple": "La maîtrise de la dette publique joue un rôle primordial dans la stabilité de la zone euro.",
+    "note": "S'accorde en genre et en nombre : primordial, primordiale, primordiaux, primordiales.",
+    "context": "L'influence de Moscou reste primordiale en ce qui concerne la présence militaire, mais qui n'est pas massive.",
+    "synonymes": [
+     "capital",
+     "crucial",
+     "fondamental"
+    ],
+    "famille": [
+     "primordialement"
+    ],
+    "collocations": [
+     "une importance primordiale",
+     "un rôle primordial",
+     "un enjeu primordial"
+    ]
+   },
+   {
+    "id": "xvcm9t",
+    "kind": "vocab",
+    "term": "notable",
+    "surface": "notable",
+    "usage": "actif",
+    "definition_fr": "Qui mérite d'être remarqué par son importance ou son intensité.",
+    "translation_cn": "显著的；值得注意的",
+    "exemple": "Nous constatons une baisse notable des émissions de CO2 cette année.",
+    "note": "Adjectif très utile à l'écrit comme à l'oral soutenu.",
+    "context": "Tout simplement parce que, en termes de commerce bilatéral avec la Russie, on a une baisse qui est notable.",
+    "synonymes": [
+     "marqué",
+     "significatif",
+     "sensible"
+    ],
+    "famille": [
+     "notablement",
+     "notabilité"
+    ],
+    "collocations": [
+     "une augmentation notable",
+     "une baisse notable",
+     "un progrès notable"
+    ]
+   },
+   {
+    "id": "1brfcg6",
+    "kind": "vocab",
+    "term": "un contrepoids (m.)",
+    "surface": "contrepoids",
+    "usage": "actif",
+    "definition_fr": "Force opposée à une autre pour équilibrer une situation ou une influence.",
+    "translation_cn": "抗衡力量；制衡（物）",
+    "exemple": "Cette alliance stratégique sert de contrepoids à l'hégémonie commerciale chinoise.",
+    "note": "Souvent utilisé avec la préposition « à » (« faire contrepoids à »).",
+    "context": "… la Russie essaie de relancer sa politique de transmission de passeports pour faire un contrepoids à cette importance grandissante de l'Union européenne dans la région.",
+    "synonymes": [
+     "contre-pouvoir",
+     "équilibre",
+     "compensation"
+    ],
+    "famille": [
+     "peser",
+     "poids"
+    ],
+    "collocations": [
+     "faire contrepoids à",
+     "servir de contrepoids",
+     "un contrepoids politique"
+    ]
+   },
+   {
+    "id": "6r6a6o",
+    "kind": "vocab",
+    "term": "sécuritaire",
+    "surface": "sécuritaire",
+    "usage": "actif",
+    "definition_fr": "Qui concerne la sécurité de l'État, la prévention des menaces et l'ordre public.",
+    "translation_cn": "安全方面的；防务的",
+    "exemple": "Les questions d'ordre sécuritaire ont dominé les débats lors du sommet européen.",
+    "note": "Peut désigner soit l'aspect général de la sécurité, soit une dérive excessive (selon le contexte).",
+    "context": "… on a une Russie moins présente sur le plan économique, sur le plan social, mais elle est toujours présente sur un plan politique et sécuritaire.",
+    "synonymes": [
+     "défensif",
+     "militaire"
+    ],
+    "famille": [
+     "sécurité",
+     "sécuriser"
+    ],
+    "collocations": [
+     "les enjeux sécuritaires",
+     "le plan sécuritaire",
+     "une politique sécuritaire"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "id": "ghdgus",
+    "kind": "expression",
+    "term": "à ce titre",
+    "surface": "à ce titre",
+    "usage": "actif",
+    "definition_fr": "En cette qualité, pour cette raison précise.",
+    "translation_cn": "基于这一点；以此身份",
+    "exemple": "Le ministre préside le comité et, à ce titre, il dispose d'un droit de veto.",
+    "note": "Utilisé pour lier un statut ou une qualité à une conséquence.",
+    "context": "… entité qui en soi n'existe pas, n'est pas reconnue internationalement, et à ce titre, c'est peut-être le premier élément, les autorités de Chisinau ne reconnaissent …",
+    "collocations": [
+     "agir à ce titre",
+     "intervenir à ce titre"
+    ]
+   },
+   {
+    "id": "aunxeh",
+    "kind": "expression",
+    "term": "effets cascades",
+    "surface": "effets cascades",
+    "usage": "actif",
+    "definition_fr": "Enchaînement de conséquences successives découlant d'un événement initial.",
+    "translation_cn": "连锁反应；梯级效应",
+    "exemple": "La faillite de la banque centrale a déclenché un effet cascade sur le secteur immobilier.",
+    "note": "Plus courant au singulier : « un effet cascade ».",
+    "context": "Cela a eu un ensemble d'effets cascades.",
+    "collocations": [
+     "provoquer des effets cascades",
+     "entraîner un effet cascade"
+    ]
+   },
+   {
+    "id": "1v87z09",
+    "kind": "expression",
+    "term": "mettre la botte sur",
+    "surface": "mis la première botte sur",
+    "usage": "passif",
+    "definition_fr": "Penétrer militairement sur un territoire (métaphore militaire).",
+    "translation_cn": "踏上（某国领土）；入侵",
+    "exemple": "Aucune armée étrangère n'a mis la botte sur le sol national depuis des décennies.",
+    "note": "Expression imagée issue du vocabulaire militaire.",
+    "context": "… aucun soldat transnistrien ou de troupes russes présentes en Transnistrie n'a mis la première botte sur le territoire ukrainien. Néanmoins, la position de la Transnistrie …",
+    "collocations": [
+     "mettre le pied sur",
+     "poser le pied sur"
+    ]
+   },
+   {
+    "id": "g5o0k8",
+    "kind": "expression",
+    "term": "de manière préemptive",
+    "surface": "de manière préemptive",
+    "usage": "passif",
+    "definition_fr": "De façon anticipée afin d'empêcher une attaque ou un danger futur.",
+    "translation_cn": "先发制人地；预防性地",
+    "exemple": "L'armée a mené des frappes de manière préemptive pour détruire les silos de missiles ennemies.",
+    "note": "Terme issu de la stratégie militaire (« doctrine préemptive »).",
+    "context": "… Kiev, qui se demande si elle ne devrait pas intervenir, même de manière préemptive, pour limiter ce pouvoir de nuisance qui est celui de la …",
+    "collocations": [
+     "une frappe préemptive",
+     "agir de manière préemptive"
+    ]
+   },
+   {
+    "id": "1ja1pum",
+    "kind": "expression",
+    "term": "prendre le pas sur",
+    "surface": "pris le pas sur",
+    "usage": "actif",
+    "definition_fr": "L'emporter sur quelque chose, devenir prioritaire par rapport à autre chose.",
+    "translation_cn": "超越；比……更占优先地位",
+    "exemple": "Dans ce dossier diplomatique, les considérations économiques ont pris le pas sur les droits humains.",
+    "note": "Tournure très élégante à l'écrit comme à l'oral.",
+    "context": "La politique de l'Union européenne a, en quelque sorte, pris le pas sur la politique de réintégration avec la Transnistrie, et donc là aussi, les …",
+    "collocations": [
+     "prendre le pas sur la politique",
+     "prendre le pas sur la raison"
+    ]
+   },
+   {
+    "id": "1xkad9f",
+    "kind": "expression",
+    "term": "une nouvelle donne",
+    "surface": "nouvelle donne",
+    "usage": "actif",
+    "definition_fr": "Changement de situation modifiant l'équilibre des forces ou les règles du jeu.",
+    "translation_cn": "新局势；新局面",
+    "exemple": "La hausse des taux d'intérêt constitue une nouvelle donne pour les investisseurs européens.",
+    "note": "Issue des jeux de cartes, très usitée dans la politique et l'économie.",
+    "context": "… là aussi, les acteurs transnistriens sont obligés de s'adapter à cette nouvelle donne où l'Union européenne est beaucoup plus présente, où la Russie et l'Ukraine, …",
+    "collocations": [
+     "s'adapter à la nouvelle donne",
+     "une nouvelle donne géopolitique"
+    ]
+   },
+   {
+    "id": "6puea2",
+    "kind": "expression",
+    "term": "avoir recours à",
+    "surface": "recours à",
+    "usage": "actif",
+    "definition_fr": "Employer un moyen ou s'adresser à quelqu'un pour résoudre une difficulté.",
+    "translation_cn": "借助；利用；诉诸",
+    "exemple": "Pour financer ses projets, la région a eu recours à un emprunt international.",
+    "note": "Construction fixe : « avoir recours à » + nom.",
+    "context": "En Moldavie, en Transnistrie, les citoyens ont très largement recours à plusieurs passeports.",
+    "collocations": [
+     "avoir recours à des subventions",
+     "avoir recours à la médiation"
+    ]
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "gxnoen",
+    "kind": "connecteur",
+    "term": "donc",
+    "surface": "Donc",
+    "usage": "actif",
+    "definition_fr": "Marque la conséquence logique d'un constat précédent.",
+    "translation_cn": "因此；所以",
+    "exemple": "",
+    "note": "Placé fréquemment en tête de phrase pour synthétiser un point d'étape oral ou écrit.",
+    "context": "Donc on a une entité qui en soi n'existe pas, n'est pas reconnue internationalement, et à ce titre, c'est peut-être le premier élément, les autorités …",
+    "fonction": "conséquence"
+   },
+   {
+    "id": "1t9eofp",
+    "kind": "connecteur",
+    "term": "néanmoins",
+    "surface": "Néanmoins",
+    "usage": "actif",
+    "definition_fr": "Introduit une restriction ou une opposition à ce qui vient d'être affirmé.",
+    "translation_cn": "然而；不过",
+    "exemple": "",
+    "note": "Plus soutenu que « cependant » ou « toutefois ».",
+    "context": "Néanmoins, la position de la Transnistrie est aujourd'hui fragilisée et il y a des interrogations de la part de Kiev, qui se demande si elle …",
+    "fonction": "opposition"
+   },
+   {
+    "id": "115osi1",
+    "kind": "connecteur",
+    "term": "malgré tout",
+    "surface": "malgré tout",
+    "usage": "actif",
+    "definition_fr": "Indique qu'un fait subsiste en dépit d'obstacles ou de changements.",
+    "translation_cn": "尽管如此；不管怎样",
+    "exemple": "",
+    "note": "Permet de réintroduire un élément de continuité dans un contexte de rupture.",
+    "context": "… commerce transnistrien va plutôt vers l'Union européenne à un moment où, malgré tout, le facteur de continuité, c'est que le conglomérat Sheriff reste un acteur …",
+    "fonction": "concession"
+   },
+   {
+    "id": "obc02c",
+    "kind": "connecteur",
+    "term": "ce qui est",
+    "surface": "Ce qui est",
+    "usage": "actif",
+    "definition_fr": "Formule d'emphase introduisant l'explication ou la qualification d'un fait.",
+    "translation_cn": "即；这在……方面是",
+    "exemple": "",
+    "note": "Permet d'enchaîner sur un commentaire analytique.",
+    "context": "Ce qui est un facteur de rapprochement de la Transnistrie vers l'Union européenne.",
+    "fonction": "reformulation"
+   },
+   {
+    "id": "13f4vyr",
+    "kind": "connecteur",
+    "term": "de ce point de vue",
+    "surface": "De ce point de vue",
+    "usage": "actif",
+    "definition_fr": "Sous cette perspective spécifique, selon cet angle d'analyse.",
+    "translation_cn": "从这个角度来看",
+    "exemple": "",
+    "note": "Excellente formule de transition argumentative pour recadrer un sujet.",
+    "context": "De ce point de vue, la Russie essaie de relancer sa politique de transmission de passeports pour faire un contrepoids à cette importance grandissante de …",
+    "fonction": "illustration"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "Le paradoxe, c'est que ces élections sont à la fois importantes et non reconnues.",
+    "structure": "Tour de mise en relief par dislocation (Le [nom], c'est que...)",
+    "explication": "Isole l'idée principale au début de la phrase pour attirer l'attention de l'auditeur avant de formuler la contradiction.",
+    "modele": "Le problème, c'est que cette loi est applicable immédiatement mais manque de décret."
+   },
+   {
+    "surface": "La politique de l'Union européenne a, en quelque sorte, pris le pas sur la politique de réintégration",
+    "structure": "Incise d'atténuation insérée au cœur de la forme verbale composée",
+    "explication": "L'insertion d'un adverbe ou d'une locution entre l'auxiliaire et le participe passé permet de qualifier la portée de l'affirmation sans rompre la dynamique syntaxique.",
+    "modele": "Le gouvernement a, de toute évidence, sous-estimé l'ampleur de la contestation."
+   },
+   {
+    "surface": "Pour un Transnistrien, le fait d'avoir un passeport moldave ou un passeport autre que son passeport permet de voyager",
+    "structure": "Proposition infinitive comme sujet (Le fait de + infinitif... + verbe principal)",
+    "explication": "Transforme une action complexe en sujet grammatical nominalisé pour lui attribuer directement une propriété ou une conséquence.",
+    "modele": "Pour une entreprise, le fait de diversifier ses approvisionnements permet de réduire ses coûts."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "ces élections sont en quelque sorte des élections fantômes",
+    "figure": "Métaphore",
+    "effet": "Permet de marquer les esprits en donnant une image frappante d'un scrutin institutionnel dénué de légitimité juridique."
+   },
+   {
+    "surface": "Baisser en termes économiques, mais baisser aussi, en capacité, en attraction.",
+    "figure": "Anaphore",
+    "effet": "La répétition du verbe « baisser » renforce la démonstration du déclin continu de la puissance russe dans la région."
+   }
+  ],
+  "dropped": 1
+ }
+}
