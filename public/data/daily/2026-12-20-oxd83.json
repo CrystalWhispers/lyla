@@ -1,0 +1,429 @@
+{
+ "id": "2026-12-20-oxd83",
+ "date": "2026-12-20",
+ "title": "Israël : plusieurs milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot",
+ "source": {
+  "name": "France 24",
+  "url": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 449,
+ "model": "gemini-3.8-flash",
+ "analysis": {
+  "title": "Tensions en Israël : manifestations de l'opposition contre le gouvernement Eisenkot",
+  "summary": "Des milliers de partisans de Benjamin Netanyahu manifestent à Tel-Aviv pour contester la légitimité du gouvernement de Gadi Eisenkot, soutenu par des élus arabes. Dans un climat de vives fractures sociopolitiques, ces rassemblements ont été émaillés de violences ciblées et de vives invectives.",
+  "theme": "Politique intérieure",
+  "vocabulaire": [
+   {
+    "id": "odmpyv",
+    "kind": "vocab",
+    "term": "affluer",
+    "surface": "ont afflué",
+    "usage": "actif",
+    "definition_fr": "Arriver en grand nombre en un même lieu.",
+    "translation_cn": "涌向，大量涌入",
+    "exemple": "Dès le début de la matinée, des milliers de protestataires ont afflué vers la place centrale.",
+    "note": "Construit le plus souvent avec la préposition « à » ou « vers ».",
+    "context": "Plusieurs milliers de partisans de l'ancien Premier ministre israélien Benjamin Netanyahu ont afflué samedi 19 décembre à Tel-Aviv pour manifester contre le gouvernement de Gadi …",
+    "synonymes": [
+     "converger",
+     "accourir",
+     "se presser"
+    ],
+    "famille": [
+     "un afflux (m.)",
+     "l'affluence (f.)"
+    ],
+    "collocations": [
+     "affluer vers la capitale",
+     "les manifestants affluent",
+     "les réfugiés affluent"
+    ]
+   },
+   {
+    "id": "6nxf3y",
+    "kind": "vocab",
+    "term": "exhorter à",
+    "surface": "a exhorté",
+    "usage": "actif",
+    "definition_fr": "Inciter vivement quelqu'un à accomplir une action.",
+    "translation_cn": "敦促，劝诫",
+    "exemple": "Le Conseil de sécurité a exhorté les belligérants à un cessez-le-feu immédiat.",
+    "note": "Très fréquent dans le style diplomatique et institutionnel : « exhorter qqn à + infinitif » ou « exhorter à + nom ».",
+    "context": "… 19 décembre à Tel-Aviv pour manifester contre le gouvernement de Gadi Eisenkot, qui a exhorté au calme après des violences récentes contre la minorité arabe.",
+    "synonymes": [
+     "inciter",
+     "adjurer",
+     "presser"
+    ],
+    "famille": [
+     "une exhortation (f.)"
+    ],
+    "collocations": [
+     "exhorter au calme",
+     "exhorter à la retenue",
+     "exhorter les parties au dialogue"
+    ]
+   },
+   {
+    "id": "1nyuci2",
+    "kind": "vocab",
+    "term": "évincer",
+    "surface": "Evincé",
+    "usage": "actif",
+    "definition_fr": "Écarter quelqu'un d'une fonction ou du pouvoir, souvent de manière subie.",
+    "translation_cn": "排挤，罢黜，逐出",
+    "exemple": "Le secrétaire général a été évincé à la suite d'une fronde interne au parti.",
+    "note": "S'emploie fréquemment au participe passé mis en apposition.",
+    "context": "Evincé après 19 ans cumulés au pouvoir depuis 1996, le chef de l'opposition multiplie les appels à la mobilisation pour renverser le gouvernement de son …",
+    "synonymes": [
+     "écarter",
+     "destituer",
+     "débarquer"
+    ],
+    "famille": [
+     "une éviction (f.)"
+    ],
+    "collocations": [
+     "être évincé du pouvoir",
+     "évincer un rival",
+     "évincer un dirigeant"
+    ]
+   },
+   {
+    "id": "wiqofy",
+    "kind": "vocab",
+    "term": "une investiture (f.)",
+    "surface": "investiture",
+    "usage": "actif",
+    "definition_fr": "Acte officiel par lequel une personne est établie dans une charge ou un mandat politique.",
+    "translation_cn": "就职，就任；授职",
+    "exemple": "Le nouveau chancelier a obtenu son investiture après d'âpres négociations de coalition.",
+    "note": "À distinguer du terme économique « investissement ».",
+    "context": "… renverser le gouvernement de son rival, dont il conteste la légitimité en raison du soutien de députés arabes israéliens à son investiture le 10 décembre.",
+    "synonymes": [
+     "intronisation",
+     "nomination",
+     "consécration"
+    ],
+    "famille": [
+     "investir",
+     "un investissement (au sens institutionnel)"
+    ],
+    "collocations": [
+     "discours d'investiture",
+     "voter l'investiture",
+     "cérémonie d'investiture"
+    ]
+   },
+   {
+    "id": "1v8nui4",
+    "kind": "vocab",
+    "term": "scander",
+    "surface": "scandaient",
+    "usage": "actif",
+    "definition_fr": "Répéter un slogan sur un rythme régulier et sonore.",
+    "translation_cn": "高呼，有节奏地齐声呼喊（口号）",
+    "exemple": "La foule scandait des chants patriotiques devant le parlement.",
+    "note": "Verbe transitif direct : « scander quelque chose ».",
+    "context": "\"Pas de gouvernement avec des terroristes\", scandaient ses partisans, dont le nombre était estimé entre 7 000 et 8 000 dès le début du rassemblement …",
+    "synonymes": [
+     "marteler",
+     "entonner",
+     "clamer"
+    ],
+    "famille": [
+     "la scansion (f.)"
+    ],
+    "collocations": [
+     "scander des slogans",
+     "scander le nom d'un leader",
+     "scander un mot d'ordre"
+    ]
+   },
+   {
+    "id": "x2xrgp",
+    "kind": "vocab",
+    "term": "cristalliser",
+    "surface": "cristallise",
+    "usage": "actif",
+    "definition_fr": "Concentrer, fixer nettement des sentiments, des oppositions ou des débats.",
+    "translation_cn": "使（矛盾、情绪等）聚焦，激化，凝结",
+    "exemple": "La réforme des retraites cristallise les mécontentements populaires depuis plusieurs semaines.",
+    "note": "Très prisé dans l'analyse politique pour désigner un catalyseur de crise.",
+    "context": "Le soutien des formations arabes au gouvernement cristallise les tensions au sein d'une société israélienne profondément fracturée depuis le 7 octobre 2023.",
+    "synonymes": [
+     "focaliser",
+     "catalyser",
+     "polariser"
+    ],
+    "famille": [
+     "une cristallisation (f.)"
+    ],
+    "collocations": [
+     "cristalliser les tensions",
+     "cristalliser les mécontentements",
+     "cristalliser les rancœurs"
+    ]
+   },
+   {
+    "id": "iikty0",
+    "kind": "vocab",
+    "term": "fracturer",
+    "surface": "fracturée",
+    "usage": "actif",
+    "definition_fr": "Diviser profondément un groupe, une société ou une entité politique.",
+    "translation_cn": "使撕裂，使分裂",
+    "exemple": "Cette crise institutionnelle menace de fracturer durablement l'opinion publique.",
+    "note": "Emploi figuré courant en sociologie politique (« la fracture sociale »).",
+    "context": "Le soutien des formations arabes au gouvernement cristallise les tensions au sein d'une société israélienne profondément fracturée depuis le 7 octobre 2023.",
+    "synonymes": [
+     "déchirer",
+     "polariser",
+     "cliver"
+    ],
+    "famille": [
+     "une fracture (f.)",
+     "la fracturation (f.)"
+    ],
+    "collocations": [
+     "une société fracturée",
+     "fracturer le corps social",
+     "fracturer le consensus"
+    ]
+   },
+   {
+    "id": "1sttjyj",
+    "kind": "vocab",
+    "term": "émailler",
+    "surface": "émaillés",
+    "usage": "passif",
+    "definition_fr": "Parsemer, entrecouper un événement d'incidents réguliers.",
+    "translation_cn": "充斥，伴随有，点缀（多指冲突、意外）",
+    "exemple": "Les pourparlers de paix ont été émaillés de plusieurs suspensions de séance.",
+    "note": "Se rencontre presque toujours à la voix passive au figuré (« être émaillé de »).",
+    "context": "… rassemblements organisés ces derniers jours à l'appel de l'opposition ont été émaillés de violences à Tel-Aviv et à Jérusalem, visant notamment la minorité arabe israélienne, …",
+    "synonymes": [
+     "jalonner",
+     "parsemer",
+     "entrecouper"
+    ],
+    "famille": [
+     "un émail (m.)",
+     "l'émaillage (m.)"
+    ],
+    "collocations": [
+     "être émaillé d'incidents",
+     "être émaillé de violences",
+     "un mandat émaillé de scandales"
+    ]
+   },
+   {
+    "id": "1ago6vf",
+    "kind": "vocab",
+    "term": "empreint de",
+    "surface": "empreint de",
+    "usage": "passif",
+    "definition_fr": "Marqué profondément par un sentiment ou un état d'esprit.",
+    "translation_cn": "充满……的，带着……色彩的",
+    "exemple": "Le discours présidentiel était empreint d'une vive solennité.",
+    "note": "Participe adjectival invariable en genre avec « d'esprit », mais s'accorde ici : « une allocution empreinte de fermeté ».",
+    "context": "\"Même en cas de profonds désaccords politiques, le débat doit rester axé sur le fond et empreint de respect\".",
+    "synonymes": [
+     "imprégné de",
+     "marqué par",
+     "pénétré de"
+    ],
+    "famille": [
+     "l'empreinte (f.)",
+     "imprimer"
+    ],
+    "collocations": [
+     "empreint de gravité",
+     "empreint de dignité",
+     "empreint de retenue"
+    ]
+   },
+   {
+    "id": "5qfphc",
+    "kind": "vocab",
+    "term": "ternir",
+    "surface": "ternir",
+    "usage": "actif",
+    "definition_fr": "Diminuer l'éclat, altérer la réputation ou le prestige de quelque chose.",
+    "translation_cn": "损害，玷污（形象、声誉）",
+    "exemple": "Ces révélations de corruption risquent de ternir la crédibilité internationale du pays.",
+    "note": "Souvent associé à des compléments abstraits tels que « réputation », « prestige », « éclat ».",
+    "context": "\"Nous ne les laisserons pas ternir l'image de notre vaste camp sioniste\", a-t-il lancé vendredi.",
+    "synonymes": [
+     "entacher",
+     "altérer",
+     "flétrir"
+    ],
+    "famille": [
+     "un ternissement (m.)",
+     "terne"
+    ],
+    "collocations": [
+     "ternir l'image",
+     "ternir la réputation",
+     "ternir le bilan"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "id": "1yin5tf",
+    "kind": "expression",
+    "term": "contester la légitimité de",
+    "surface": "conteste la légitimité",
+    "usage": "actif",
+    "definition_fr": "Remettre en cause le bien-fondé légal, moral ou démocratique d'un pouvoir ou d'un acte.",
+    "translation_cn": "质疑……的合法性",
+    "exemple": "L'opposition a immédiatement contesté la légitimité du scrutin présidentiel.",
+    "note": "Collocation institutionnelle essentielle.",
+    "context": "… la mobilisation pour renverser le gouvernement de son rival, dont il conteste la légitimité en raison du soutien de députés arabes israéliens à son investiture …",
+    "collocations": [
+     "contester la légitimité d'une élection",
+     "contester la légitimité d'un mandat"
+    ]
+   },
+   {
+    "id": "txq7p6",
+    "kind": "expression",
+    "term": "multiplier les appels à",
+    "surface": "multiplie les appels à",
+    "usage": "actif",
+    "definition_fr": "Lancer à maintes reprises des injonctions ou des invitations à agir.",
+    "translation_cn": "屡次呼吁，再三呼吁",
+    "exemple": "La communauté internationale multiplie les appels à la désescalade militaire.",
+    "note": "Structure fréquente pour insister sur l'insistance ou la fréquence d'une initiative.",
+    "context": "… 19 ans cumulés au pouvoir depuis 1996, le chef de l'opposition multiplie les appels à la mobilisation pour renverser le gouvernement de son rival, dont …",
+    "collocations": [
+     "multiplier les appels au dialogue",
+     "multiplier les appels au calme"
+    ]
+   },
+   {
+    "id": "91xw5d",
+    "kind": "expression",
+    "term": "renverser un gouvernement",
+    "surface": "renverser le gouvernement",
+    "usage": "actif",
+    "definition_fr": "Faire tomber une équipe dirigeante par des voies institutionnelles ou insurrectionnelles.",
+    "translation_cn": "推翻政府，使政府下台",
+    "exemple": "Le vote d'une motion de censure a suffi pour renverser le gouvernement minoritaire.",
+    "note": "S'emploie aussi bien pour un coup d'État que pour un mécanisme parlementaire contraignant.",
+    "context": "… le chef de l'opposition multiplie les appels à la mobilisation pour renverser le gouvernement de son rival, dont il conteste la légitimité en raison du …",
+    "collocations": [
+     "tenter de renverser le gouvernement",
+     "parvenir à renverser le régime"
+    ]
+   },
+   {
+    "id": "3p60yq",
+    "kind": "expression",
+    "term": "rester axé sur",
+    "surface": "rester axé sur",
+    "usage": "actif",
+    "definition_fr": "Demeurer concentré ou orienté prioritairement autour d'un sujet précis.",
+    "translation_cn": "保持聚焦于，围绕……展开",
+    "exemple": "Les négociations doivent rester axées sur les garanties de sécurité mutuelle.",
+    "note": "Attention à l'accord du participe adjectival avec le sujet.",
+    "context": "\"Même en cas de profonds désaccords politiques, le débat doit rester axé sur le fond et empreint de respect\".",
+    "collocations": [
+     "rester axé sur les priorités",
+     "rester axé sur la relance économique"
+    ]
+   },
+   {
+    "id": "1e9tuc",
+    "kind": "expression",
+    "term": "à l'appel de",
+    "surface": "à l'appel de",
+    "usage": "actif",
+    "definition_fr": "En répondant à la convocation ou à l'injonction d'une autorité, d'un parti ou d'un syndicat.",
+    "translation_cn": "应……的呼吁/号召",
+    "exemple": "Les salariés se sont rassemblés à l'appel de l'intersyndicale.",
+    "note": "Locution prépositive très productive dans le journalisme politique et social.",
+    "context": "Plusieurs rassemblements organisés ces derniers jours à l'appel de l'opposition ont été émaillés de violences à Tel-Aviv et à Jérusalem, visant notamment la minorité arabe …",
+    "collocations": [
+     "manifester à l'appel des syndicats",
+     "se réunir à l'appel du président"
+    ]
+   },
+   {
+    "id": "k6e6w3",
+    "kind": "expression",
+    "term": "apaiser les tensions",
+    "surface": "apaiser les tensions",
+    "usage": "actif",
+    "definition_fr": "Faire diminuer l'animosité, l'agitation ou les risques d'affrontement.",
+    "translation_cn": "缓和紧张局势",
+    "exemple": "L'émissaire tente d'apaiser les tensions frontalières par la voie diplomatique.",
+    "note": "Collocation standard du vocabulaire des relations de crise.",
+    "context": "\"J'appelle tout le monde à apaiser les tensions\", a déclaré vendredi Gadi Eisenkot lors d'un déplacement dans le sud d'Israël, après avoir promis de réprimer …",
+    "collocations": [
+     "s'efforcer d'apaiser les tensions",
+     "mesures pour apaiser les tensions"
+    ]
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "1j7i4ae",
+    "kind": "connecteur",
+    "term": "sans toutefois",
+    "surface": "sans toutefois",
+    "usage": "actif",
+    "definition_fr": "Sans pour autant, en marquant une nuance restrictive ou une réserve modérée.",
+    "translation_cn": "然而并未，却未曾",
+    "exemple": "Le ministre a reconnu des retards, sans toutefois modifier le calendrier électoral.",
+    "note": "Suivi de l'infinitif. Confère un ton très soigné à l'argumentation.",
+    "context": "Benjamin Netanyahu a condamné ces violences, sans toutefois mentionner que les Arabes israéliens en avaient été les principales cibles, tout en critiquant la couverture médiatique.",
+    "fonction": "restriction"
+   },
+   {
+    "id": "pabx14",
+    "kind": "connecteur",
+    "term": "tout en",
+    "surface": "tout en",
+    "usage": "actif",
+    "definition_fr": "Marque la concomitance temporelle ou une légère nuance de concession/opposition.",
+    "translation_cn": "同时，一边……一边……",
+    "exemple": "Le diplomate a soutenu le projet de traité, tout en formulant d'expresses réserves.",
+    "note": "Suivi d'un participe présent (gérondif).",
+    "context": "Benjamin Netanyahu a condamné ces violences, sans toutefois mentionner que les Arabes israéliens en avaient été les principales cibles, tout en critiquant la couverture médiatique.",
+    "fonction": "addition"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "Evincé après 19 ans cumulés au pouvoir depuis 1996, le chef de l'opposition multiplie les appels",
+    "structure": "Participe passé détaché en tête de phrase (apposition participiale)",
+    "explication": "Le participe passé « Évincé » est mis en apposition au sujet principal (« le chef de l'opposition »). Cette construction condense l'arrière-plan contextuel ou causal sans alourdir la syntaxe avec une subordonnée.",
+    "modele": "Affaibli par plusieurs revers électoraux consécutifs, le chef du parti tente désormais de consolider sa majorité parlementaire."
+   },
+   {
+    "surface": "Même en cas de profonds désaccords politiques, le débat doit rester axé sur le fond",
+    "structure": "Proposition conditionnelle/concessive abrégée (« Même en cas de + nom »)",
+    "explication": "La préposition complexe introduit une hypothèse forte ou une circonstance extrême tout en maintenant l'impératif ou l'obligation (« doit rester ») de la proposition principale.",
+    "modele": "Même en cas de dégradation économique brutale, le gouvernement s'engage à préserver les investissements stratégiques."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "une société israélienne profondément fracturée",
+    "figure": "Métaphore",
+    "effet": "Assimile le tissu social à un corps solide brisé ou fêlé, soulignant l'intensité quasi irréparable des divisions internes."
+   },
+   {
+    "surface": "ternir l'image de notre vaste camp",
+    "figure": "Métaphore",
+    "effet": "Emprunte au registre visuel (la perte d'éclat, la souillure) pour dramatiser l'impact politique des actes dénoncés et fédérer son électorat."
+   }
+  ],
+  "dropped": 1
+ }
+}
