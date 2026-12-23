@@ -1,0 +1,478 @@
+{
+ "id": "2026-12-23-1g33b",
+ "date": "2026-12-23",
+ "title": "Mobilisation populaire, désinformation et désespoir: sous la menace d'une attaque américaine, Cuba s'organise",
+ "source": {
+  "name": "RFI",
+  "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-mobilisation-populaire-d%C3%A9sinformation-et-d%C3%A9sespoir-sous-la-menace-d-une-attaque-am%C3%A9ricaine-cuba-s-organise",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 866,
+ "model": "gemini-3.6-flash",
+ "analysis": {
+  "title": "Tensions géopolitiques et menace d'intervention militaire américaine à Cuba",
+  "summary": "Face à la pression économique accrue et aux manœuvres militaires américaines à Guantánamo, le gouvernement cubain tente de dissuader Washington en invoquant une doctrine de défense populaire. Pendant ce temps, la population souffre de pénuries graves sur fond de désinformation et d'isolement diplomatique.",
+  "theme": "Géopolitique & diplomatie",
+  "vocabulaire": [
+   {
+    "id": "wqu4jr",
+    "kind": "vocab",
+    "term": "un arbitrage (m.)",
+    "surface": "marge de manœuvre",
+    "usage": "actif",
+    "definition_fr": "Liberté d'action d'une entité selon ses contraintes.",
+    "translation_cn": "回旋余地",
+    "exemple": "",
+    "note": "",
+    "context": "Quant aux pays voisins, comme le Mexique, ils sont soumis à de fortes pressions américaines, ce qui limite leur marge de manœuvre.",
+    "synonymes": [
+     "latitude (f.)",
+     "liberté d'action (f.)",
+     "champ d'action (m.)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "ehl02s",
+    "kind": "vocab",
+    "term": "un blocus (m.)",
+    "surface": "blocus",
+    "usage": "actif",
+    "definition_fr": "Isolement forcé d'un pays pour interdire les échanges.",
+    "translation_cn": "封锁",
+    "exemple": "Le blocus maritime a interrompu les livraisons d'hydrocarbures.",
+    "note": "",
+    "context": "Après des mois de pression économique et un quasi-blocus pétrolier, la question est désormais de savoir jusqu’où Washington est prêt à aller pour forcer le …",
+    "synonymes": [],
+    "famille": [
+     "bloquer",
+     "blocage (m.)"
+    ],
+    "collocations": [
+     "imposer un blocus",
+     "lever le blocus",
+     "blocus économique"
+    ]
+   },
+   {
+    "id": "z0rry4",
+    "kind": "vocab",
+    "term": "dissuader (v.)",
+    "surface": "dissuader",
+    "usage": "actif",
+    "definition_fr": "Empêcher une action par la crainte des conséquences.",
+    "translation_cn": "威慑，劝阻",
+    "exemple": "La diplomatie cherche à dissuader toute escalade armée.",
+    "note": "",
+    "context": "… que s'ils font ça, ils sont irresponsables parce qu'ils entraîneraient un bain de sang, et donc de les dissuader à intervenir », poursuit Margault François.",
+    "synonymes": [
+     "détourner",
+     "déconseiller"
+    ],
+    "famille": [
+     "dissuasion (f.)",
+     "dissuasif"
+    ],
+    "collocations": [
+     "dissuader un ennemi",
+     "dissuader d'agir"
+    ]
+   },
+   {
+    "id": "jkn97l",
+    "kind": "vocab",
+    "term": "asphyxier (v.)",
+    "surface": "asphyxier",
+    "usage": "actif",
+    "definition_fr": "Paralyser l'économie d'un pays par des restrictions strictes.",
+    "translation_cn": "扼杀，使窒息",
+    "exemple": "Ces sanctions bancaires visent à asphyxier le régime financier.",
+    "note": "",
+    "context": "Une menace américaine qui se précise, alors que Washington tente d’asphyxier l’économie cubaine depuis un an.",
+    "synonymes": [],
+    "famille": [
+     "asphyxie (f.)",
+     "asphyxiant"
+    ],
+    "collocations": [
+     "asphyxier l'économie",
+     "asphyxier le marché"
+    ]
+   },
+   {
+    "id": "zmfaud",
+    "kind": "vocab",
+    "term": "un embargo (m.)",
+    "surface": "embargo",
+    "usage": "actif",
+    "definition_fr": "Mesure d'interdiction des échanges commerciaux avec un État.",
+    "translation_cn": "禁运",
+    "exemple": "L'embargo sur les armes est strictement contrôlé par l'ONU.",
+    "note": "",
+    "context": "Depuis que les États-Unis ont redurci l'embargo économique sur Cuba en janvier 2026, un habitant sur 10 est en situation d'urgence alimentaire, et les trois …",
+    "synonymes": [],
+    "famille": [
+     "embargoter"
+    ],
+    "collocations": [
+     "décréter un embargo",
+     "durcir l'embargo",
+     "embargo commercial"
+    ]
+   },
+   {
+    "id": "1t5f3fa",
+    "kind": "vocab",
+    "term": "une dissuasion (f.)",
+    "surface": "dissuasion",
+    "usage": "actif",
+    "definition_fr": "Stratégie visant à décourager l'adversaire par la menace.",
+    "translation_cn": "威慑，吓阻",
+    "exemple": "La dissuasion reste la pierre angulaire de leur doctrine militaire.",
+    "note": "",
+    "context": "» Voilà pourquoi la dissuasion reste pour l'instant une arme efficace.",
+    "synonymes": [],
+    "famille": [
+     "dissuader",
+     "dissuasif"
+    ],
+    "collocations": [
+     "dissuasion nucléaire",
+     "arme de dissuasion"
+    ]
+   },
+   {
+    "id": "9uwzsj",
+    "kind": "vocab",
+    "term": "une spéculation (f.)",
+    "surface": "spéculation",
+    "usage": "actif",
+    "definition_fr": "Hypothèse fondée sur des conjectures sans preuve solide.",
+    "translation_cn": "推测，猜测",
+    "exemple": "La date exacte des négociations fait l'objet de spéculations.",
+    "note": "",
+    "context": "Tout n'est que spéculation.",
+    "synonymes": [
+     "conjecture (f.)",
+     "hypothèse (f.)"
+    ],
+    "famille": [
+     "spéculer",
+     "spéculatif"
+    ],
+    "collocations": [
+     "donner lieu à des spéculations",
+     "objet de spéculation"
+    ]
+   },
+   {
+    "id": "kxnfca",
+    "kind": "vocab",
+    "term": "la souveraineté (f.)",
+    "surface": "souveraineté",
+    "usage": "actif",
+    "definition_fr": "Autorité suprême d'un État sur son territoire.",
+    "translation_cn": "主权",
+    "exemple": "Toute incursion constitue une violation explicite de la souveraineté.",
+    "note": "",
+    "context": "Et on l'imagine, des personnes qui seraient volontaires pour se battre si la souveraineté cubaine viendrait à être violée.",
+    "synonymes": [],
+    "famille": [
+     "souverain"
+    ],
+    "collocations": [
+     "respecter la souveraineté",
+     "violer la souveraineté"
+    ]
+   },
+   {
+    "id": "1k6pjb5",
+    "kind": "vocab",
+    "term": "l'anonymat (m.)",
+    "surface": "anonymat",
+    "usage": "actif",
+    "definition_fr": "État d'une personne qui ne révèle pas son identité.",
+    "translation_cn": "匿名",
+    "exemple": "Le diplomate a accepté de parler sous couvert d'anonymat.",
+    "note": "",
+    "context": "Une habitante de l'île, qui a souhaité garder l'anonymat, a témoigné au micro de notre journaliste Melissa Barra : « En ce moment mon fils …",
+    "synonymes": [],
+    "famille": [
+     "anonyme"
+    ],
+    "collocations": [
+     "garder l'anonymat",
+     "sous couvert d'anonymat"
+    ]
+   },
+   {
+    "id": "yu7els",
+    "kind": "vocab",
+    "term": "tronquer (v.)",
+    "surface": "tronquées",
+    "usage": "passif",
+    "definition_fr": "Amputer une partie d'un texte ou d'un discours pour en altérer le sens.",
+    "translation_cn": "截断，曲解（信息）",
+    "exemple": "Le porte-parole dénonce une vidéo tronquée diffusée sur internet.",
+    "note": "",
+    "context": "Un désinformation au tryptique bien rôdé, entre images sorties de leurs contextes, d'autres générées avec l'intelligence artificielle, en plus de déclarations officielles tronquées.",
+    "synonymes": [],
+    "famille": [
+     "troncation (f.)"
+    ],
+    "collocations": [
+     "déclaration tronquée",
+     "citation tronquée"
+    ]
+   },
+   {
+    "id": "1skxgu8",
+    "kind": "vocab",
+    "term": "un raid (m.)",
+    "surface": "raid",
+    "usage": "passif",
+    "definition_fr": "Attaque militaire rapide et soudaine en territoire ennemi.",
+    "translation_cn": "突袭",
+    "exemple": "Les forces spéciales ont mené un raid ciblé durant la nuit.",
+    "note": "",
+    "context": "De quoi faire craindre à la Havane un raid comparable à l'opération du 3 janvier 2026, qui avait débouché sur l'enlèvement de Nicolás Maduro, au …",
+    "synonymes": [],
+    "famille": [
+     "raider"
+    ],
+    "collocations": [
+     "effectuer un raid",
+     "raid aérien"
+    ]
+   },
+   {
+    "id": "aj3578",
+    "kind": "vocab",
+    "term": "fataliste (adj.)",
+    "surface": "fataliste",
+    "usage": "passif",
+    "definition_fr": "Qui se résigne aux événements sans chercher à les combattre.",
+    "translation_cn": "宿命论的，听天由命的",
+    "exemple": "Face à la crise financière, la direction adopte un ton fataliste.",
+    "note": "",
+    "context": "Las, la mère de famille est devenue fataliste.",
+    "synonymes": [],
+    "famille": [
+     "fatalisme (m.)",
+     "fatalité (f.)"
+    ],
+    "collocations": [
+     "attitude fataliste",
+     "devenir fataliste"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "id": "p6k8mt",
+    "kind": "expression",
+    "term": "forcer le changement de régime",
+    "surface": "forcer le changement de régime",
+    "usage": "actif",
+    "definition_fr": "Mettre en œuvre des mesures pour renverser le gouvernement en place.",
+    "translation_cn": "推翻现有政权",
+    "exemple": "Les sanctions visent principalement à forcer le changement de régime.",
+    "note": "",
+    "context": "… et un quasi-blocus pétrolier, la question est désormais de savoir jusqu’où Washington est prêt à aller pour forcer le changement de régime à La Havane.",
+    "collocations": [
+     "stratégie pour forcer le changement de régime"
+    ]
+   },
+   {
+    "id": "1sn8xpe",
+    "kind": "expression",
+    "term": "hausser le ton",
+    "surface": "hausse le ton",
+    "usage": "actif",
+    "definition_fr": "Adopter une posture plus ferme ou menaçante dans une négociation.",
+    "translation_cn": "态度转强，提高声调",
+    "exemple": "Le ministre hausse le ton contre les violations des accords.",
+    "note": "",
+    "context": "Face à ces menaces, le président cubain Miguel Díaz-Canel hausse le ton : « Aucun motif militaire et sécuritaire » ne justifie une attaque américaine.",
+    "collocations": [
+     "hausser le ton face aux alliés"
+    ]
+   },
+   {
+    "id": "1l0ey9z",
+    "kind": "expression",
+    "term": "prendre les armes",
+    "surface": "prendre les armes",
+    "usage": "actif",
+    "definition_fr": "S'engager dans un combat militaire ou une insurrection.",
+    "translation_cn": "拿起武器，参战",
+    "exemple": "La population a été exhortée à prendre les armes pour défendre le territoire.",
+    "note": "",
+    "context": "On a toujours un appareil militaire très lié au parti, qui est prêt à prendre les armes, un service militaire chez les jeunes.",
+    "collocations": [
+     "appeler à prendre les armes"
+    ]
+   },
+   {
+    "id": "1upe4p",
+    "kind": "expression",
+    "term": "mettre en scène",
+    "surface": "met en scène",
+    "usage": "actif",
+    "definition_fr": "Organiser la présentation publique d'un événement pour faire passer un message.",
+    "translation_cn": "展示，造势",
+    "exemple": "Le ministère met en scène les exercices conjoints devant la presse.",
+    "note": "",
+    "context": "Ce récit de soulèvement populaire, l'armée cubaine le met en scène sur X, où elle publie des images des entraînements suivis par les civils.",
+    "collocations": [
+     "mettre en scène sa puissance"
+    ]
+   },
+   {
+    "id": "2ho3fx",
+    "kind": "expression",
+    "term": "un bain de sang",
+    "surface": "bain de sang",
+    "usage": "actif",
+    "definition_fr": "Massacre ou massacre de nombreuses personnes lors d'un conflit.",
+    "translation_cn": "血腥屠杀，惨剧",
+    "exemple": "Les médiateurs tentent d'éviter un bain de sang dans la région.",
+    "note": "",
+    "context": "… que s'ils font ça, ils sont irresponsables parce qu'ils entraîneraient un bain de sang, et donc de les dissuader à intervenir », poursuit Margault François.",
+    "collocations": [
+     "éviter un bain de sang",
+     "mener à un bain de sang"
+    ]
+   },
+   {
+    "id": "t7rvov",
+    "kind": "expression",
+    "term": "mettre à rude épreuve",
+    "surface": "mis la population à rude épreuve",
+    "usage": "actif",
+    "definition_fr": "Soumettre une structure ou un groupe à des difficultés extrêmes.",
+    "translation_cn": "使承受严峻考验",
+    "exemple": "L'inflation continue de mettre à rude épreuve le pouvoir d'achat.",
+    "note": "",
+    "context": "Une stratégie, qui pour l'instant, n'a pas provoqué la chute du régime cubain, seulement mis la population à rude épreuve.",
+    "collocations": [
+     "mettre les ressources à rude épreuve"
+    ]
+   },
+   {
+    "id": "1cfjpnu",
+    "kind": "expression",
+    "term": "tuer à petit feu",
+    "surface": "tue à petit feu",
+    "usage": "actif",
+    "definition_fr": "Détruire ou épuiser progressivement et lentement.",
+    "translation_cn": "折磨，慢慢消耗",
+    "exemple": "La pénurie d'investissements tue à petit feu les entreprises locales.",
+    "note": "",
+    "context": "Ça nous tue à petit feu.",
+    "collocations": [
+     "asphyxier et tuer à petit feu"
+    ]
+   },
+   {
+    "id": "vqaw8p",
+    "kind": "expression",
+    "term": "une marge de manœuvre",
+    "surface": "marge de manœuvre",
+    "usage": "actif",
+    "definition_fr": "Possibilité d'agir ou de négocier librement dans un cadre donné.",
+    "translation_cn": "回旋余地",
+    "exemple": "Le gouvernement conserve une marge de manœuvre budgétaire restreinte.",
+    "note": "",
+    "context": "Quant aux pays voisins, comme le Mexique, ils sont soumis à de fortes pressions américaines, ce qui limite leur marge de manœuvre.",
+    "collocations": [
+     "restreindre la marge de manœuvre",
+     "disposer d'une marge de manœuvre"
+    ]
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "yj8u7j",
+    "kind": "connecteur",
+    "term": "alors que",
+    "surface": "alors que",
+    "usage": "actif",
+    "definition_fr": "Marque l'opposition ou la simultanéité temporelle entre deux faits.",
+    "translation_cn": "然而，与……的同时",
+    "exemple": "",
+    "note": "Suivi du mode indicatif.",
+    "context": "… la base et les États-Unis qui ont presque triplé en quelques semaines, alors que des exercices d’entraînement s'organisent, selon des responsables de la défense américaine.",
+    "fonction": "opposition"
+   },
+   {
+    "id": "8c2lnq",
+    "kind": "connecteur",
+    "term": "plutôt que",
+    "surface": "Plutôt que",
+    "usage": "actif",
+    "definition_fr": "Marque une préférence exclusive ou une alternative rejetée.",
+    "translation_cn": "宁愿……也不……",
+    "exemple": "",
+    "note": "Suivi généralement d'un verbe à l'infinitif.",
+    "context": "« Plutôt que mourir de faim, je préfère qu'on me tire dessus »",
+    "fonction": "opposition"
+   },
+   {
+    "id": "1r4woyi",
+    "kind": "connecteur",
+    "term": "quant aux",
+    "surface": "Quant aux",
+    "usage": "actif",
+    "definition_fr": "Sert à introduire un nouveau sujet de discussion ou une nuance.",
+    "translation_cn": "至于",
+    "exemple": "",
+    "note": "S'accorde en genre et en nombre avec le nom qui suit.",
+    "context": "Quant aux pays voisins, comme le Mexique, ils sont soumis à de fortes pressions américaines, ce qui limite leur marge de manœuvre.",
+    "fonction": "reformulation"
+   },
+   {
+    "id": "ts2532",
+    "kind": "connecteur",
+    "term": "voilà pourquoi",
+    "surface": "Voilà pourquoi",
+    "usage": "actif",
+    "definition_fr": "Introduit la conclusion tirée des faits énoncés au préalable.",
+    "translation_cn": "这就是为什么",
+    "exemple": "",
+    "note": "Très fréquent à l'oral comme à l'écrit soutenu.",
+    "context": "» Voilà pourquoi la dissuasion reste pour l'instant une arme efficace.",
+    "fonction": "conséquence"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "De quoi faire craindre à la Havane un raid comparable à l'opération du 3 janvier 2026",
+    "structure": "De quoi + infinitif",
+    "explication": "Introduit une proposition infinitive exprimant une conséquence logique ou une réaction face aux éléments mentionnés auparavant.",
+    "modele": "De quoi inciter les investisseurs à la plus grande prudence face à l'instabilité des marchés."
+   },
+   {
+    "surface": "des personnes qui seraient volontaires pour se battre si la souveraineté cubaine viendrait à être violée.",
+    "structure": "Venir à + infinitif dans une hypothèse",
+    "explication": "Utilisé pour formuler une éventualité incertaine ou hypothétique, souvent renforcé par la conjonction 'si'.",
+    "modele": "Si le traité venait à être dénoncé, les entreprises subiraient de lourdes pertes douanières."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "Ce serait, dit-il, « un crime contre l’humanité ». Et il promet « l’enfer sur terre » à tout agresseur.",
+    "figure": "Hyperbole",
+    "effet": "Dramatise à l'extrême la menace pour mobiliser l'opinion internationale et susciter une réaction émotionnelle forte."
+   },
+   {
+    "surface": "Plutôt que mourir malade, mourir de faim ou de dépression, je préfère qu'on me tire dessus",
+    "figure": "Accumulation",
+    "effet": "Enchaîne les souffrances quotidiennes pour souligner le désespoir absolu de la population."
+   }
+  ],
+  "dropped": 1
+ }
+}
