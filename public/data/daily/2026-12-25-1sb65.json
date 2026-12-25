@@ -1,0 +1,278 @@
+{
+ "id": "2026-12-25-1sb65",
+ "date": "2026-12-25",
+ "title": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
+ "source": {
+  "name": "France 24",
+  "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 258,
+ "model": "gemini-3.6-flash",
+ "analysis": {
+  "title": "Tensions frontalières au Soudan et affaires de corruption au Sénégal",
+  "summary": "Le Premier ministre sénégalais saisit les autorités anti-corruption après des révélations de tentatives de pots-de-vin. De son côté, l'armée soudanaise accuse l'Éthiopie de servir de base arrière à des attaques de drones.",
+  "theme": "Géopolitique & diplomatie",
+  "vocabulaire": [
+   {
+    "id": "mpdmrq",
+    "kind": "vocab",
+    "term": "une médiation (f.)",
+    "surface": "médiation",
+    "usage": "actif",
+    "definition_fr": "Intervention diplomatique impartiale pour régler un conflit.",
+    "translation_cn": "调解 / 居中斡旋",
+    "exemple": "Le ministre des Affaires étrangères a offert sa médiation pour apaiser les tensions locales.",
+    "note": "Très fréquent dans le contexte géopolitique et social.",
+    "context": "… FSR de s'éloigner de la frontière éthiopienne, réaffirmé la neutralité d'Addis-Abeba et relancé son offre de médiation au Soudan sans évoquer les récentes frappes transfrontalières.",
+    "synonymes": [
+     "une conciliation",
+     "un arbitrage"
+    ],
+    "famille": [
+     "un médiateur",
+     "médier"
+    ],
+    "collocations": [
+     "proposer une médiation",
+     "offrir sa médiation",
+     "une médiation diplomatique"
+    ]
+   },
+   {
+    "id": "zdqpb5",
+    "kind": "vocab",
+    "term": "saisir (v. t.)",
+    "surface": "saisi",
+    "usage": "actif",
+    "definition_fr": "Porter une affaire devant une autorité ou une justice.",
+    "translation_cn": "提请处理 / 移交（机构）",
+    "exemple": "Le député a saisi la Cour des comptes concernant cette anomalie budgétaire.",
+    "note": "Dans ce contexte, la saisine est formelle et juridique.",
+    "context": "Ousmane Sonko annonce ce jeudi avoir saisi l'Ofnac en lui donnant les informations sur l'identité de son présumé corrupteur.",
+    "synonymes": [
+     "consulter",
+     "alerter"
+    ],
+    "famille": [
+     "une saisine"
+    ],
+    "collocations": [
+     "saisir le tribunal",
+     "saisir une commission",
+     "saisir les autorités"
+    ]
+   },
+   {
+    "id": "cg2gp9",
+    "kind": "vocab",
+    "term": "sommer (v. t.)",
+    "surface": "sommé",
+    "usage": "actif",
+    "definition_fr": "Ordonner fermement à quelqu'un de faire quelque chose.",
+    "translation_cn": "严令 / 勒令",
+    "exemple": "Le Conseil de sécurité a sommé les belligérants de cesser les hostilités.",
+    "note": "Nécessite la préposition « de » devant l'infinitif : sommer quelqu'un de + inf.",
+    "context": "… dans une publication sur X, le PM éthiopien Abiy Ahmed a sommé les FSR de s'éloigner de la frontière éthiopienne, réaffirmé la neutralité d'Addis-Abeba et …",
+    "synonymes": [
+     "exiger",
+     "enjoindre"
+    ],
+    "famille": [
+     "une sommation"
+    ],
+    "collocations": [
+     "sommer de s'expliquer",
+     "sommer de quitter"
+    ]
+   },
+   {
+    "id": "1utu9p6",
+    "kind": "vocab",
+    "term": "présumé (adj.)",
+    "surface": "présumé",
+    "usage": "actif",
+    "definition_fr": "Supposé par la loi ou l'opinion avant preuve formelle.",
+    "translation_cn": "涉嫌的 / 推定的",
+    "exemple": "Le présumé responsable de la fraude a été placé en garde à vue.",
+    "note": "Indispensable dans la presse pour éviter la diffamation.",
+    "context": "Ousmane Sonko annonce ce jeudi avoir saisi l'Ofnac en lui donnant les informations sur l'identité de son présumé corrupteur.",
+    "synonymes": [
+     "supposé",
+     "suspecté"
+    ],
+    "famille": [
+     "une présomption",
+     "présumer"
+    ],
+    "collocations": [
+     "un présumé auteur",
+     "la présomption d'innocence"
+    ]
+   },
+   {
+    "id": "zw6tnh",
+    "kind": "vocab",
+    "term": "transfrontalier (adj.)",
+    "surface": "transfrontalières",
+    "usage": "actif",
+    "definition_fr": "Qui s'effectue à travers une frontière internationale.",
+    "translation_cn": "跨界的 / 跨境的",
+    "exemple": "La criminalité transfrontalière exige une coopération policière accrue.",
+    "note": "Adjectif régulier, très employé dans les dossiers régionaux et européens.",
+    "context": "… FSR de s'éloigner de la frontière éthiopienne, réaffirmé la neutralité d'Addis-Abeba et relancé son offre de médiation au Soudan sans évoquer les récentes frappes transfrontalières.",
+    "synonymes": [
+     "international"
+    ],
+    "famille": [
+     "une frontière"
+    ],
+    "collocations": [
+     "le commerce transfrontalier",
+     "une frappe transfrontalière",
+     "la coopération transfrontalière"
+    ]
+   },
+   {
+    "id": "xtz1cv",
+    "kind": "vocab",
+    "term": "serein (adj.)",
+    "surface": "sereines",
+    "usage": "actif",
+    "definition_fr": "Paisible, calme et exempt de menaces.",
+    "translation_cn": "安宁的 / 平静的",
+    "exemple": "Le gouvernement s'efforce de maintenir un débat public serein.",
+    "note": "S'emploie tant pour décrire un état d'esprit qu'un environnement sécurisé.",
+    "context": "La task force Mahomby mobilise 60 éléments armés pour faire régner l’ordre dans la capitale et assurer aux habitants des fêtes de fin d’année sereines.",
+    "synonymes": [
+     "paisible",
+     "tranquille"
+    ],
+    "famille": [
+     "la sérénité"
+    ],
+    "collocations": [
+     "un climat serein",
+     "des élections sereines"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "id": "1i4z6e2",
+    "kind": "expression",
+    "term": "être dans le viseur de (expr.)",
+    "surface": "dans le viseur de",
+    "usage": "actif",
+    "definition_fr": "Être surveillé attentivement ou ciblé par une institution ou un rival.",
+    "translation_cn": "成为……的目标 / 被……盯上",
+    "exemple": "Cette multinationale est désormais dans le viseur du régulateur européen.",
+    "note": "Issu du langage militaire ou sportif, très courant dans le journalisme politique.",
+    "context": "Au Sénégal, les déclarations d'Ousmane Sonko sont dans le viseur de l'Office nationale de lutte contre la corruption.",
+    "collocations": [
+     "être dans le viseur de la justice",
+     "entrer dans le viseur"
+    ]
+   },
+   {
+    "id": "zg2w0f",
+    "kind": "expression",
+    "term": "vol à main armée (n. m.)",
+    "surface": "vols à main armée",
+    "usage": "actif",
+    "definition_fr": "Vol commis sous la menace ou avec l'usage d'une arme.",
+    "translation_cn": "持枪（械）劫案 / 武装抢劫",
+    "exemple": "La hausse des vols à main armée inquiète les commerçants du centre-ville.",
+    "note": "Nom masculin pluri-mots incontournable dans la rubrique faits divers et sécurité.",
+    "context": "Car le besoin d’argent rapide pour fêter Noël favorise les attaques et vols à main armée.",
+    "collocations": [
+     "commettre un vol à main armée",
+     "être victime d'un vol à main armée"
+    ]
+   },
+   {
+    "id": "et7aif",
+    "kind": "expression",
+    "term": "servir de point de départ (expr.)",
+    "surface": "servi de point de départ",
+    "usage": "actif",
+    "definition_fr": "Être le lieu d'origine ou la base d'une action.",
+    "translation_cn": "作为出发点 / 充当发源地",
+    "exemple": "Cette proposition de loi a servi de point de départ aux négociations syndicales.",
+    "note": "S'utilise aussi bien au sens figuré qu'au sens géographique.",
+    "context": "… des Forces armées soudanaises a accusé, jeudi 24 décembre, l’Ethiopie d’avoir servi de point de départ à deux attaques de drones contre des zones frontalières …",
+    "collocations": [
+     "servir de point de départ à une attaque",
+     "servir de point de départ aux négociations"
+    ]
+   },
+   {
+    "id": "kaswhr",
+    "kind": "expression",
+    "term": "faire régner l'ordre (expr.)",
+    "surface": "faire régner l’ordre",
+    "usage": "actif",
+    "definition_fr": "Rétablir ou maintenir l'autorité et la sécurité publique.",
+    "translation_cn": "维持秩序 / 严明治安",
+    "exemple": "Les forces armées sont intervenues pour faire régner l'ordre dans la région.",
+    "note": "Formule très courante du discours sur la sécurité intérieure.",
+    "context": "La task force Mahomby mobilise 60 éléments armés pour faire régner l’ordre dans la capitale et assurer aux habitants des fêtes de fin d’année sereines.",
+    "collocations": [
+     "faire régner l'ordre public",
+     "faire régner la discipline"
+    ]
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "1xfss3x",
+    "kind": "connecteur",
+    "term": "dans le but de (prep.)",
+    "surface": "dans le but de",
+    "usage": "actif",
+    "definition_fr": "Afin de, avec l'intention précise d'accomplir une action.",
+    "translation_cn": "为了…… / 意在……",
+    "exemple": "",
+    "note": "Toujours suivi d'un verbe à l'infinitif. Registre soutenu mais très naturel à l'oral public.",
+    "context": "… l'Assemblée nationale a révélé avoir subi une tentative de corruption lorsqu'il était Premier ministre dans le but de faire passer certaines lois à l'Assemblée nationale.",
+    "fonction": "but"
+   },
+   {
+    "id": "oltxx5",
+    "kind": "connecteur",
+    "term": "selon (prep.)",
+    "surface": "selon",
+    "usage": "actif",
+    "definition_fr": "D'après les dires de, conformément aux faits rapportés par une source.",
+    "translation_cn": "根据…… / 据……显示",
+    "exemple": "",
+    "note": "Standard du style journalistique pour prendre de la distance vis-à-vis d'une information.",
+    "context": "… frappes, survenues les 22 et 23 décembre dans l’Etat de Gedaref, ont visé des positions militaires et des sites civils, selon un communiqué de l’armée.",
+    "fonction": "attribution de source"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "a révélé avoir subi une tentative de corruption lorsqu'il était Premier ministre",
+    "structure": "Verbe de déclaration + infinitif passé (accord du sujet identiques)",
+    "explication": "Le sujet du verbe principal (a révélé) est le même que celui de l'action passée (avoir subi). L'infinitif passé exprime l'antériorité sans répéter le pronom sujet.",
+    "modele": "Le ministre a reconnu avoir commis une erreur lors du précédent quinquennat."
+   },
+   {
+    "surface": "accusé, jeudi 24 décembre, l’Ethiopie d’avoir servi de point de départ à deux attaques",
+    "structure": "Accuser + COD + de + infinitif passé",
+    "explication": "La construction du verbe accuser exige la préposition « de », suivie d'un infinitif passé pour marquer l'action reprochée accomplie dans le passé.",
+    "modele": "L'opposition accuse le gouvernement d'avoir dissimulé les chiffres réels du chômage."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "criminalité urbaine explose",
+    "figure": "Metaphore",
+    "effet": "Surnaturel et dramatisant, l'usage du verbe « exploser » crée un sentiment d'urgence et de gravité immédiate autour de la hausse du banditisme."
+   }
+  ],
+  "dropped": 0
+ }
+}
