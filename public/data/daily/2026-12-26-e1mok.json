@@ -1,0 +1,260 @@
+{
+ "id": "2026-12-26-e1mok",
+ "date": "2026-12-26",
+ "title": "NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks",
+ "source": {
+  "name": "France 24",
+  "url": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 277,
+ "model": "gemini-3.6-flash",
+ "analysis": {
+  "title": "Victoire des Spurs face aux Knicks emmenés par Wembanyama",
+  "summary": "Victor Wembanyama a signé une prestation remarquable pour offrir la victoire aux San Antonio Spurs face aux champions en titre, les New York Knicks. Malgré un retour des Knicks en fin de match, les Spurs confirment leur statut de leader de la NBA.",
+  "theme": "Entreprise & marchés",
+  "vocabulaire": [
+   {
+    "id": "czg2f8",
+    "kind": "vocab",
+    "term": "un pivot (m.)",
+    "surface": "pivot",
+    "usage": "actif",
+    "definition_fr": "Poste clé d'un joueur central dans une équipe.",
+    "translation_cn": "中锋； (引申) 核心人物",
+    "exemple": "Ce secteur clé constitue le pivot de la stratégie industrielle de l'entreprise.",
+    "note": "Très fréquent au sens figuré en économie pour désigner un élément central.",
+    "context": "Le pivot français Victor Wembanyama, auteur de 41 points dont dix dans la dernière minute, a porté les San Antonio Spurs vers un succès de …",
+    "synonymes": [
+     "pilier",
+     "centre"
+    ],
+    "famille": [
+     "pivoter",
+     "pivotant"
+    ],
+    "collocations": [
+     "un joueur pivot",
+     "occuper le poste de pivot"
+    ]
+   },
+   {
+    "id": "xt7nl8",
+    "kind": "vocab",
+    "term": "dilapider (v.)",
+    "surface": "dilapidé",
+    "usage": "actif",
+    "definition_fr": "Gaspiller rapidement une ressource ou un avantage.",
+    "translation_cn": "挥霍，浪费（优势、 capitaux）",
+    "exemple": "Le gouvernement ne peut se permettre de dilapider les réserves budgétaires.",
+    "note": "S'emploie souvent pour des finances ou des avances stratégiques.",
+    "context": "… de plusieurs rencontres de cette finale, durant lesquelles les jeunes Spurs ont dilapidé leur avance en fin de partie, a pourtant bien failli se répéter.",
+    "synonymes": [
+     "gaspiller",
+     "dissiper"
+    ],
+    "famille": [
+     "la dilapidation",
+     "un dilapidateur"
+    ],
+    "collocations": [
+     "dilapider des ressources",
+     "dilapider un capital"
+    ]
+   },
+   {
+    "id": "14l4gt4",
+    "kind": "vocab",
+    "term": "sceller (v.)",
+    "surface": "scellé",
+    "usage": "actif",
+    "definition_fr": "Fermer définitivement ou confirmer un résultat.",
+    "translation_cn": "敲定，确定，加封",
+    "exemple": "La signature du traité a permis de sceller l'alliance entre les deux nations.",
+    "note": "Très utilisé dans les communiqués diplomatiques et juridiques.",
+    "context": "… action à quatre points (3 points et lancer franc) qui a scellé l'écart (84-80) et provoqué la sortie de Karl-Anthony Towns pour une sixième faute.",
+    "synonymes": [
+     "ratifier",
+     "confirmer",
+     "conclure"
+    ],
+    "famille": [
+     "un sceau",
+     "le scellement"
+    ],
+    "collocations": [
+     "sceller un accord",
+     "sceller le sort"
+    ]
+   },
+   {
+    "id": "loxgs1",
+    "kind": "vocab",
+    "term": "un déchet (m.)",
+    "surface": "déchets",
+    "usage": "actif",
+    "definition_fr": "Imperfections, imprécisions ou pertes dans la réalisation d'une tâche.",
+    "translation_cn": "失误，瑕疵，废料",
+    "exemple": "La direction déplore un trop grand déchet technique dans la gestion de ce projet.",
+    "note": "Au sens figuré, désigne le manque de précision lors d'une exécution.",
+    "context": "… des attentes, avec notamment beaucoup de pertes de balle et quelques déchets offensifs des deux côtés, les Spurs confirment leur statut de meilleure équipe de …",
+    "synonymes": [
+     "imperfection",
+     "scorie"
+    ],
+    "famille": [
+     "gaspillage"
+    ],
+    "collocations": [
+     "déchet technique",
+     "réduire les déchets"
+    ]
+   },
+   {
+    "id": "1emefwj",
+    "kind": "vocab",
+    "term": "une franchise (f.)",
+    "surface": "franchise",
+    "usage": "passif",
+    "definition_fr": "Membre d'un réseau commercial ou d'une ligue sportive professionnelle.",
+    "translation_cn": "特许加盟企业；(体育) 球队/特许经营队",
+    "exemple": "Ce groupe étend sa franchise dans l'ensemble de la région européenne.",
+    "note": "Terme économique très courant pour désigner des réseaux d'entreprises.",
+    "context": "La franchise texane, qui affiche le meilleur bilan de la ligue (27 victoires pour 6 défaites), prend ainsi sa revanche face à l'équipe qui l'avait …",
+    "synonymes": [
+     "concession"
+    ],
+    "famille": [
+     "affranchir",
+     "franchisé"
+    ],
+    "collocations": [
+     "développer une franchise",
+     "accord de franchise"
+    ]
+   },
+   {
+    "id": "c5onqg",
+    "kind": "vocab",
+    "term": "un bilan (m.)",
+    "surface": "bilan",
+    "usage": "actif",
+    "definition_fr": "Résultat global d'une action ou d'une période donnée.",
+    "translation_cn": "资产负债表；总结，战绩",
+    "exemple": "La Banque centrale a présenté un bilan très positif des récentes réformes.",
+    "note": "Au sens comptable, désigne l'état du patrimoine d'une entreprise.",
+    "context": "La franchise texane, qui affiche le meilleur bilan de la ligue (27 victoires pour 6 défaites), prend ainsi sa revanche face à l'équipe qui l'avait …",
+    "synonymes": [
+     "résultat",
+     "récapitulatif"
+    ],
+    "famille": [
+     "bilanciel"
+    ],
+    "collocations": [
+     "établir un bilan",
+     "dresser le bilan"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "id": "1n7qlei",
+    "kind": "expression",
+    "term": "prendre les choses en main",
+    "surface": "pris les choses en main",
+    "usage": "actif",
+    "definition_fr": "Assumer le contrôle d'une situation difficile.",
+    "translation_cn": "亲自出马，掌管局势",
+    "exemple": "Face à la crise financière, le ministre a pris les choses en main.",
+    "note": "Très courant à l'oral comme à l'écrit soutenu.",
+    "context": "C'est à ce moment-là que Wembanyama a pris les choses en main : il a marqué 12 des 14 derniers points de son équipe, dont …",
+    "collocations": [
+     "décider de prendre les choses en main"
+    ]
+   },
+   {
+    "id": "1akl2nc",
+    "kind": "expression",
+    "term": "être en lice pour (qqch)",
+    "surface": "En lice pour",
+    "usage": "actif",
+    "definition_fr": "Être candidat ou parmi les compétiteurs pour un titre ou une position.",
+    "translation_cn": "角逐，参与竞争",
+    "exemple": "Plusieurs entreprises restent en lice pour l'obtention du marché public.",
+    "note": "Origine médiévale (les lices pour les tournois).",
+    "context": "En lice pour remporter pour la première fois le titre de meilleur joueur de la saison, Wemby a encore noirci la feuille de statistiques (41 …",
+    "collocations": [
+     "être en lice pour la présidence"
+    ]
+   },
+   {
+    "id": "19yi3ux",
+    "kind": "expression",
+    "term": "être à la hauteur des attentes",
+    "surface": "à la hauteur des attentes",
+    "usage": "actif",
+    "definition_fr": "Répondre au niveau d'exigence réclamé.",
+    "translation_cn": "达到预期水平",
+    "exemple": "Les résultats trimestriels sont à la hauteur des attentes du marché.",
+    "note": "Tournure clé des analyses financières.",
+    "context": "Si le match n'a pas forcément été à la hauteur des attentes, avec notamment beaucoup de pertes de balle et quelques déchets offensifs des deux …",
+    "collocations": [
+     "se montrer à la hauteur"
+    ]
+   },
+   {
+    "id": "tim861",
+    "kind": "expression",
+    "term": "prendre sa revanche",
+    "surface": "prend ainsi sa revanche",
+    "usage": "actif",
+    "definition_fr": "Obtenir un succès après un échec précédent face à un adversaire.",
+    "translation_cn": "复仇，扳回一城",
+    "exemple": "Le groupe prend sa revanche industrielle en remportant cet appel d'offres.",
+    "note": "S'emploie en diplomatie et économie pour évoquer un retournement favorisant un acteur.",
+    "context": "… le meilleur bilan de la ligue (27 victoires pour 6 défaites), prend ainsi sa revanche face à l'équipe qui l'avait battue en juin en finale …",
+    "collocations": [
+     "prendre sa revanche sur un concurrent"
+    ]
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "j7qtzu",
+    "kind": "connecteur",
+    "term": "pourtant",
+    "surface": "pourtant",
+    "usage": "actif",
+    "definition_fr": "Introduit une contradiction ou une opposition inattendue.",
+    "translation_cn": "然而，可是",
+    "exemple": "",
+    "note": "Marqueur très fréquent d'argumentation éclairée.",
+    "context": "… de plusieurs rencontres de cette finale, durant lesquelles les jeunes Spurs ont dilapidé leur avance en fin de partie, a pourtant bien failli se répéter.",
+    "fonction": "opposition"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "C'est à ce moment-là que Wembanyama a pris les choses en main",
+    "structure": "C'est ... que (mise en relief temporale)",
+    "explication": "Structure d'emphase permettant d'insister précisément sur l'élément temporel.",
+    "modele": "C'est en période de récession que les réformes structurelles deviennent indispensables."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "Wemby scelle l'écart",
+    "figure": "Metaphore",
+    "effet": "Donne un caractère définitif et solennel à une action décisive."
+   },
+   {
+    "surface": "a encore noirci la feuille de statistiques",
+    "figure": "Metonymie / Idiome",
+    "effet": "Visualise l'accumulation de performances individuelles chiffrées sur le papier."
+   }
+  ],
+  "dropped": 2
+ }
+}
