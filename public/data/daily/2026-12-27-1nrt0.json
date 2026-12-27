@@ -1,0 +1,402 @@
+{
+ "id": "2026-12-27-1nrt0",
+ "date": "2026-12-27",
+ "title": "Cameroun: plusieurs morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
+ "source": {
+  "name": "RFI",
+  "url": "https://www.rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 527,
+ "model": "gemini-3.6-flash",
+ "analysis": {
+  "title": "Drame lors d'un concert à Yaoundé : bousculade mortelle",
+  "summary": "Une bousculade tragique survenue pendant un concert au stade militaire de Yaoundé a provoqué la mort d'au moins huit personnes. La sécurité et l'organisation de l'événement sont vivement mises en cause par les témoins et les proches des victimes.",
+  "theme": "Politique intérieure",
+  "vocabulaire": [
+   {
+    "id": "ur8f1u",
+    "kind": "vocab",
+    "term": "une tournure (f.)",
+    "surface": "tournure",
+    "usage": "actif",
+    "definition_fr": "Évolution ou orientation que prend une situation.",
+    "translation_cn": "局势，走向",
+    "exemple": "",
+    "note": "",
+    "context": "Au Cameroun, le concert du rappeur français Tiakola organisé samedi 26 décembre à Yaoundé a pris une tournure tragique.",
+    "synonymes": [
+     "une orientation",
+     "une évolution",
+     "une tournure d'esprit (variante)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "d7ohob",
+    "kind": "vocab",
+    "term": "une bousculade (f.)",
+    "surface": "bousculade",
+    "usage": "actif",
+    "definition_fr": "Mouvement désordonné d'une foule qui se pousse.",
+    "translation_cn": "踩踏，拥挤",
+    "exemple": "",
+    "note": "",
+    "context": "Une bousculade au stade militaire a fait au moins huit morts et plusieurs blessés, selon une source du ministère de la Défense.",
+    "synonymes": [
+     "un mouvement de foule",
+     "un cohue"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "w42c61",
+    "kind": "vocab",
+    "term": "un rescapé (m.)",
+    "surface": "rescapés",
+    "usage": "actif",
+    "definition_fr": "Personne qui a survécu à un accident ou un drame.",
+    "translation_cn": "幸存者",
+    "exemple": "",
+    "note": "",
+    "context": "Antoine, un fan de l'artiste Tiakola, fait partie des rescapés.",
+    "synonymes": [
+     "un survivant"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1axa1m7",
+    "kind": "vocab",
+    "term": "un désarroi (m.)",
+    "surface": "désarroi",
+    "usage": "actif",
+    "definition_fr": "Trouble moral profond, sentiment de détresse.",
+    "translation_cn": "迷茫，沮丧",
+    "exemple": "",
+    "note": "",
+    "context": "… actuellement en tournée africaine pour promouvoir son dernier album « WpointM », n'a pas foulé la scène, au grand désarroi des fans venus très nombreux.",
+    "synonymes": [
+     "une détresse",
+     "une consternation"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "6ar37n",
+    "kind": "vocab",
+    "term": "un drame (m.)",
+    "surface": "drame",
+    "usage": "actif",
+    "definition_fr": "Événement tragique provoquant de la souffrance.",
+    "translation_cn": "悲剧，惨剧",
+    "exemple": "",
+    "note": "",
+    "context": "Ce drame intervient six jours après l'interruption de son concert à Abidjan, le 20 décembre, à la suite de débordements dans la foule.",
+    "synonymes": [
+     "une tragédie",
+     "une catastrophe"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "9pezin",
+    "kind": "vocab",
+    "term": "retentir",
+    "surface": "retentissent",
+    "usage": "actif",
+    "definition_fr": "Produire un son éclatant et résonner.",
+    "translation_cn": "鸣响，响亮地发出声音",
+    "exemple": "",
+    "note": "",
+    "context": "Des sirènes d'ambulance retentissent.",
+    "synonymes": [
+     "résonner",
+     "tinter"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "vj8jzu",
+    "kind": "vocab",
+    "term": "s'activer",
+    "surface": "s'activent",
+    "usage": "actif",
+    "definition_fr": "Travailler avec empressement et énergie.",
+    "translation_cn": "忙碌，忙着做",
+    "exemple": "",
+    "note": "",
+    "context": "Des secouristes s'activent autour des blessés allongés sur le sol.",
+    "synonymes": [
+     "s'empresser",
+     "se dépêcher"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "14vt744",
+    "kind": "vocab",
+    "term": "contenir",
+    "surface": "contenir",
+    "usage": "actif",
+    "definition_fr": "Retenir une foule ou des forces pour les empêcher d'avancer.",
+    "translation_cn": "控制，遏制",
+    "exemple": "",
+    "note": "",
+    "context": "Le dispositif de sécurité n'a pas permis de contenir la foule.",
+    "synonymes": [
+     "retenir",
+     "canaliser",
+     "réprimer"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "fp230a",
+    "kind": "vocab",
+    "term": "promouvoir",
+    "surface": "promouvoir",
+    "usage": "actif",
+    "definition_fr": "Faire de la publicité ou encourager le développement de quelque chose.",
+    "translation_cn": "宣传，推广",
+    "exemple": "",
+    "note": "",
+    "context": "… rappeur âgé de 27 ans et actuellement en tournée africaine pour promouvoir son dernier album « WpointM », n'a pas foulé la scène, au grand …",
+    "synonymes": [
+     "encourager",
+     "valoriser",
+     "faire la promotion de"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1rc20js",
+    "kind": "vocab",
+    "term": "authentifier",
+    "surface": "authentifier",
+    "usage": "passif",
+    "definition_fr": "Reconnaître et certifier l'exactitude d'un document ou d'une preuve.",
+    "translation_cn": "查证，证实",
+    "exemple": "",
+    "note": "",
+    "context": "Dans une vidéo devenue virale sur les réseaux sociaux, que RFI a pu authentifier, on peut voir des corps allongés dans une salle.",
+    "synonymes": [
+     "valider",
+     "certifier",
+     "vérifier"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "8wv27h",
+    "kind": "vocab",
+    "term": "une garnison (f.)",
+    "surface": "garnison",
+    "usage": "passif",
+    "definition_fr": "Troupe militaire stationnée dans une ville ou un bâtiment dédié.",
+    "translation_cn": "驻军，驻防部队",
+    "exemple": "",
+    "note": "",
+    "context": "À la garnison militaire, plusieurs proches de victimes tentent d'accéder à l'hôpital, sans succès.",
+    "synonymes": [
+     "une troupe",
+     "un camp militaire"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1rjcshx",
+    "kind": "vocab",
+    "term": "un débordement (m.)",
+    "surface": "débordements",
+    "usage": "actif",
+    "definition_fr": "Excès, dérapage ou perte de contrôle de la part d'une foule.",
+    "translation_cn": "骚乱，失控行为",
+    "exemple": "",
+    "note": "",
+    "context": "Ce drame intervient six jours après l'interruption de son concert à Abidjan, le 20 décembre, à la suite de débordements dans la foule.",
+    "synonymes": [
+     "un dérapage",
+     "un excès"
+    ],
+    "famille": [],
+    "collocations": []
+   }
+  ],
+  "expressions": [
+   {
+    "id": "uyscln",
+    "kind": "expression",
+    "term": "prendre une tournure (tragique)",
+    "surface": "pris une tournure tragique",
+    "usage": "actif",
+    "definition_fr": "Évoluer d'une manière dramatique ou inattendue.",
+    "translation_cn": "演变成悲剧，走向恶化",
+    "exemple": "Les négociations commerciales ont pris une tournure conflictuelle après les dernières déclarations.",
+    "note": "",
+    "context": "Au Cameroun, le concert du rappeur français Tiakola organisé samedi 26 décembre à Yaoundé a pris une tournure tragique.",
+    "collocations": []
+   },
+   {
+    "id": "1b1hmfa",
+    "kind": "expression",
+    "term": "pointer du doigt",
+    "surface": "pointée du doigt",
+    "usage": "actif",
+    "definition_fr": "Désigner publiquement quelqu'un comme responsable d'une faute.",
+    "translation_cn": "指责，归咎于",
+    "exemple": "Le gouvernement a été pointé du doigt pour son manque de réactivité face à la crise.",
+    "note": "",
+    "context": "La sécurité pointée du doigt",
+    "collocations": []
+   },
+   {
+    "id": "1tktkur",
+    "kind": "expression",
+    "term": "fouler la scène",
+    "surface": "foulé la scène",
+    "usage": "passif",
+    "definition_fr": "Monter sur scène pour accomplir une prestation.",
+    "translation_cn": "登上舞台",
+    "exemple": "Le dirigeant politique a foulé la tribune sous les applaudissements du congrès.",
+    "note": "",
+    "context": "… actuellement en tournée africaine pour promouvoir son dernier album « WpointM », n'a pas foulé la scène, au grand désarroi des fans venus très nombreux.",
+    "collocations": []
+   },
+   {
+    "id": "1s8qk7v",
+    "kind": "expression",
+    "term": "au grand désarroi de",
+    "surface": "au grand désarroi des",
+    "usage": "actif",
+    "definition_fr": "Au grand regret ou à la grande déception de quelqu'un.",
+    "translation_cn": "令……大为失望/困扰",
+    "exemple": "Le projet de loi a été rejeté, au grand désarroi des partenaires sociaux.",
+    "note": "",
+    "context": "… actuellement en tournée africaine pour promouvoir son dernier album « WpointM », n'a pas foulé la scène, au grand désarroi des fans venus très nombreux.",
+    "collocations": []
+   },
+   {
+    "id": "mgjrci",
+    "kind": "expression",
+    "term": "se précipiter dans",
+    "surface": "se précipitent dans",
+    "usage": "actif",
+    "definition_fr": "Se rendre en toute hâte dans un lieu.",
+    "translation_cn": "匆忙赶往",
+    "exemple": "Les investisseurs se précipitent vers les valeurs refuges en période d'incertitude.",
+    "note": "",
+    "context": "Des proches de victimes se précipitent dans les hôpitaux",
+    "collocations": []
+   },
+   {
+    "id": "12jpmkv",
+    "kind": "expression",
+    "term": "pour l'heure",
+    "surface": "pour l'heure",
+    "usage": "actif",
+    "definition_fr": "Pour le moment, à ce stade.",
+    "translation_cn": "目前，眼下",
+    "exemple": "Aucune sanction financière n'a été décidée pour l'heure.",
+    "note": "",
+    "context": "Aucun bilan officiel n'a pour l'heure été communiqué.",
+    "collocations": []
+   },
+   {
+    "id": "fr9hk0",
+    "kind": "expression",
+    "term": "dans un état critique",
+    "surface": "dans un état critique",
+    "usage": "actif",
+    "definition_fr": "Dans une situation de grande gravité ou danger d'urgence.",
+    "translation_cn": "处于危急状态",
+    "exemple": "Les finances du groupe industriel sont dans un état critique.",
+    "note": "",
+    "context": "Certains sont dans un état critique, d'autres ne réagissent pas.",
+    "collocations": []
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "1m54pjy",
+    "kind": "connecteur",
+    "term": "selon",
+    "surface": "selon",
+    "usage": "actif",
+    "definition_fr": "Indique la source d'une information.",
+    "translation_cn": "根据",
+    "exemple": "",
+    "note": "Suivi directement d'un nom ou d'un pronom sans préposition.",
+    "context": "Une bousculade au stade militaire a fait au moins huit morts et plusieurs blessés, selon une source du ministère de la Défense.",
+    "fonction": "source / attribution"
+   },
+   {
+    "id": "yj8u7j",
+    "kind": "connecteur",
+    "term": "alors que",
+    "surface": "Alors que",
+    "usage": "actif",
+    "definition_fr": "Marque la simultanéité temporelle ou une opposition de faits.",
+    "translation_cn": "正当……之时；然而",
+    "exemple": "",
+    "note": "Toujours suivi du mode indicatif.",
+    "context": "Alors que les premières parties se produisaient encore, une violente bousculade s'est produite au Stade Militaire de Ngoa-Ekellé, où était organisé le concert.",
+    "fonction": "simultanéité / opposition"
+   },
+   {
+    "id": "fo90tt",
+    "kind": "connecteur",
+    "term": "non seulement... (mais aussi)",
+    "surface": "Non seulement",
+    "usage": "actif",
+    "definition_fr": "Introduit un premier élément qui sera complété par une surenchère.",
+    "translation_cn": "不仅……",
+    "exemple": "",
+    "note": "Souvent associé à 'mais' ou 'de plus' dans la seconde proposition.",
+    "context": "Non seulement ils n'ont pas respecté l'heure de l'ouverture, ils ont commencé l'ouverture très tard à 17h et il y a eu une bousculade.",
+    "fonction": "addition / surenchère"
+   },
+   {
+    "id": "nknism",
+    "kind": "connecteur",
+    "term": "à la suite de",
+    "surface": "à la suite de",
+    "usage": "actif",
+    "definition_fr": "Indique la cause directe ou la conséquence temporelle d'un événement.",
+    "translation_cn": "由于，在……之后",
+    "exemple": "",
+    "note": "Formule très courante dans le style journalistique.",
+    "context": "Ce drame intervient six jours après l'interruption de son concert à Abidjan, le 20 décembre, à la suite de débordements dans la foule.",
+    "fonction": "cause / conséquence"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "Le dispositif de sécurité n'a pas permis de contenir la foule.",
+    "structure": "permis de + infinitif",
+    "explication": "Le verbe 'permettre' exige la préposition 'de' devant un infinitif lorsqu'il s'agit d'autoriser ou de rendre possible une action.",
+    "modele": "La réforme fiscale n'a pas permis de stimuler les investissements."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "L'organisation, c'est zéro, ça a raté.",
+    "figure": "Disjonction et langage familier direct dans un témoignage",
+    "effet": "Renforce le sentiment de chaos et la colère brute de l'intervenant sur le vif."
+   }
+  ],
+  "dropped": 2
+ }
+}
