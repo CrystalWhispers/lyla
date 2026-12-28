@@ -1,0 +1,186 @@
+{
+ "id": "2026-12-28-1rrxt",
+ "date": "2026-12-28",
+ "title": "L'ex-Première ministre exilée Sheikh Hasina dit vouloir \"rétablir la démocratie\" au Bangladesh",
+ "source": {
+  "name": "France 24",
+  "url": "https://www.france24.com/fr/asie-pacifique/20261228-bangladesh-apres-plus-de-deux-ans-exil-ex-premiere-ministre-sheikh-hasina-arrive-frontiere",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 196,
+ "model": "gemini-3.5-flash",
+ "analysis": {
+  "title": "Retour de Sheikh Hasina au Bangladesh malgré sa condamnation",
+  "summary": "L'ancienne Première ministre du Bangladesh, Sheikh Hasina, s'est présentée à la frontière indienne dans l'intention de rentrer dans son pays. Ce retour imminent ravive de vives tensions politiques et sécuritaires, alors qu'elle demeure sous le coup d'une condamnation à mort.",
+  "theme": "Géopolitique & diplomatie",
+  "vocabulaire": [
+   {
+    "id": "1bq07jc",
+    "kind": "vocab",
+    "term": "un poste-frontière (m.)",
+    "surface": "poste-frontière",
+    "usage": "actif",
+    "definition_fr": "Lieu de passage et de contrôle situé à la frontière entre deux pays.",
+    "translation_cn": "边境检查站",
+    "exemple": "",
+    "note": "",
+    "context": "L'ex-Première ministre bangladaise Sheikh Hasina est arrivée lundi 28 décembre au poste-frontière entre l'Inde et le Bangladesh, déterminée à rentrer dans son pays malgré sa …",
+    "synonymes": [
+     "point de passage (m.)",
+     "poste de contrôle (m.)",
+     "douane (f.)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "lelzbm",
+    "kind": "vocab",
+    "term": "le renversement (m.)",
+    "surface": "renversement",
+    "usage": "actif",
+    "definition_fr": "Action de destituer un gouvernement ou un pouvoir en place.",
+    "translation_cn": "推翻 / 颠覆",
+    "exemple": "",
+    "note": "",
+    "context": "… dirigeante de 79 ans, qui avait fui en Inde après le renversement de son gouvernement par des étudiants en août 2024, a salué les journalistes …",
+    "synonymes": [
+     "destitution (f.)",
+     "chute (f.)",
+     "éviction (f.)"
+    ],
+    "famille": [
+     "renverser",
+     "renversant"
+    ],
+    "collocations": [
+     "renversement de gouvernement",
+     "renversement du pouvoir",
+     "renversement d'un régime"
+    ]
+   },
+   {
+    "id": "1qr2ux2",
+    "kind": "vocab",
+    "term": "par contumace",
+    "surface": "par contumace",
+    "usage": "passif",
+    "definition_fr": "Jugé ou condamné en l'absence de l'accusé au tribunal.",
+    "translation_cn": "缺席（审判/判决）",
+    "exemple": "",
+    "note": "Locution adverbiale du registre juridique.",
+    "context": "Elle est sous le coup d'une condamnation à mort par contumace pour crimes contre l'humanité par la justice du Bangladesh.",
+    "synonymes": [],
+    "famille": [
+     "un contumax (m.)"
+    ],
+    "collocations": [
+     "juger par contumace",
+     "condamner par contumace"
+    ]
+   },
+   {
+    "id": "1savn3k",
+    "kind": "vocab",
+    "term": "une faction (f.)",
+    "surface": "factions",
+    "usage": "actif",
+    "definition_fr": "Groupement politique ou idéologique défendant ses propres intérêts au sein d'un ensemble plus vaste.",
+    "translation_cn": "派系 / 派别",
+    "exemple": "",
+    "note": "",
+    "context": "Une perspective qui a déclenché des violences entre factions politiques rivales, qui ont fait au moins 26 morts à travers le pays depuis novembre, selon …",
+    "synonymes": [
+     "clan (m.)",
+     "factionnaire (m.)",
+     "tendance (f.)"
+    ],
+    "famille": [],
+    "collocations": [
+     "factions rivales",
+     "factions armées",
+     "lutte de factions"
+    ]
+   },
+   {
+    "id": "1e21t4o",
+    "kind": "vocab",
+    "term": "un dispositif (m.)",
+    "surface": "dispositif",
+    "usage": "actif",
+    "definition_fr": "Ensemble de moyens humains et matériels organisés dans un but précis.",
+    "translation_cn": "部署 / 机制 / 措施",
+    "exemple": "",
+    "note": "",
+    "context": "… et leur a souri à son arrivée au poste-frontière de Petrapole, dans l'État indien du Bengale-Occidental, où un important dispositif de sécurité a été déployé.",
+    "synonymes": [],
+    "famille": [],
+    "collocations": [
+     "dispositif de sécurité",
+     "déployer un dispositif",
+     "renforcer le dispositif"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "id": "7ymk7x",
+    "kind": "expression",
+    "term": "poser un pied",
+    "surface": "pose un pied",
+    "usage": "actif",
+    "definition_fr": "Mettre le pied quelque part, pénétrer sur un territoire.",
+    "translation_cn": "踏入 / 踏上……的土地",
+    "exemple": "Dès qu'il posera un pied sur le sol national, le diplomate sera expulsé.",
+    "note": "",
+    "context": "Le procureur général du Bangladesh, Aminul Islam, a averti dimanche qu'elle sera \"immédiatement arrêtée\" si elle pose un pied dans le pays.",
+    "collocations": []
+   },
+   {
+    "id": "xehol4",
+    "kind": "expression",
+    "term": "déclencher des violences",
+    "surface": "déclenché des violences",
+    "usage": "actif",
+    "definition_fr": "Provoquer ou faire éclater des affrontements physiques ou armés.",
+    "translation_cn": "引发/触发暴力冲突",
+    "exemple": "L'annonce des résultats électoraux a déclenché des violences dans plusieurs villes.",
+    "note": "",
+    "context": "Une perspective qui a déclenché des violences entre factions politiques rivales, qui ont fait au moins 26 morts à travers le pays depuis novembre, selon …",
+    "collocations": []
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "1qnsyw3",
+    "kind": "connecteur",
+    "term": "malgré",
+    "surface": "malgré",
+    "usage": "actif",
+    "definition_fr": "En ne tenant pas compte d'un obstacle ou d'une opposition.",
+    "translation_cn": "尽管 / 不顾",
+    "exemple": "",
+    "note": "Toujours suivi d'un nom ou d'un pronom (jamais d'un verbe directement).",
+    "context": "… décembre au poste-frontière entre l'Inde et le Bangladesh, déterminée à rentrer dans son pays malgré sa condamnation à mort, ont constaté des journalistes de l'AFP.",
+    "fonction": "opposition / restriction"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "a averti dimanche qu'elle sera \"immédiatement arrêtée\" si elle pose un pied dans le pays.",
+    "structure": "Conditionnelle au présent introduisant un futur dans la subordonnée",
+    "explication": "Emploi de « si + présent » suivi du futur dans la proposition principale citée pour exprimer une conséquence inévitable en cas de réalisation de la condition.",
+    "modele": "La banque centrale a prévenu qu'elle augmentera ses taux si l'inflation repart à la hausse."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "si elle pose un pied dans le pays",
+    "figure": "Métonymie / Expression idiomatique",
+    "effet": "Renforce le caractère absolu et immédiat de la menace d'arrestation en réduisant la traversée de la frontière à son geste le plus minime."
+   }
+  ],
+  "dropped": 2
+ }
+}
