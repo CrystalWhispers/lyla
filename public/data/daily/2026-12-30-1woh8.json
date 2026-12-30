@@ -1,0 +1,254 @@
+{
+ "id": "2026-12-30-1woh8",
+ "date": "2026-12-30",
+ "title": "Chypre du Nord: le gouvernement pro-réunification prend ses fonctions et promet «une ère de paix sociale»",
+ "source": {
+  "name": "RFI",
+  "url": "https://www.rfi.fr/fr/europe/20261229-chypre-du-nord-le-gouvernement-pro-r%C3%A9unification-prend-ses-fonctions-et-promet-une-%C3%A8re-de-paix-sociale",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 309,
+ "model": "gemini-3.6-flash",
+ "analysis": {
+  "title": "Chypre du Nord : un nouveau gouvernement pro-réunification prend ses fonctions",
+  "summary": "Après sa victoire aux législatives, la Première ministre Sila Usar Incirli prend les rênes d'un gouvernement désireux de se rapprocher de la République de Chypre. Son parti forme une coalition pour engager une politique de paix et d'ouverture de points de passage.",
+  "theme": "Géopolitique & diplomatie",
+  "vocabulaire": [
+   {
+    "id": "101jq4i",
+    "kind": "vocab",
+    "term": "une réunification (f.)",
+    "surface": "réunification",
+    "usage": "actif",
+    "definition_fr": "Action de réunir à nouveau des territoires ou des nations séparés.",
+    "translation_cn": "统一 / 重新统一",
+    "exemple": "",
+    "note": "",
+    "context": "… 29 décembre 2026, un gouvernement de centre gauche favorable à la réunification de Chypre a pris ses fonctions en République turque de Chypre du Nord.",
+    "synonymes": [
+     "un regroupement (m.)",
+     "une unification (f.)",
+     "un ralliement (m.)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "14gag3o",
+    "kind": "vocab",
+    "term": "un rapprochement (m.)",
+    "surface": "rapprochement",
+    "usage": "actif",
+    "definition_fr": "Action d'établir de meilleures relations diplomatiques ou politiques.",
+    "translation_cn": "走近 / 关系和解",
+    "exemple": "",
+    "note": "",
+    "context": "Un an après l’élection du président Tufan Erhürman, lui aussi favorable au rapprochement, c’est au tour du gouvernement de porter cette volonté.",
+    "synonymes": [
+     "une réconciliation (f.)",
+     "une détente (f.)",
+     "un apaisement (m.)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "18mar30",
+    "kind": "vocab",
+    "term": "une coalition (f.)",
+    "surface": "coalition",
+    "usage": "actif",
+    "definition_fr": "Alliance temporaire de partis politiques pour former un gouvernement.",
+    "translation_cn": "执政联盟 / 联合",
+    "exemple": "",
+    "note": "",
+    "context": "Une coalition nécessaire au Parlement",
+    "synonymes": [
+     "une alliance (f.)",
+     "un rassemblement (m.)",
+     "un bloc (m.)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1y6xvhq",
+    "kind": "vocab",
+    "term": "relancer",
+    "surface": "relance",
+    "usage": "actif",
+    "definition_fr": "Faire repartir une dynamique, une négociation ou l'économie.",
+    "translation_cn": "重启 / 重新 stimuler",
+    "exemple": "",
+    "note": "",
+    "context": "À lire aussiLégislatives en Chypre du Nord: la victoire des pro-réunification relance l'espoir de négociations",
+    "synonymes": [
+     "réactiver",
+     "redynamiser",
+     "renouveler"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1lwwjpa",
+    "kind": "vocab",
+    "term": "un rival (m.) / une rivale (f.)",
+    "surface": "rivaux",
+    "usage": "actif",
+    "definition_fr": "Personne ou entité qui poursuit le même objectif en s'opposant à une autre.",
+    "translation_cn": "对手 / 竞争对手",
+    "exemple": "",
+    "note": "",
+    "context": "À lire aussiChypre: les dirigeants rivaux ont convenu d'ouvrir deux nouveaux points de passage entre nord et sud",
+    "synonymes": [
+     "un adversaire (m.)",
+     "un concurrent (m.)",
+     "un opposant (m.)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1224yvm",
+    "kind": "vocab",
+    "term": "convenir",
+    "surface": "convenu",
+    "usage": "actif",
+    "definition_fr": "Décider d'un commun accord de quelque chose.",
+    "translation_cn": "商定 / 达成一致",
+    "exemple": "",
+    "note": "",
+    "context": "À lire aussiChypre: les dirigeants rivaux ont convenu d'ouvrir deux nouveaux points de passage entre nord et sud",
+    "synonymes": [
+     "décider",
+     "s'accorder",
+     "trancher"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "gmugh2",
+    "kind": "vocab",
+    "term": "la majorité absolue (f.)",
+    "surface": "majorité absolue",
+    "usage": "actif",
+    "definition_fr": "Plus de la moitié des voix ou des sièges requis.",
+    "translation_cn": "绝对多数",
+    "exemple": "",
+    "note": "",
+    "context": "Avec 25 sièges sur les 50 obtenus aux élections législatives, son parti a manqué d’un seul petit siège la majorité absolue au Parlement.",
+    "synonymes": [
+     "la majorité (f.)"
+    ],
+    "famille": [],
+    "collocations": []
+   }
+  ],
+  "expressions": [
+   {
+    "id": "1j77bwz",
+    "kind": "expression",
+    "term": "prendre ses fonctions",
+    "surface": "pris ses fonctions",
+    "usage": "actif",
+    "definition_fr": "Entrer officiellement en charge dans une responsabilité ou un poste.",
+    "translation_cn": "就职 / 履职",
+    "exemple": "Le nouveau ministre des Finances a pris ses fonctions dès l'issue du Conseil des ministres.",
+    "note": "",
+    "context": "… 29 décembre 2026, un gouvernement de centre gauche favorable à la réunification de Chypre a pris ses fonctions en République turque de Chypre du Nord.",
+    "collocations": [
+     "prendre ses fonctions ministérielles",
+     "prise de fonctions (f.)"
+    ]
+   },
+   {
+    "id": "10csjnz",
+    "kind": "expression",
+    "term": "le maître mot (m.)",
+    "surface": "maître mot",
+    "usage": "actif",
+    "definition_fr": "Le principe fondamental ou l'idée centrale d'un discours.",
+    "translation_cn": "核心词 / 主导 s'orienter",
+    "exemple": "La sobriété budgétaire est le maître mot du nouveau projet de loi d'orientation.",
+    "note": "",
+    "context": "Voilà le maître mot du nouveau gouvernement de la République turque de Chypre du Nord.",
+    "collocations": [
+     "un maître mot de la campagne",
+     "le maître mot des réformes"
+    ]
+   },
+   {
+    "id": "fezeta",
+    "kind": "expression",
+    "term": "être au tour de qqn de faire qch",
+    "surface": "c’est au tour du gouvernement de",
+    "usage": "actif",
+    "definition_fr": "Vient le moment pour quelqu'un d'agir après une autre personne.",
+    "translation_cn": "轮到某人做某事",
+    "exemple": "Après la Chambre haute, c'est au tour des députés de débattre du texte de loi.",
+    "note": "",
+    "context": "Un an après l’élection du président Tufan Erhürman, lui aussi favorable au rapprochement, c’est au tour du gouvernement de porter cette volonté.",
+    "collocations": [
+     "à son tour",
+     "au tour des institutions"
+    ]
+   },
+   {
+    "id": "6w4lpg",
+    "kind": "expression",
+    "term": "procéder par étapes",
+    "surface": "procéder par étapes",
+    "usage": "actif",
+    "definition_fr": "Avancer de façon graduelle et méthodique dans une négociation ou un projet.",
+    "translation_cn": "按部就班 / 分阶段进行",
+    "exemple": "Pour ratifier cet accord commercial complexe, la commission entend procéder par étapes.",
+    "note": "",
+    "context": "… à ce rapprochement, les nouvelles autorités de Chypre du Nord veulent procéder par étapes, et commencer par la construction de nouveaux points de passage reliant …",
+    "collocations": [
+     "procéder par étapes graduelles",
+     "procéder par étapes successives"
+    ]
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "1v8l1uj",
+    "kind": "connecteur",
+    "term": "également",
+    "surface": "également",
+    "usage": "actif",
+    "definition_fr": "Aussi ; sert à ajouter un élément similaire.",
+    "translation_cn": "同样 / 也",
+    "exemple": "",
+    "note": "Plus soutenu que « aussi » dans un contexte professionnel ou politique.",
+    "context": "… pourront compter sur les députés du Parti de la démocratie sociale, également de centre gauche, avec lesquels Sila Usar Incirli a déclaré vouloir former une …",
+    "fonction": "addition"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "après que son parti a obtenu remporté les élections législatives",
+    "structure": "après que + indicatif",
+    "explication": "Contrairement à l'usage fautif au subjonctif, « après que » régit l'indicatif car l'action est réalisée au moment où l'on parle.",
+    "modele": "Le sommet bilatéral s'est conclu après que les deux chancelleries ont signé le communiqué conjoint."
+   },
+   {
+    "surface": "Avec 25 sièges sur les 50 obtenus aux élections législatives, son parti a manqué d’un seul petit siège la majorité absolue",
+    "structure": "manquer de + quantitatif + COD",
+    "explication": "Permet d'exprimer un écart infime avant d'atteindre un seuil ou un résultat.",
+    "modele": "Avec 49 % des suffrages exprimés, la coalition a manqué de quelques voix l'adoption complète de la réforme."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "« Réunification ». Voilà le maître mot du nouveau gouvernement",
+    "figure": "Isollement motivé et thématisation (mot-phrasé)",
+    "effet": "Met immédiatement en relief le pivot politique central de l'article dès le début du paragraphe."
+   }
+  ],
+  "dropped": 1
+ }
+}
