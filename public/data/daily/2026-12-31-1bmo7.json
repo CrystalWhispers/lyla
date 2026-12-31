@@ -1,0 +1,257 @@
+{
+ "id": "2026-12-31-1bmo7",
+ "date": "2026-12-31",
+ "title": "Donald Trump envisage une nouvelle salve de frappes sur l'Iran, selon plusieurs médias",
+ "source": {
+  "name": "France 24",
+  "url": "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 301,
+ "model": "gemini-3.6-flash",
+ "analysis": {
+  "title": "Donald Trump envisage de nouvelles frappes stratégiques contre l'Iran",
+  "summary": "Le président américain Donald Trump a réuni ses plus proches conseillers à Mar-a-Lago pour étudier de nouvelles options militaires contre l'Iran. Malgré l'absence de négociations directes depuis juillet et des tensions persistantes dans le détroit d'Ormuz, aucune décision définitive n'a encore été arrêtée.",
+  "theme": "Géopolitique & diplomatie",
+  "vocabulaire": [
+   {
+    "id": "fu4rvb",
+    "kind": "vocab",
+    "term": "un vraquier (m.)",
+    "surface": "vraquier",
+    "usage": "passif",
+    "definition_fr": "Navire de commerce destiné au transport des marchandises en vrac.",
+    "translation_cn": "散货船",
+    "exemple": "",
+    "note": "",
+    "context": "… de navires marchands se poursuivent dans le détroit d'Ormuz, verrouillé par Téhéran, et où un vraquier a été touché lundi par une frappe de drone.",
+    "synonymes": [
+     "cargo",
+     "navire marchand",
+     "minéralier"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "ehl02s",
+    "kind": "vocab",
+    "term": "un blocus (m.)",
+    "surface": "blocus",
+    "usage": "actif",
+    "definition_fr": "Opération visant à isoler un pays ou un port pour empêcher tout commerce ou communication.",
+    "translation_cn": "封锁",
+    "exemple": "",
+    "note": "",
+    "context": "Washington a également mis en place depuis juillet un blocus des ports iraniens.",
+    "synonymes": [
+     "embargo",
+     "encerclement",
+     "siège"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "9wny3x",
+    "kind": "vocab",
+    "term": "une hostilité (f.)",
+    "surface": "hostilités",
+    "usage": "actif",
+    "definition_fr": "Actes de guerre ou d'affrontement armé entre des puissances.",
+    "translation_cn": "敌对行动 / 军事 bō 动",
+    "exemple": "",
+    "note": "",
+    "context": "Un accord cadre entre les deux pays visant à mettre fin aux hostilités a volé en éclats au mois de juillet.",
+    "synonymes": [
+     "combats",
+     "affrontements",
+     "belligérance"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "yv4cwr",
+    "kind": "vocab",
+    "term": "un détroit (m.)",
+    "surface": "détroit",
+    "usage": "actif",
+    "definition_fr": "Passage maritime étroit entre deux terres.",
+    "translation_cn": "海峡",
+    "exemple": "",
+    "note": "",
+    "context": "Les attaques de navires marchands se poursuivent dans le détroit d'Ormuz, verrouillé par Téhéran, et où un vraquier a été touché lundi par une frappe …",
+    "synonymes": [
+     "bras de mer",
+     "passant",
+     "goulet"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1ihwl6w",
+    "kind": "vocab",
+    "term": "s'entretenir (v.)",
+    "surface": "s'est entretenu",
+    "usage": "actif",
+    "definition_fr": "Avoir une conversation officielle ou une réunion avec quelqu'un.",
+    "translation_cn": "会谈 / 交流",
+    "exemple": "",
+    "note": "",
+    "context": "Le républicain n'aurait pas encore pris de décision, mais s'est entretenu avec ses plus proches conseillers mercredi, dont le vice-président JD Vance, le chef de …",
+    "synonymes": [
+     "conférer",
+     "discuter",
+     "s'entourer"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "10771oz",
+    "kind": "vocab",
+    "term": "minimiser (v.)",
+    "surface": "minimise",
+    "usage": "actif",
+    "definition_fr": "Réduire l'importance ou la gravité d'un événement.",
+    "translation_cn": "贬低 / 低估 / 缩减...的重要性",
+    "exemple": "",
+    "note": "",
+    "context": "À lire aussiAprès avoir reçu Eisenkot, Trump minimise les chances d'une nouvelle offensive contre l'Iran",
+    "synonymes": [
+     "relativiser",
+     "déprécier",
+     "atténuer"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "rqszjz",
+    "kind": "vocab",
+    "term": "viser (v.)",
+    "surface": "visant",
+    "usage": "actif",
+    "definition_fr": "Avoir pour objectif ou but précis.",
+    "translation_cn": "旨在 / 意在",
+    "exemple": "",
+    "note": "",
+    "context": "Un accord cadre entre les deux pays visant à mettre fin aux hostilités a volé en éclats au mois de juillet.",
+    "synonymes": [
+     "ambitionner",
+     "tendre à",
+     "cibler"
+    ],
+    "famille": [],
+    "collocations": []
+   }
+  ],
+  "expressions": [
+   {
+    "id": "p4fqeq",
+    "kind": "expression",
+    "term": "voler en éclats",
+    "surface": "a volé en éclats",
+    "usage": "actif",
+    "definition_fr": "Être détruit brutalement et entièrement ; s'effondrer.",
+    "translation_cn": "彻底破裂 / 瓦解",
+    "exemple": "Le traité de non-prolifération a volé en éclats après la reprise des essais nucléaires.",
+    "note": "",
+    "context": "Un accord cadre entre les deux pays visant à mettre fin aux hostilités a volé en éclats au mois de juillet.",
+    "collocations": []
+   },
+   {
+    "id": "xqmha7",
+    "kind": "expression",
+    "term": "une source proche du dossier",
+    "surface": "source proche du dossier",
+    "usage": "actif",
+    "definition_fr": "Personne bien informée qui fournit des informations anonymes à la presse.",
+    "translation_cn": "知情人士 / 消息人士",
+    "exemple": "Selon une source proche du dossier, les négociations budgétaires sont au bord de la rupture.",
+    "note": "",
+    "context": "… rencontrer en Ohio le conseiller à la sécurité nationale israélien, Nitzan Alon, pour parler de l'Iran, avait indiqué une source proche du dossier à l'AFP.",
+    "collocations": []
+   },
+   {
+    "id": "vnlk6a",
+    "kind": "expression",
+    "term": "mettre en place",
+    "surface": "mis en place",
+    "usage": "actif",
+    "definition_fr": "Organiser, instaurer ou déployer un dispositif.",
+    "translation_cn": "实施 / 部署 / 建立",
+    "exemple": "L'Union européenne a mis en place un nouveau paquet de sanctions économiques.",
+    "note": "",
+    "context": "Washington a également mis en place depuis juillet un blocus des ports iraniens.",
+    "collocations": []
+   },
+   {
+    "id": "chiqdm",
+    "kind": "expression",
+    "term": "avoir l'intention de",
+    "surface": "n'avait pas l'intention de",
+    "usage": "actif",
+    "definition_fr": "Projeter de faire quelque chose.",
+    "translation_cn": "打算 / 意图",
+    "exemple": "Le gouvernement a déclaré qu'il n'avait pas l'intention de modifier le taux d'imposition.",
+    "note": "",
+    "context": "… rencontré le nouveau Premier ministre israélien Gadi Eisenkot, à qui il a déclaré qu'il n'avait pas l'intention de reprendre, dans l'immédiat, la guerre contre l'Iran.",
+    "collocations": []
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "1ok1anm",
+    "kind": "connecteur",
+    "term": "plus tôt",
+    "surface": "Plus tôt",
+    "usage": "actif",
+    "definition_fr": "Auparavant dans la période considérée.",
+    "translation_cn": "此前 / 早些时候",
+    "exemple": "",
+    "note": "Situé en début de phrase pour marquer l'antériorité dans un récit journalistique.",
+    "context": "Plus tôt dans la semaine, JD Vance devait rencontrer en Ohio le conseiller à la sécurité nationale israélien, Nitzan Alon, pour parler de l'Iran, avait …",
+    "fonction": "temporelle"
+   },
+   {
+    "id": "1v8l1uj",
+    "kind": "connecteur",
+    "term": "également",
+    "surface": "également",
+    "usage": "actif",
+    "definition_fr": "De la même manière, aussi.",
+    "translation_cn": "同样 / 也",
+    "exemple": "",
+    "note": "S'intercale généralement après le verbe conjugué ou l'auxiliaire.",
+    "context": "Washington a également mis en place depuis juillet un blocus des ports iraniens.",
+    "fonction": "addition"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "Le républicain n'aurait pas encore pris de décision, mais s'est entretenu avec ses plus proches conseillers",
+    "structure": "Conditionnel de précaution journalistique",
+    "explication": "Le conditionnel passé ('n'aurait pas encore pris') permet de rapporter une information non confirmée officiellement, suivi d'un fait avéré au passé composé.",
+    "modele": "Le chancelier aurait donné son accord de principe, mais n'a fait aucune annonce officielle."
+   },
+   {
+    "surface": "pour parler de l'Iran, avait indiqué une source proche du dossier à l'AFP.",
+    "structure": "Inversion du sujet en incise au plus-que-parfait",
+    "explication": "L'inversion du sujet ('avait indiqué une source') en fin de phrase est une structure fréquente de la presse pour attribuer l'origine d'une information.",
+    "modele": "pour renégocier les tarifs douaniers, avait souligné le ministre devant la presse."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "détroit d'Ormuz, verrouillé par Téhéran",
+    "figure": "Métaphore stratégique",
+    "effet": "Associe l'espace maritime à un accès physique fermé à clé, soulignant le contrôle militaire absolu exercé sur ce point de passage maritime stratégique."
+   }
+  ],
+  "dropped": 0
+ }
+}
