@@ -1,0 +1,417 @@
+{
+ "id": "2027-01-01-a040g",
+ "date": "2027-01-01",
+ "title": "La tempête Éric déferle sur la France, appels à la vigilance pour le jour de l'An",
+ "source": {
+  "name": "France 24",
+  "url": "https://www.france24.com/fr/france/20270101-la-temp%C3%AAte-%C3%A9ric-d%C3%A9ferle-sur-la-france-appels-%C3%A0-la-vigilance-pour-le-jour-de-l-an",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 678,
+ "model": "gemini-3.6-flash",
+ "analysis": {
+  "title": "Alerte aux intempéries et perturbations des transports en France",
+  "summary": "À l'aube de l'année 2027, la France fait face à la tempête Éric qui touche les deux tiers des départements. Les autorités appellent à la vigilance face aux risques d'inondations, de vents violents et d'avalanches.",
+  "theme": "Politique intérieure",
+  "vocabulaire": [
+   {
+    "id": "147x99f",
+    "kind": "vocab",
+    "term": "l'Hexagone (m.)",
+    "surface": "l'Hexagone",
+    "usage": "actif",
+    "definition_fr": "Désignation géographique et métaphorique de la France métropolitaine.",
+    "translation_cn": "法国本土（常用指代）",
+    "exemple": "",
+    "note": "",
+    "context": "Un début d'année agité dans l'Hexagone : 2027 commence vendredi 1er janvier en France avec un appel à la vigilance en raison de la tempête …",
+    "synonymes": [
+     "la France métropolitaine",
+     "le territoire national et continental",
+     "la métropole (f.)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "6447xn",
+    "kind": "vocab",
+    "term": "une rafale (f.)",
+    "surface": "rafales",
+    "usage": "actif",
+    "definition_fr": "Augmentation soudaine, intense et de courte durée de la vitesse du vent.",
+    "translation_cn": "阵风",
+    "exemple": "",
+    "note": "",
+    "context": "… concernera 63 départements placés en \"vigilance orange\" par Météo-France, verra des rafales de vent jusqu'à 130 km/h s'abattre à partir de vendredi matin, avec des …",
+    "synonymes": [
+     "une bourrasque (f.)",
+     "un coup de vent (m.)",
+     "une pointe de vent (f.)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1o2bvt",
+    "kind": "vocab",
+    "term": "s'abattre",
+    "surface": "s'abattre",
+    "usage": "actif",
+    "definition_fr": "Survenir soudainement et avec violence sur une région.",
+    "translation_cn": "袭击；侵袭",
+    "exemple": "",
+    "note": "",
+    "context": "… orange\" par Météo-France, verra des rafales de vent jusqu'à 130 km/h s'abattre à partir de vendredi matin, avec des cumuls de pluie entre 70 et …",
+    "synonymes": [
+     "s'effondrer",
+     "s'abattre sur",
+     "frapper"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "13zlwdu",
+    "kind": "vocab",
+    "term": "un cumul (m.)",
+    "surface": "cumuls",
+    "usage": "passif",
+    "definition_fr": "Addition ou quantité totale accumulée sur une période.",
+    "translation_cn": "累计总量",
+    "exemple": "",
+    "note": "",
+    "context": "… des rafales de vent jusqu'à 130 km/h s'abattre à partir de vendredi matin, avec des cumuls de pluie entre 70 et 100 mm par endroits.",
+    "synonymes": [
+     "une accumulation (f.)",
+     "un total (m.)",
+     "une somme (f.)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "uki5ws",
+    "kind": "vocab",
+    "term": "dévastateur",
+    "surface": "dévastateurs",
+    "usage": "actif",
+    "definition_fr": "Qui cause de très grands ravages ou de graves destructions.",
+    "translation_cn": "毁灭性的；破坏力极强的",
+    "exemple": "",
+    "note": "",
+    "context": "Ce phénomène devrait pour autant rester \"une tempête hivernale classique\", estime Météo-France, loin des événements dévastateurs de 1999.",
+    "synonymes": [
+     "destructeur",
+     "ravageur",
+     "catastrophique"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "jaspw8",
+    "kind": "vocab",
+    "term": "un ravage (m.)",
+    "surface": "ravages",
+    "usage": "actif",
+    "definition_fr": "Degâts matériels ou humains considérables causés par un événement violent.",
+    "translation_cn": "严重破坏；灾难",
+    "exemple": "",
+    "note": "",
+    "context": "Le 26 décembre 1999, la tempête Lothar avait causé des ravages dans la moitié nord du pays, suivie le lendemain par Martin qui avait frappé …",
+    "synonymes": [
+     "un dégât (m.)",
+     "une désolation (f.)",
+     "une destruction (f.)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "ns3yac",
+    "kind": "vocab",
+    "term": "tempétueux",
+    "surface": "tempétueuses",
+    "usage": "passif",
+    "definition_fr": "Caractérisé par une très forte tempête ou un vent violent.",
+    "translation_cn": "狂风暴雨的；暴风雨般的",
+    "exemple": "",
+    "note": "",
+    "context": "Les premières \"rafales tempétueuses\", attendues vendredi matin dans l'Ouest, atteindront 90 à 110 km/h dans les terres et jusqu'à 130 km/h sur les côtes bretonnes …",
+    "synonymes": [
+     "impétueux",
+     "violents",
+     "tumultueux"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "vkyil3",
+    "kind": "vocab",
+    "term": "abondant",
+    "surface": "abondantes",
+    "usage": "actif",
+    "definition_fr": "Qui se produit ou existe en très grande quantité.",
+    "translation_cn": "充沛的；大量的",
+    "exemple": "",
+    "note": "",
+    "context": "En montagne, d'abondantes précipitations neigeuses, parfois à basse altitude dans les Alpes, pourraient provoquer des coulées de neige et des gelées matinales, rendant la chaussée …",
+    "synonymes": [
+     "copieux",
+     "profus",
+     "généreux"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1t8k1q5",
+    "kind": "vocab",
+    "term": "une coulée (f.)",
+    "surface": "coulées",
+    "usage": "passif",
+    "definition_fr": "Masse de matière (glace, neige, boue) qui glisse rapidement le long d'une pente.",
+    "translation_cn": "雪崩；泥石流（此处指雪泥流）",
+    "exemple": "",
+    "note": "",
+    "context": "… montagne, d'abondantes précipitations neigeuses, parfois à basse altitude dans les Alpes, pourraient provoquer des coulées de neige et des gelées matinales, rendant la chaussée glissante.",
+    "synonymes": [
+     "un glissement (m.)",
+     "une avalanche (f.)",
+     "une éboulée (f.)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "1fe922e",
+    "kind": "vocab",
+    "term": "décaler",
+    "surface": "décaler",
+    "usage": "actif",
+    "definition_fr": "Changer la date ou l'heure d'un événement, le repousser dans le temps.",
+    "translation_cn": "错开；推迟",
+    "exemple": "",
+    "note": "",
+    "context": "Les autorités ont conseillé aux automobilistes de décaler leurs déplacements au 3 janvier, après la fin de la tempête.",
+    "synonymes": [
+     "différer",
+     "reporter",
+     "reculer"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "yre2a4",
+    "kind": "vocab",
+    "term": "une intempérie (f.)",
+    "surface": "intempéries",
+    "usage": "actif",
+    "definition_fr": "Mauvais temps rigoureux ou violent (pluie, vent, neige).",
+    "translation_cn": "恶劣天气",
+    "exemple": "",
+    "note": "",
+    "context": "Les intempéries perturbent d'ores et déjà des manifestations aussi classiques que les bains du Nouvel An de Biarritz, et contraindront de nombreuses communes à fermer …",
+    "synonymes": [
+     "un mauvais temps (m.)",
+     "des rigueurs (f.pl.)",
+     "des perturbations (f.pl.)"
+    ],
+    "famille": [],
+    "collocations": []
+   },
+   {
+    "id": "153udmb",
+    "kind": "vocab",
+    "term": "contraindre",
+    "surface": "contraindront",
+    "usage": "actif",
+    "definition_fr": "Obliquer quelqu'un à faire quelque chose malgré sa volonté.",
+    "translation_cn": "迫使；强迫",
+    "exemple": "",
+    "note": "",
+    "context": "… aussi classiques que les bains du Nouvel An de Biarritz, et contraindront de nombreuses communes à fermer parcs et jardins - comme à Bordeaux ou …",
+    "synonymes": [
+     "obliger",
+     "forcer",
+     "imposer"
+    ],
+    "famille": [],
+    "collocations": []
+   }
+  ],
+  "expressions": [
+   {
+    "id": "1to5nnd",
+    "kind": "expression",
+    "term": "un appel à la vigilance (m.)",
+    "surface": "appel à la vigilance",
+    "usage": "actif",
+    "definition_fr": "Invitation officielle des autorités à faire preuve de prudence.",
+    "translation_cn": "警惕呼吁；防范建议",
+    "exemple": "",
+    "note": "",
+    "context": "… l'Hexagone : 2027 commence vendredi 1er janvier en France avec un appel à la vigilance en raison de la tempête Éric qui va traverser les …",
+    "collocations": []
+   },
+   {
+    "id": "1oer6qx",
+    "kind": "expression",
+    "term": "faire état de",
+    "surface": "faisait état de",
+    "usage": "actif",
+    "definition_fr": "Rapporter, déclarer ou mentionner officiellement une situation.",
+    "translation_cn": "据报告；按官方统计",
+    "exemple": "",
+    "note": "",
+    "context": "Un premier bilan faisait état de deux blessés graves et sept légers.",
+    "collocations": []
+   },
+   {
+    "id": "1s7vknd",
+    "kind": "expression",
+    "term": "placer en vigilance orange",
+    "surface": "placés en \"vigilance orange\"",
+    "usage": "actif",
+    "definition_fr": "Mettre une zone administrative sous alerte météo de niveau élevé.",
+    "translation_cn": "发布橙色预警",
+    "exemple": "",
+    "note": "",
+    "context": "Cette tempête, qui concernera 63 départements placés en \"vigilance orange\" par Météo-France, verra des rafales de vent jusqu'à 130 km/h s'abattre à partir de vendredi …",
+    "collocations": []
+   },
+   {
+    "id": "9844iw",
+    "kind": "expression",
+    "term": "perdre la vie",
+    "surface": "perdu la vie",
+    "usage": "actif",
+    "definition_fr": "Mourir, décéder (tournure soutenue et journalistique).",
+    "translation_cn": "丧生；罹难",
+    "exemple": "",
+    "note": "",
+    "context": "Quelque 92 personnes avaient perdu la vie et les dégâts avaient été estimés à 7 milliards d'euros par les assureurs (13,8 milliards d'euros actuels).",
+    "collocations": []
+   },
+   {
+    "id": "osqx3d",
+    "kind": "expression",
+    "term": "il n'est pas exclu que",
+    "surface": "Il n'est pas exclu que",
+    "usage": "actif",
+    "definition_fr": "Formule prudente pour indiquer qu'une possibilité existe.",
+    "translation_cn": "不排除……的可能性",
+    "exemple": "",
+    "note": "",
+    "context": "Il n'est pas exclu que les départements de Rhône-Alpes, actuellement en vigilance jaune pour le paramètre \"vent\" attendu entre 70 et 90 km/h voire 100 …",
+    "collocations": []
+   },
+   {
+    "id": "cnye97",
+    "kind": "expression",
+    "term": "passer à l'orange",
+    "surface": "passent à l'orange",
+    "usage": "actif",
+    "definition_fr": "Bascule administrative vers le niveau d'alerte orange.",
+    "translation_cn": "调高风险级别至橙色预警",
+    "exemple": "",
+    "note": "",
+    "context": "… que les départements de Rhône-Alpes, actuellement en vigilance jaune pour le paramètre \"vent\" attendu entre 70 et 90 km/h voire 100 km/h, passent à l'orange.",
+    "collocations": []
+   },
+   {
+    "id": "17wk2cm",
+    "kind": "expression",
+    "term": "interrompre le trafic",
+    "surface": "interrompre tout trafic",
+    "usage": "actif",
+    "definition_fr": "Suspendre l'ensemble des circulations ferroviaires ou routières.",
+    "translation_cn": "中断交通运营",
+    "exemple": "",
+    "note": "",
+    "context": "À partir de midi, la SNCF doit interrompre tout trafic en Bretagne et Normandie, et les vitesses pourront être limitées de façon préventive.",
+    "collocations": []
+   },
+   {
+    "id": "1wox3tw",
+    "kind": "expression",
+    "term": "d'ores et déjà",
+    "surface": "d'ores et déjà",
+    "usage": "actif",
+    "definition_fr": "Dès à présent, dès ce moment précis.",
+    "translation_cn": "已经；此刻起",
+    "exemple": "",
+    "note": "",
+    "context": "Les intempéries perturbent d'ores et déjà des manifestations aussi classiques que les bains du Nouvel An de Biarritz, et contraindront de nombreuses communes à fermer …",
+    "collocations": []
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "q6jz47",
+    "kind": "connecteur",
+    "term": "en outre",
+    "surface": "en outre",
+    "usage": "actif",
+    "definition_fr": "De plus, par ailleurs (introduit un argument supplémentaire).",
+    "translation_cn": "此外；另外",
+    "exemple": "",
+    "note": "",
+    "context": "Sur les Alpes, d'importantes chutes de neige en montagne, accompagnées d'un refroidissement, rendront en outre le risque d'avalanches \"élevé\".",
+    "fonction": "addition"
+   },
+   {
+    "id": "am812u",
+    "kind": "connecteur",
+    "term": "pour autant",
+    "surface": "pour autant",
+    "usage": "actif",
+    "definition_fr": "Malgré cela, cependant (marque une restriction ou nuance).",
+    "translation_cn": "尽管如此；在同等程度上",
+    "exemple": "",
+    "note": "",
+    "context": "Ce phénomène devrait pour autant rester \"une tempête hivernale classique\", estime Météo-France, loin des événements dévastateurs de 1999.",
+    "fonction": "concession"
+   },
+   {
+    "id": "92pj3k",
+    "kind": "connecteur",
+    "term": "notamment",
+    "surface": "notamment",
+    "usage": "actif",
+    "definition_fr": "En particulier, spécialement parmi d'autres exemples.",
+    "translation_cn": "尤其是；特别",
+    "exemple": "",
+    "note": "",
+    "context": "\"De très importants cumuls de pluie sont attendus du nord de l'Aquitaine au Limousin notamment\", souligne le prévisionniste.",
+    "fonction": "illustration"
+   },
+   {
+    "id": "v3vwy4",
+    "kind": "connecteur",
+    "term": "voire",
+    "surface": "voire",
+    "usage": "actif",
+    "definition_fr": "Et même ; indique une gradation vers un degré supérieur.",
+    "translation_cn": "甚至",
+    "exemple": "",
+    "note": "",
+    "context": "… que les départements de Rhône-Alpes, actuellement en vigilance jaune pour le paramètre \"vent\" attendu entre 70 et 90 km/h voire 100 km/h, passent à l'orange.",
+    "fonction": "addition"
+   }
+  ],
+  "syntaxe": [],
+  "rhetorique": [
+   {
+    "surface": "Un début d'année agité dans l'Hexagone",
+    "figure": "Métonymie",
+    "effet": "Remplace le nom officiel du pays par sa forme géométrique caractéristique, rendant le style plus journalistique et imagé."
+   }
+  ],
+  "dropped": 4
+ }
+}
