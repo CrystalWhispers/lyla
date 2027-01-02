@@ -1,0 +1,274 @@
+{
+ "id": "2027-01-02-ydz8s",
+ "date": "2027-01-02",
+ "title": "RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
+ "source": {
+  "name": "France 24",
+  "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre",
+  "mode": "excerpt",
+  "license": "Citations courtes, voir la source"
+ },
+ "words": 248,
+ "model": "gemini-3.8-flash",
+ "analysis": {
+  "title": "Trêve en RDC, drame au Cameroun et voyage initiatique",
+  "summary": "Ce bulletin d'actualité aborde une pause humanitaire négociée dans l'est de la RDC et les suites d'un drame survenu lors d'un concert au Cameroun. Il présente ensuite le parcours d'une voyageuse qui a quitté le monde de l'entreprise pour explorer l'Afrique.",
+  "theme": "Géopolitique & diplomatie",
+  "vocabulaire": [
+   {
+    "id": "uvjfv4",
+    "kind": "vocab",
+    "term": "un acheminement (m.)",
+    "surface": "l'acheminement",
+    "usage": "actif",
+    "definition_fr": "Action d'expédier ou de transporter des biens ou des personnes vers une destination.",
+    "translation_cn": "运送，运达",
+    "exemple": "L'ONU exige des garanties de sécurité pour sécuriser l'acheminement des vivres.",
+    "note": "Très fréquent dans le vocabulaire logistique, humanitaire et diplomatique.",
+    "context": "Objectif : permettre l'acheminement de l'aide humanitaire dans les zones touchées par le conflit.",
+    "synonymes": [
+     "transport",
+     "expédition",
+     "envoi"
+    ],
+    "famille": [
+     "acheminer",
+     "chemin",
+     "cheminement"
+    ],
+    "collocations": [
+     "acheminement de l'aide",
+     "frais d'acheminement",
+     "acheminement des secours"
+    ]
+   },
+   {
+    "id": "mpdmrq",
+    "kind": "vocab",
+    "term": "la médiation (f.)",
+    "surface": "la médiation",
+    "usage": "actif",
+    "definition_fr": "Intervention d'un tiers neutre pour faciliter un accord entre parties en conflit.",
+    "translation_cn": "调解，斡旋",
+    "exemple": "Le cessez-le-feu a été conclu sous la médiation des puissances régionales.",
+    "note": "Construit souvent avec la préposition « sous ».",
+    "context": "Cet accord a été négocié sous la médiation de plusieurs acteurs, notamment le Qatar et les Etats…",
+    "synonymes": [
+     "arbitrage",
+     "conciliation",
+     "entremise"
+    ],
+    "famille": [
+     "médiateur",
+     "médier",
+     "médiatique"
+    ],
+    "collocations": [
+     "sous la médiation de",
+     "proposer une médiation",
+     "effort de médiation"
+    ]
+   },
+   {
+    "id": "1h18lbw",
+    "kind": "vocab",
+    "term": "avorté (adj.)",
+    "surface": "avorté",
+    "usage": "passif",
+    "definition_fr": "Qui a échoué ou a été interrompu avant d'arriver à son terme.",
+    "translation_cn": "夭折的，流产的，中途流产的",
+    "exemple": "Le projet de fusion avorté a provoqué une chute immédiate de l'action en bourse.",
+    "note": "Dans le registre soutenu ou journalistique, s'applique à un événement qui n'a pas pu se tenir.",
+    "context": "… son discours de fin d’année le président Biya, est revenu sur le drame du stade militaire, lots du concert avorté de l’artiste Franco- congolais Tiakola,.",
+    "synonymes": [
+     "manqué",
+     "infructueux",
+     "échoué"
+    ],
+    "famille": [
+     "avorter",
+     "avortement"
+    ],
+    "collocations": [
+     "tentative avortée",
+     "coup d'État avorté",
+     "projet avorté"
+    ]
+   },
+   {
+    "id": "1e77dmm",
+    "kind": "vocab",
+    "term": "troquer (v. tr.)",
+    "surface": "troqué",
+    "usage": "actif",
+    "definition_fr": "Échanger une chose contre une autre, souvent de nature ou de style de vie très différent.",
+    "translation_cn": "换取，以……换取",
+    "exemple": "Le haut fonctionnaire a troqué la diplomatie contre une carrière dans le privé.",
+    "note": "Construction fixe : « troquer A contre B ».",
+    "context": "Elle a troqué les tours de La Défense contre les paysages du continent africain.",
+    "synonymes": [
+     "échanger",
+     "substituer",
+     "remplacer"
+    ],
+    "famille": [
+     "troc",
+     "troqueur"
+    ],
+    "collocations": [
+     "troquer contre",
+     "troquer un poste",
+     "troquer le costume"
+    ]
+   },
+   {
+    "id": "1vv3kmj",
+    "kind": "vocab",
+    "term": "un coup de cœur (m.)",
+    "surface": "coups de cœur",
+    "usage": "actif",
+    "definition_fr": "Engouement soudain ou vive préférence personnelle pour quelque chose.",
+    "translation_cn": "特别喜爱的人或事物，一见钟情之物",
+    "exemple": "Ce projet d'innovation sociale a été le véritable coup de cœur du jury de sélection.",
+    "note": "Pluriel : « coups de cœur ». Très utilisé dans les médias et à l'oral cultivé.",
+    "context": "Sur Instagram, elle partage avec quelque 170 000 abonnés ses aventures, ses rencontres et ses coups de cœur.",
+    "synonymes": [
+     "engouement",
+     "prédilection",
+     "favori"
+    ],
+    "famille": [
+     "cœur"
+    ],
+    "collocations": [
+     "avoir un coup de cœur",
+     "sélection coup de cœur",
+     "vrai coup de cœur"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "id": "mw2i8a",
+    "kind": "expression",
+    "term": "une pause humanitaire (f.)",
+    "surface": "pause humanitaire",
+    "usage": "actif",
+    "definition_fr": "Interruption temporaire des combats pour permettre l'acheminement des secours civils.",
+    "translation_cn": "人道主义停火/暂停",
+    "exemple": "Le Conseil de sécurité a appelé à une pause humanitaire immédiate pour secourir les civils.",
+    "note": "Terme diplomatique standard, distinct d'un armistice définitif.",
+    "context": "… Congo, les forces gouvernementales et les rebelles du FRN, soutenus par le Rwanda, ont signé un accord de « pause humanitaire » d’un mois renouvelable.",
+    "collocations": [
+     "décréter une pause humanitaire",
+     "respecter une pause humanitaire"
+    ]
+   },
+   {
+    "id": "1c50w3r",
+    "kind": "expression",
+    "term": "revenir sur (v. intr.)",
+    "surface": "est revenu sur",
+    "usage": "actif",
+    "definition_fr": "Aborder à nouveau un événement ou une question pour en donner des explications ou des précisions.",
+    "translation_cn": "回顾，重新提及，重新阐述",
+    "exemple": "Le porte-parole est revenu sur les incidents survenus en marge du sommet ministériel.",
+    "note": "Peut aussi signifier « annuler » une décision (ex: revenir sur sa parole).",
+    "context": "Au Cameroun, dans son discours de fin d’année le président Biya, est revenu sur le drame du stade militaire, lots du concert avorté de l’artiste …",
+    "collocations": [
+     "revenir sur un dossier",
+     "revenir sur des propos",
+     "revenir sur une décision"
+    ]
+   },
+   {
+    "id": "1kjio89",
+    "kind": "expression",
+    "term": "faire la lumière sur (loc. verb.)",
+    "surface": "faire la lumière sur",
+    "usage": "actif",
+    "definition_fr": "Éclaircir une situation trouble, établir la vérité sur des faits controversés ou tragiques.",
+    "translation_cn": "查明真相，澄清事实",
+    "exemple": "Une enquête indépendante doit faire la lumière sur l'attribution douteuse de ce marché public.",
+    "note": "Tournure classique du discours institutionnel et judiciaire.",
+    "context": "… camerounais à promis laide de l’état aux familles des victimes et rappeler qu’une enquête était en cours pour faire la lumière sur ce qui s’est.",
+    "collocations": [
+     "faire toute la lumière",
+     "faire la lumière sur les faits",
+     "faire la lumière sur l'affaire"
+    ]
+   },
+   {
+    "id": "1osvq7v",
+    "kind": "expression",
+    "term": "poser ses valises (loc. verb.)",
+    "surface": "poser ses valises",
+    "usage": "actif",
+    "definition_fr": "S'installer durablement dans un lieu après une période d'itinérance ou de mobilité.",
+    "translation_cn": "落脚，定居，安顿下来",
+    "exemple": "Après dix ans d'expatriation en Asie, la directrice a posé ses valises à Bruxelles.",
+    "note": "Image métaphorique très courante dans le registre journalistique et narratif.",
+    "context": "Seize pays en seize mois, en solitaire, avant de finalement poser ses valises à Abidjan.",
+    "collocations": [
+     "poser ses valises définitivement",
+     "décider de poser ses valises"
+    ]
+   }
+  ],
+  "connecteurs": [
+   {
+    "id": "92pj3k",
+    "kind": "connecteur",
+    "term": "notamment",
+    "surface": "notamment",
+    "usage": "actif",
+    "definition_fr": "Sert à introduire une précision ou un exemple marquant parmi un ensemble.",
+    "translation_cn": "尤其是，特别是",
+    "exemple": "",
+    "note": "Place mobile mais s'insère idéalement juste avant l'élément mis en valeur par une virgule parenthétique.",
+    "context": "Cet accord a été négocié sous la médiation de plusieurs acteurs, notamment le Qatar et les Etats…",
+    "fonction": "précision / illustration"
+   },
+   {
+    "id": "osce0t",
+    "kind": "connecteur",
+    "term": "et pour cela",
+    "surface": "Et pour cela",
+    "usage": "actif",
+    "definition_fr": "Articule un objectif formulé précédemment avec le moyen ou la suggestion qui permet d'y parvenir.",
+    "translation_cn": "为此",
+    "exemple": "",
+    "note": "Très efficace pour lier deux phrases en amorçant une solution concrète.",
+    "context": "Et pour cela, notre invitée a quelques idées à vous souffler.",
+    "fonction": "but / transition vers le moyen"
+   }
+  ],
+  "syntaxe": [
+   {
+    "surface": "Une semaine après la tragédie qui à fait au moins 21 morts et 31 blessés, le chef de l’état camerounais à promis",
+    "structure": "Complément circonstanciel temporel complexe en tête de phrase",
+    "explication": "Place l'ancrage temporel enrichi d'une proposition relative descriptive en tête, créant une attente dramatique avant le sujet principal.",
+    "modele": "Trois mois après l'échec des négociations qui avait déstabilisé les marchés, le ministre des Finances a présenté son plan d'urgence."
+   },
+   {
+    "surface": "Seize pays en seize mois, en solitaire, avant de finalement poser ses valises à Abidjan.",
+    "structure": "Phrase averbale (elliptique) suivie d'une infinitive circonstancielle (« avant de »)",
+    "explication": "L'absence de verbe principal produit un rythme vif et synthétique, propre au portrait journalistique, complété par « avant de + infinitif » qui marque l'aboutissement.",
+    "modele": "Cinq mandats en vingt ans, sans compromis, avant de finalement quitter la vie parlementaire."
+   }
+  ],
+  "rhetorique": [
+   {
+    "surface": "Elle a troqué les tours de La Défense contre les paysages du continent africain.",
+    "figure": "Métonymie / Antithèse",
+    "effet": "Oppose le monde des affaires et du bureau (« La Défense ») à la liberté du voyage (« les paysages »), créant un contraste saisissant de modes de vie."
+   },
+   {
+    "surface": "Problème, certains proches de son entourage figurent parmi les organisateurs…",
+    "figure": "Éclipse syntaxique (attaque brève en amorce)",
+    "effet": "Installe brutalement la contradiction politique et dramatise l'information en suspendant le jugement du lecteur."
+   }
+  ],
+  "dropped": 1
+ }
+}
